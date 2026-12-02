@@ -1,0 +1,23 @@
+Rohan Mehta
+Email: rohan@example.com
+
+Summary
+Final-year computer science student interested in backend development with Java and Spring Boot.
+
+Skills
+Java, Spring Boot, MySQL, REST API, Git, HTML, CSS, JavaScript, data structures, OOP
+
+Projects
+Online bookstore backend
+- Built REST APIs with Java and Spring Boot for books, orders and users; used MySQL for storage.
+- Added JWT authentication and wrote 25 unit tests with JUnit.
+- Technologies: Java, Spring Boot, MySQL, Git
+Library management system
+- Developed a desktop application in Java using OOP principles and a MySQL database; used by 3 staff members at the college library.
+
+Experience
+Software Intern - Pixel Labs (2024)
+- Fixed 18 bugs in a Node.js service and wrote documentation for 12 REST endpoints.
+
+Education
+B.E. in Information Technology, State Engineering College (2025)

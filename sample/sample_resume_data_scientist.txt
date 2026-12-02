@@ -1,0 +1,30 @@
+Ananya Rao
+Email: ananya@example.com | Phone: +91-XXXXXXXXXX
+
+Summary
+Data scientist with 2 years of experience building machine learning models for retail and healthcare datasets. Comfortable with Python, SQL and communicating results to business teams.
+
+Skills
+Python, SQL, Pandas, NumPy, scikit-learn, XGBoost, machine learning, statistics, data visualization, Tableau, Git, Docker
+
+Experience
+Data Scientist - BrightLeaf Analytics (2023-2025)
+- Built a customer churn model with Python, scikit-learn and XGBoost; improved recall to 84% and cut churn by 6%.
+- Automated weekly reporting with SQL and Pandas, saving 12 hours of manual work per week.
+- Designed A/B tests for pricing experiments and presented findings to product managers.
+Data Analyst Intern - CityMart (2022-2023)
+- Cleaned and analysed 2 million sales records using SQL and Excel; built Tableau dashboards used by 40 store managers.
+
+Projects
+Hospital readmission prediction
+- Developed a logistic regression and random forest classifier on 60k patient records; reached 0.81 AUC after tuning.
+- Technologies: Python, scikit-learn, Pandas, Matplotlib
+Sales forecasting dashboard
+- Built a time series forecasting model with Python and deployed a Streamlit dashboard for the sales team.
+- Technologies: Python, Streamlit, Docker, Git
+
+Education
+B.Tech in Computer Science, National Institute of Technology (2022)
+
+Certifications
+Google Data Analytics Certificate

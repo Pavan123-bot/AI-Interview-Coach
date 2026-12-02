@@ -1,0 +1,14 @@
+# Mirrors app/ui/theme.py (a test checks primaryColor stays in sync).
+[theme]
+base = "light"
+primaryColor = "#4F46E5"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+
+[server]
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false

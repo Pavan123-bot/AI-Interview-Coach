@@ -1,0 +1,32 @@
+PRIYA NAIR
+Bengaluru, India | priya.nair@example.com | linkedin.com/in/priyanair
+
+PROFESSIONAL SUMMARY
+Machine learning engineer with 3.5 years of experience shipping NLP and recommendation models to production.
+
+TECHNICAL SKILLS
+Languages: Python, SQL, Bash
+ML / DL: PyTorch, TensorFlow, scikit-learn, Hugging Face Transformers, XGBoost
+Tools: Docker, Git, AWS (EC2, S3), FastAPI, Airflow
+
+WORK EXPERIENCE
+Machine Learning Engineer, Flipkart | Jan 2023 – Present
+• Built a product recommendation model with PyTorch that increased click-through rate by 11%.
+• Deployed the model as a FastAPI service on AWS using Docker, serving 20k requests per day.
+• Mentored 2 junior engineers on code reviews and experiment tracking.
+Data Scientist, Infosys | Jul 2021 – Dec 2022
+• Developed text classification models using NLP and scikit-learn with 91% F1-score.
+• Automated data pipelines with Airflow and SQL, cutting processing time by 40%.
+
+PROJECTS
+Resume Screening Assistant
+• Created a semantic search tool using sentence embeddings and FAISS to rank resumes for job descriptions.
+• Tech stack: Python, FAISS, Streamlit
+Fake News Detector
+• Fine-tuned a BERT model on 40k labelled articles and reached 94% accuracy.
+
+EDUCATION
+B.Tech, Computer Science - NIT Calicut, 2021
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

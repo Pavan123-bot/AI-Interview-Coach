@@ -1,0 +1,25 @@
+Nimbus Analytics is hiring a Data Scientist.
+
+About the role
+You will join our growth analytics team and build predictive models that help us understand customer behaviour.
+
+Responsibilities
+- Build and evaluate predictive models on large datasets
+- Design experiments and measure impact
+- Communicate insights to non-technical stakeholders
+
+Requirements
+- 2+ years of relevant experience
+- Hands-on experience with Python
+- Hands-on experience with SQL
+- Hands-on experience with machine learning and scikit-learn
+- Strong knowledge of statistics
+- Experience with Kubernetes for model deployment
+
+Preferred qualifications
+- Knowledge of NLP is a plus
+- Knowledge of Spark is a plus
+- Experience with Tableau is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field

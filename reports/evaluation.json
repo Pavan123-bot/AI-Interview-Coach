@@ -1,0 +1,138 @@
+{
+  "job_fit_ranking": {
+    "full_p10": 0.8219,
+    "full_mrr": 0.9844,
+    "full_ndcg": 0.9826,
+    "tfidf_p10": 0.8562,
+    "tfidf_mrr": 1.0,
+    "tfidf_ndcg": 0.9867,
+    "skill_p10": 0.7719,
+    "skill_mrr": 0.9531,
+    "skill_ndcg": 0.9687,
+    "n_jds": 32,
+    "n_resumes": 112
+  },
+  "claim_detection": {
+    "three_way": {
+      "n": 2376,
+      "accuracy": 0.9958,
+      "labels": [
+        "supported",
+        "partial",
+        "unsupported"
+      ],
+      "per_class": {
+        "supported": {
+          "precision": 0.995,
+          "recall": 1.0,
+          "f1": 0.997,
+          "support": 1176
+        },
+        "partial": {
+          "precision": 0.984,
+          "recall": 1.0,
+          "f1": 0.992,
+          "support": 240
+        },
+        "unsupported": {
+          "precision": 1.0,
+          "recall": 0.99,
+          "f1": 0.995,
+          "support": 960
+        }
+      },
+      "confusion_matrix": [
+        [
+          1176,
+          0,
+          0
+        ],
+        [
+          0,
+          240,
+          0
+        ],
+        [
+          6,
+          4,
+          950
+        ]
+      ],
+      "partial_recall_by_kind": {
+        "PARTIAL real bullet + fake leadership": 1.0,
+        "PARTIAL real bullet + fake skill": 1.0
+      }
+    },
+    "n_cases": 2136,
+    "n_false": 960,
+    "n_true": 1176,
+    "tp": 950,
+    "fp": 0,
+    "fn": 10,
+    "tn": 1176,
+    "precision": 1.0,
+    "recall": 0.9896,
+    "f1": 0.9948,
+    "false_positive_rate": 0.0,
+    "recall_by_type": {
+      "HARD real skill, invented action": 0.967,
+      "HARD subtle no-number claim": 1.0,
+      "fake credential": 0.967,
+      "fake employer": 0.983,
+      "fake numbers": 1.0,
+      "fake project": 1.0,
+      "fake skill": 1.0,
+      "inflated years": 1.0
+    },
+    "false_flag_by_type": {
+      "HARD paraphrased bullet": 0.0,
+      "bullet restated": 0.0,
+      "bullet with context": 0.0,
+      "skills listed": 0.0,
+      "years correct": 0.0
+    }
+  },
+  "answer_scoring": {
+    "n_answers": 640,
+    "spearman_rho": 0.8692,
+    "pairwise_order_accuracy": 0.9146,
+    "mean_score_by_level": {
+      "excellent": 62.3,
+      "good": 54.8,
+      "off-topic": 17.3,
+      "weak": 26.8
+    },
+    "by_type": {
+      "behavioral": 0.775,
+      "hr": 0.799,
+      "project": 0.883,
+      "scenario": 0.762,
+      "technical": 0.956
+    }
+  },
+  "adaptive_engine": {
+    "low": {
+      "final_level": 0.0,
+      "mean_level_last5": 0.01,
+      "mean_score": 35.861,
+      "mean_mastery": 0.45
+    },
+    "medium": {
+      "final_level": 0.95,
+      "mean_level_last5": 1.0,
+      "mean_score": 57.62,
+      "mean_mastery": 0.518
+    },
+    "high": {
+      "final_level": 2.95,
+      "mean_level_last5": 2.68,
+      "mean_score": 64.315,
+      "mean_mastery": 0.549
+    }
+  },
+  "grounding": {
+    "n_answers": 6360,
+    "n_with_unsupported_claims": 22,
+    "grounded_rate": 0.9965
+  }
+}

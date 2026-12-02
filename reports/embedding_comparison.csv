@@ -1,0 +1,7 @@
+embedding,jobfit_p10,jobfit_mrr,jobfit_ndcg,retrieval_hit3,retrieval_mrr
+TF-IDF (no semantics),0.7083,0.9583,0.9685,0.626,0.509
+LSA-32,0.7625,0.9792,0.9783,0.581,0.462
+LSA-64,0.7625,0.9792,0.976,0.768,0.63
+LSA-128,0.75,0.9792,0.9738,0.768,0.657
+LSA-256,0.7375,0.9792,0.9721,0.737,0.616
+SBERT all-MiniLM-L6-v2 (not run: ModuleNotFoundError),,,,,

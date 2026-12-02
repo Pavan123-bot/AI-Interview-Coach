@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+data/history.sqlite
+data/labeling/answers_key_do_not_open.csv
+*.sqlite
+logs/

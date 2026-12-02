@@ -1,0 +1,199 @@
+{
+  "best_model": "Neural Net (MLP)",
+  "n_train": 1218,
+  "n_test": 64,
+  "results": [
+    {
+      "model": "Neural Net (MLP)",
+      "baseline_f1": 0.8571428571428571,
+      "cv_f1": 0.9085380694820053,
+      "best_params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          64
+        ],
+        "select__k": "all"
+      },
+      "selected_features": "all",
+      "seconds": 34.2,
+      "test_accuracy": 0.84375,
+      "test_precision": 0.9444444444444444,
+      "test_recall": 0.8,
+      "test_f1": 0.8344086021505376
+    },
+    {
+      "model": "Linear SVM",
+      "baseline_f1": 0.9446474677259186,
+      "cv_f1": 0.8945301329740689,
+      "best_params": {
+        "C": 1,
+        "select__k": "all"
+      },
+      "selected_features": "all",
+      "seconds": 4.2,
+      "test_accuracy": 0.953125,
+      "test_precision": 0.9503703703703703,
+      "test_recall": 0.9400000000000001,
+      "test_f1": 0.9446474677259186
+    },
+    {
+      "model": "XGBoost",
+      "baseline_f1": 0.8589779533579712,
+      "cv_f1": 0.8800258799171843,
+      "best_params": {
+        "learning_rate": 0.2,
+        "max_depth": 3,
+        "n_estimators": 100,
+        "select__k": "all"
+      },
+      "selected_features": "all",
+      "seconds": 103.9,
+      "test_accuracy": 0.875,
+      "test_precision": 0.9393939393939394,
+      "test_recall": 0.8400000000000001,
+      "test_f1": 0.8334140435835351
+    },
+    {
+      "model": "Random Forest",
+      "baseline_f1": 0.8869268654770144,
+      "cv_f1": 0.8769283056125161,
+      "best_params": {
+        "max_depth": null,
+        "n_estimators": 300,
+        "select__k": 500
+      },
+      "selected_features": "500",
+      "seconds": 22.8,
+      "test_accuracy": 0.859375,
+      "test_precision": 0.8833333333333334,
+      "test_recall": 0.8323076923076924,
+      "test_f1": 0.8437229437229437
+    },
+    {
+      "model": "Logistic Regression",
+      "baseline_f1": 0.8861500155617803,
+      "cv_f1": 0.8470698155137515,
+      "best_params": {
+        "C": 10,
+        "select__k": "all"
+      },
+      "selected_features": "all",
+      "seconds": 4.6,
+      "test_accuracy": 0.953125,
+      "test_precision": 0.9503703703703703,
+      "test_recall": 0.9400000000000001,
+      "test_f1": 0.9446474677259186
+    }
+  ],
+  "report": {
+    "technical": {
+      "precision": 0.7222222222222222,
+      "recall": 1.0,
+      "f1-score": 0.8387096774193549,
+      "support": 26.0
+    },
+    "hr": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 10.0
+    },
+    "behavioral": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "project": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "scenario": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 10.0
+    },
+    "accuracy": 0.84375,
+    "macro avg": {
+      "precision": 0.9444444444444444,
+      "recall": 0.8,
+      "f1-score": 0.8344086021505376,
+      "support": 64.0
+    },
+    "weighted avg": {
+      "precision": 0.8871527777777778,
+      "recall": 0.84375,
+      "f1-score": 0.8303091397849462,
+      "support": 64.0
+    }
+  },
+  "confusion_labels": [
+    "technical",
+    "hr",
+    "behavioral",
+    "project",
+    "scenario"
+  ],
+  "classes": [
+    "behavioral",
+    "hr",
+    "project",
+    "scenario",
+    "technical"
+  ],
+  "errors": [
+    {
+      "question": "How do you prioritise multiple tasks at once?",
+      "actual": "hr",
+      "predicted": "technical"
+    },
+    {
+      "question": "Model accuracy dropped 10% a month after deployment with no code changes. How do you find the cause and prevent it?",
+      "actual": "scenario",
+      "predicted": "technical"
+    },
+    {
+      "question": "If you had two offers, how would you decide?",
+      "actual": "hr",
+      "predicted": "technical"
+    },
+    {
+      "question": "You must deploy a large model on a device with limited memory and latency budget. What do you do?",
+      "actual": "scenario",
+      "predicted": "technical"
+    },
+    {
+      "question": "You have to build a text classifier for a new language with very little labelled data. What are your options?",
+      "actual": "scenario",
+      "predicted": "technical"
+    },
+    {
+      "question": "How do you handle ambiguity when requirements are unclear?",
+      "actual": "hr",
+      "predicted": "technical"
+    },
+    {
+      "question": "A manager asks you to analyse why sales dropped last quarter. Where do you start?",
+      "actual": "scenario",
+      "predicted": "technical"
+    },
+    {
+      "question": "Why are you leaving your current job or why are you looking for a change?",
+      "actual": "hr",
+      "predicted": "technical"
+    },
+    {
+      "question": "Describe the type of leader you aspire to become.",
+      "actual": "hr",
+      "predicted": "technical"
+    },
+    {
+      "question": "Retrieval returns relevant chunks but the answer still misses key details. How would you debug the pipeline?",
+      "actual": "scenario",
+      "predicted": "technical"
+    }
+  ]
+}

@@ -1,0 +1,1124 @@
+type,question,source
+technical,What security considerations apply when using statistics?,synthetic_template
+hr,What is your view on reasons for changing jobs?,synthetic_template
+hr,Are you comfortable with relocation?,synthetic_template
+technical,How do you handle missing values in JavaScript?,synthetic_template
+behavioral,Describe a situation where you had to make a quick decision.,synthetic_template
+project,Describe the architecture you chose for your team.,synthetic_template
+scenario,Suppose a report has duplicate and inconsistent records. How would you handle it?,synthetic_template
+technical,Explain how TensorFlow works internally.,synthetic_template
+hr,How important is work-life balance to you?,synthetic_template
+hr,How do you handle sudden changes in plans?,synthetic_template
+technical,How do you handle memory problems in system design?,synthetic_template
+behavioral,Tell me about a time when you handled a demanding client.,synthetic_template
+project,How did you handle the data pipeline while building your data analysis?,synthetic_template
+scenario,Say your pipeline fails every night at the same step. How would you investigate and fix it?,synthetic_template
+technical,What security considerations apply when using microservices?,synthetic_template
+hr,Tell us about your notice period and availability and how it fits this company.,synthetic_template
+hr,What do you know about our company?,synthetic_template
+technical,How do you handle schema changes in deep learning?,synthetic_template
+behavioral,Tell me about a time when you recovered from a mistake at work.,synthetic_template
+project,What was the data pipeline in your machine learning project?,synthetic_template
+scenario,Say a stakeholder asks for a result by tomorrow but the data is messy. How would you investigate and fix it?,synthetic_template
+technical,Explain how HTML works internally.,synthetic_template
+hr,What is your view on salary expectations?,synthetic_template
+hr,How do you prioritise requests from different people?,synthetic_template
+technical,How do you choose the right design pattern for a CI/CD problem?,synthetic_template
+behavioral,Think of an occasion when you recovered from a mistake at work. What happened?,synthetic_template
+project,What was the scalability plan in your final year project?,synthetic_template
+scenario,Suppose a dashboard shows numbers that do not match the database. How would you handle it?,synthetic_template
+technical,When would you avoid using Power BI?,synthetic_template
+hr,Describe your reasons for changing jobs.,synthetic_template
+hr,How do you prioritise your daily work?,synthetic_template
+technical,How do you handle schema changes in microservices?,synthetic_template
+behavioral,Think of an occasion when you went beyond your job description. What happened?,synthetic_template
+project,Describe the testing approach you chose for your data analysis.,synthetic_template
+scenario,Suppose your API becomes slow after a traffic spike. How would you handle it?,synthetic_template
+technical,Write down the steps to set up and configure recommendation systems for a new team.,synthetic_template
+hr,Describe your preferred team size.,synthetic_template
+hr,What do you know about our products?,synthetic_template
+technical,How would you decide which tool to use with MongoDB?,synthetic_template
+behavioral,Think of an occasion when you missed a deadline. What happened?,synthetic_template
+project,Explain the team structure of your team project.,synthetic_template
+scenario,Say two teammates disagree on the approach. How would you investigate and fix it?,synthetic_template
+technical,When would you avoid using system design?,synthetic_template
+hr,Tell us about your salary expectations and how it fits this company.,synthetic_template
+hr,What would you do in your first week?,synthetic_template
+technical,How do you handle version upgrades in model deployment?,synthetic_template
+behavioral,Think of an occasion when you disagreed with a senior colleague. What happened?,synthetic_template
+project,Walk me through the evaluation metrics in the data analysis you built.,synthetic_template
+scenario,Say a classifier is biased against one group. How would you investigate and fix it?,synthetic_template
+technical,Explain how Python works internally.,synthetic_template
+hr,Describe your strengths and weaknesses.,synthetic_template
+technical,How do you handle version upgrades in data structures?,synthetic_template
+behavioral,Describe a situation where you learned something completely new in a short time.,synthetic_template
+project,Describe the evaluation metrics you chose for your web application.,synthetic_template
+scenario,Consider a case where a new data source has a different format. What is your approach?,synthetic_template
+technical,What are the advantages and limitations of data cleaning?,synthetic_template
+hr,How would you explain your personality at work to us?,synthetic_template
+hr,What kind of leader do you want to become?,synthetic_template
+technical,How do you handle concurrency in SQL?,synthetic_template
+behavioral,Think of an occasion when you mentored a junior. What happened?,synthetic_template
+project,Walk me through the limitations in the machine learning you built.,synthetic_template
+scenario,Imagine your training data has many missing values. What would you do?,synthetic_template
+technical,How would you debug a performance problem involving deep learning?,synthetic_template
+hr,How do you prioritise competing tasks?,synthetic_template
+technical,How do you handle version upgrades in Kafka?,synthetic_template
+behavioral,Can you share an experience where you helped a colleague who was falling behind?,synthetic_template
+project,Explain the data pipeline of your college project.,synthetic_template
+scenario,Scenario: your neural network stops improving after a few epochs. Walk me through your next steps.,synthetic_template
+technical,What is the difference between basic and advanced usage of scikit-learn?,synthetic_template
+hr,Describe your motivation for applying.,synthetic_template
+hr,What do you know about our competitors?,synthetic_template
+technical,How would you decide which tool to use with object-oriented programming?,synthetic_template
+behavioral,Can you share an experience where you made an unpopular decision?,synthetic_template
+project,What was the deployment process in your machine learning project?,synthetic_template
+scenario,Say your training data has many missing values. How would you investigate and fix it?,synthetic_template
+technical,What are the key concepts you should know about XGBoost?,synthetic_template
+hr,How important is preferred team size to you?,synthetic_template
+hr,How do you handle pressure at work?,synthetic_template
+technical,How do you choose the right data structure for a Redis problem?,synthetic_template
+behavioral,Tell me about a time when you made an unpopular decision.,synthetic_template
+project,How did you handle the architecture while building your college?,synthetic_template
+scenario,Scenario: a deployed model must run on limited hardware. Walk me through your next steps.,synthetic_template
+technical,What security considerations apply when using time series forecasting?,synthetic_template
+hr,How important is motivation for applying to you?,synthetic_template
+technical,How would you decide which framework to use with Power BI?,synthetic_template
+behavioral,Tell me about a time when you resolved a disagreement in your team.,synthetic_template
+project,Describe the deployment process you chose for your team.,synthetic_template
+scenario,Say the labels in your dataset look unreliable. How would you investigate and fix it?,synthetic_template
+technical,What are the advantages and limitations of REST APIs?,synthetic_template
+hr,Do you have any questions for us?,synthetic_template
+technical,How would you decide which index to use with machine learning?,synthetic_template
+behavioral,Think of an occasion when you handled a demanding client. What happened?,synthetic_template
+project,How did you handle the team structure while building your open-source?,synthetic_template
+scenario,Consider a case where the labels in your dataset look unreliable. What is your approach?,synthetic_template
+technical,Explain best practices for using Power BI in production.,synthetic_template
+hr,What kind of professional do you want to become?,synthetic_template
+technical,How do you choose the right chart for a Pandas problem?,synthetic_template
+behavioral,Tell me about a time when you mentored a junior.,synthetic_template
+project,Walk me through the results in the web application you built.,synthetic_template
+scenario,Suppose your pipeline fails every night at the same step. How would you handle it?,synthetic_template
+technical,How do you test code or systems that rely on deep learning?,synthetic_template
+hr,What would you do in your first month here?,synthetic_template
+technical,How would you decide which configuration to use with statistics?,synthetic_template
+behavioral,Describe a situation where you worked under heavy pressure.,synthetic_template
+project,Explain the user feedback of your capstone project.,synthetic_template
+scenario,What would you do if a report has duplicate and inconsistent records?,synthetic_template
+technical,When would you avoid using REST APIs?,synthetic_template
+hr,How important is reasons for changing jobs to you?,synthetic_template
+technical,How do you choose the right algorithm for a Python problem?,synthetic_template
+behavioral,Give me an example of when you had to say no to a request.,synthetic_template
+project,What was the evaluation metrics in your personal project?,synthetic_template
+scenario,Consider a case where your neural network stops improving after a few epochs. What is your approach?,synthetic_template
+technical,How would you debug a performance problem involving Python?,synthetic_template
+hr,How would you explain your notice period and availability to us?,synthetic_template
+technical,How do you handle concurrency in Flask?,synthetic_template
+behavioral,Tell me about a time when you managed conflicting priorities.,synthetic_template
+project,Walk me through the team structure in the machine learning you built.,synthetic_template
+scenario,What would you do if a stakeholder asks for a result by tomorrow but the data is messy?,synthetic_template
+technical,Can you describe the architecture behind RAG?,synthetic_template
+hr,How would you explain your attitude to feedback to us?,synthetic_template
+technical,How would you decide which index to use with CI/CD?,synthetic_template
+behavioral,Describe a situation where you took the lead on a task.,synthetic_template
+project,How did you handle the scalability plan while building your final year?,synthetic_template
+scenario,Say a colleague claims a correlation proves causation. How would you investigate and fix it?,synthetic_template
+technical,What is the difference between basic and advanced usage of React?,synthetic_template
+hr,Tell us about your ideal work culture and how it fits this company.,synthetic_template
+hr,What kind of mentor do you want to become?,synthetic_template
+technical,How do you handle version upgrades in Linux?,synthetic_template
+behavioral,Give me an example of when you had to make a quick decision.,synthetic_template
+project,How did you handle the team structure while building your team?,synthetic_template
+scenario,Scenario: your model's accuracy suddenly drops in production. Walk me through your next steps.,synthetic_template
+technical,What are common pitfalls when working with statistics?,synthetic_template
+technical,How do you choose the right chart for a statistics problem?,synthetic_template
+behavioral,Can you share an experience where you improved how your team worked?,synthetic_template
+project,Walk me through the your own contribution in the final year you built.,synthetic_template
+scenario,What would you do if your neural network stops improving after a few epochs?,synthetic_template
+technical,How do you test code or systems that rely on Python?,synthetic_template
+hr,Tell us about your strengths and weaknesses and how it fits this company.,synthetic_template
+technical,How would you decide which configuration to use with data structures?,synthetic_template
+behavioral,Describe a situation where you went beyond your job description.,synthetic_template
+project,How did you handle the team structure while building your internship?,synthetic_template
+scenario,Consider a case where you discover a serious bug a day before the deadline. What is your approach?,synthetic_template
+technical,What are the advantages and limitations of model deployment?,synthetic_template
+hr,Describe your work-life balance.,synthetic_template
+technical,How would you decide which tool to use with Docker?,synthetic_template
+behavioral,Tell me about a time when you adapted to a sudden change in plans.,synthetic_template
+project,Describe the team structure you chose for your open-source.,synthetic_template
+scenario,Scenario: your training data has many missing values. Walk me through your next steps.,synthetic_template
+technical,Explain best practices for using Java in production.,synthetic_template
+hr,How would you explain your salary expectations to us?,synthetic_template
+technical,How do you choose the right design pattern for a AWS problem?,synthetic_template
+behavioral,Can you share an experience where you learned something completely new in a short time?,synthetic_template
+project,How did you handle the biggest challenge while building your internship?,synthetic_template
+scenario,What would you do if your model's accuracy suddenly drops in production?,synthetic_template
+technical,Explain best practices for using statistics in production.,synthetic_template
+hr,How would you explain your interest in this industry to us?,synthetic_template
+hr,What would you do in your first 90 days?,synthetic_template
+technical,How would you decide which configuration to use with XGBoost?,synthetic_template
+behavioral,Think of an occasion when you had to make a quick decision. What happened?,synthetic_template
+project,How did you handle the scalability plan while building your team?,synthetic_template
+scenario,Your team notices that a classifier is biased against one group. How do you respond?,synthetic_template
+technical,When would you avoid using Kafka?,synthetic_template
+hr,How would you explain your preferred team size to us?,synthetic_template
+technical,How do you choose the right library for a Power BI problem?,synthetic_template
+project,Walk me through the evaluation metrics in the machine learning you built.,synthetic_template
+scenario,Your team notices that your API becomes slow after a traffic spike. How do you respond?,synthetic_template
+technical,Compare JavaScript with deep learning and explain the trade-offs.,synthetic_template
+technical,How do you handle version upgrades in HTML?,synthetic_template
+behavioral,Can you share an experience where you missed a deadline?,synthetic_template
+project,What was the your own contribution in your college project?,synthetic_template
+scenario,Say your neural network stops improving after a few epochs. How would you investigate and fix it?,synthetic_template
+technical,Explain best practices for using React in production.,synthetic_template
+hr,What is your view on long-term plans?,synthetic_template
+technical,How do you handle version upgrades in Tableau?,synthetic_template
+behavioral,Describe a situation where you disagreed with a senior colleague.,synthetic_template
+project,Describe the architecture you chose for your college.,synthetic_template
+technical,How would you optimise a solution built with SQL?,synthetic_template
+technical,How do you choose the right library for a HTML problem?,synthetic_template
+behavioral,Give me an example of when you went beyond your job description.,synthetic_template
+project,What was the scalability plan in your capstone project?,synthetic_template
+scenario,Your team notices that your model's accuracy suddenly drops in production. How do you respond?,synthetic_template
+technical,Explain best practices for using machine learning in production.,synthetic_template
+hr,Describe your interest in this industry.,synthetic_template
+technical,How do you handle memory problems in data structures?,synthetic_template
+behavioral,Can you share an experience where you took the lead on a task?,synthetic_template
+project,Describe the biggest challenge you chose for your personal.,synthetic_template
+scenario,What would you do if two teammates disagree on the approach?,synthetic_template
+technical,Can you describe the architecture behind Django?,synthetic_template
+hr,How important is personality at work to you?,synthetic_template
+hr,What do you know about our industry?,synthetic_template
+technical,How would you decide which tool to use with TypeScript?,synthetic_template
+behavioral,Describe a situation where you handled a demanding client.,synthetic_template
+project,Describe the design decisions you chose for your machine learning.,synthetic_template
+scenario,Imagine a key feature turns out to leak the target. What would you do?,synthetic_template
+technical,How do you test code or systems that rely on data structures?,synthetic_template
+hr,How important is long-term plans to you?,synthetic_template
+technical,How do you choose the right model for a Excel problem?,synthetic_template
+project,Walk me through the design decisions in the team you built.,synthetic_template
+technical,Compare GraphQL with Tableau and explain the trade-offs.,synthetic_template
+technical,How do you choose the right algorithm for a recommendation systems problem?,synthetic_template
+behavioral,Give me an example of when you made an unpopular decision.,synthetic_template
+project,How did you handle the biggest challenge while building your data analysis?,synthetic_template
+technical,Can you describe the architecture behind system design?,synthetic_template
+hr,What is your view on notice period and availability?,synthetic_template
+hr,How do you handle a heavy workload?,synthetic_template
+technical,How would you decide which index to use with Kafka?,synthetic_template
+behavioral,Can you share an experience where you worked with a difficult person?,synthetic_template
+project,Explain the data pipeline of your web application project.,synthetic_template
+scenario,Suppose an experiment shows a small uplift that is not significant. How would you handle it?,synthetic_template
+technical,How would you optimise a solution built with Spring Boot?,synthetic_template
+hr,How important is ideal work culture to you?,synthetic_template
+behavioral,Give me an example of when you adapted to a sudden change in plans.,synthetic_template
+project,What was the biggest challenge in your capstone project?,synthetic_template
+scenario,What would you do if your query takes minutes on a growing table?,synthetic_template
+technical,What security considerations apply when using Power BI?,synthetic_template
+hr,How important is interest in this industry to you?,synthetic_template
+hr,Do you have any concerns about the role for us?,synthetic_template
+technical,How would you decide which configuration to use with Pandas?,synthetic_template
+behavioral,Describe a situation where you adapted to a sudden change in plans.,synthetic_template
+project,Walk me through the technology stack in the internship you built.,synthetic_template
+technical,What are the key concepts you should know about data structures?,synthetic_template
+hr,Describe your notice period and availability.,synthetic_template
+technical,How do you choose the right library for a Kubernetes problem?,synthetic_template
+behavioral,Tell me about a time when you worked under heavy pressure.,synthetic_template
+project,How did you handle the data pipeline while building your capstone?,synthetic_template
+scenario,Your team notices that a colleague claims a correlation proves causation. How do you respond?,synthetic_template
+technical,What are common pitfalls when working with NLP?,synthetic_template
+hr,What kind of team member do you want to become?,synthetic_template
+technical,How do you choose the right library for a data cleaning problem?,synthetic_template
+behavioral,Give me an example of when you improved how your team worked.,synthetic_template
+project,Describe the architecture you chose for your open-source.,synthetic_template
+technical,When would you avoid using JavaScript?,synthetic_template
+hr,Describe your salary expectations.,synthetic_template
+hr,Are you comfortable with night shifts?,synthetic_template
+technical,How would you decide which tool to use with feature engineering?,synthetic_template
+project,What was the design decisions in your web application project?,synthetic_template
+scenario,What would you do if a deployed model must run on limited hardware?,synthetic_template
+technical,When would you avoid using NLP?,synthetic_template
+technical,How do you handle missing values in Docker?,synthetic_template
+behavioral,Give me an example of when you disagreed with a senior colleague.,synthetic_template
+project,Describe the user feedback you chose for your web application.,synthetic_template
+scenario,Your team notices that a stakeholder asks for a result by tomorrow but the data is messy. How do you respond?,synthetic_template
+technical,What security considerations apply when using Tableau?,synthetic_template
+hr,Tell us about your work-life balance and how it fits this company.,synthetic_template
+technical,How would you decide which configuration to use with SQL?,synthetic_template
+project,Describe the limitations you chose for your final year.,synthetic_template
+technical,Explain how machine learning works internally.,synthetic_template
+technical,How do you choose the right library for a scikit-learn problem?,synthetic_template
+behavioral,Give me an example of when you convinced a sceptical stakeholder.,synthetic_template
+project,Explain the scalability plan of your internship project.,synthetic_template
+technical,How would you optimise a solution built with recommendation systems?,synthetic_template
+hr,Tell us about your preferred team size and how it fits this company.,synthetic_template
+hr,How do you handle criticism from a manager?,synthetic_template
+technical,How do you choose the right chart for a Python problem?,synthetic_template
+behavioral,Think of an occasion when you worked with a difficult person. What happened?,synthetic_template
+project,How did you handle the architecture while building your machine learning?,synthetic_template
+scenario,Consider a case where your pipeline fails every night at the same step. What is your approach?,synthetic_template
+technical,How would you decide which index to use with data visualization?,synthetic_template
+project,Describe the testing approach you chose for your capstone.,synthetic_template
+scenario,Suppose a stakeholder asks for a result by tomorrow but the data is messy. How would you handle it?,synthetic_template
+technical,How would you optimise a solution built with Tableau?,synthetic_template
+hr,How would you explain your learning attitude to us?,synthetic_template
+technical,How do you choose the right data structure for a object-oriented programming problem?,synthetic_template
+project,How did you handle the technology stack while building your team?,synthetic_template
+technical,What is the difference between basic and advanced usage of time series forecasting?,synthetic_template
+hr,How important is expectation from your manager to you?,synthetic_template
+technical,How would you decide which tool to use with Excel?,synthetic_template
+behavioral,Give me an example of when you helped a colleague who was falling behind.,synthetic_template
+project,Walk me through the limitations in the college you built.,synthetic_template
+scenario,Suppose your neural network stops improving after a few epochs. How would you handle it?,synthetic_template
+technical,What security considerations apply when using machine learning?,synthetic_template
+hr,Tell us about your personality at work and how it fits this company.,synthetic_template
+hr,How would you decide between two job offers?,synthetic_template
+project,Describe the user feedback you chose for your personal.,synthetic_template
+scenario,Imagine your API becomes slow after a traffic spike. What would you do?,synthetic_template
+technical,How would you debug a performance problem involving scikit-learn?,synthetic_template
+hr,Tell us about your interest in this industry and how it fits this company.,synthetic_template
+technical,How would you decide which framework to use with deep learning?,synthetic_template
+project,Walk me through the design decisions in the capstone you built.,synthetic_template
+technical,What are common pitfalls when working with Pandas?,synthetic_template
+hr,What is your view on attitude to feedback?,synthetic_template
+technical,How do you choose the right data structure for a Spring Boot problem?,synthetic_template
+project,Describe the team structure you chose for your internship.,synthetic_template
+scenario,Suppose a classifier is biased against one group. How would you handle it?,synthetic_template
+technical,Can you describe the architecture behind NLP?,synthetic_template
+behavioral,Give me an example of when you mentored a junior.,synthetic_template
+project,Walk me through the data pipeline in the personal you built.,synthetic_template
+scenario,Scenario: you discover a serious bug a day before the deadline. Walk me through your next steps.,synthetic_template
+technical,What security considerations apply when using model deployment?,synthetic_template
+hr,What is your view on learning attitude?,synthetic_template
+technical,How would you decide which configuration to use with feature engineering?,synthetic_template
+behavioral,Tell me about a time when you received harsh feedback.,synthetic_template
+project,What was the architecture in your open-source project?,synthetic_template
+scenario,Say a dashboard shows numbers that do not match the database. How would you investigate and fix it?,synthetic_template
+hr,How would you explain your expectation from your manager to us?,synthetic_template
+technical,How do you choose the right algorithm for a Flask problem?,synthetic_template
+project,What was the technology stack in your college project?,synthetic_template
+scenario,Suppose your query takes minutes on a growing table. How would you handle it?,synthetic_template
+technical,What are the advantages and limitations of data structures?,synthetic_template
+hr,How important is attitude to feedback to you?,synthetic_template
+technical,How do you handle memory problems in React?,synthetic_template
+behavioral,Can you share an experience where you mentored a junior?,synthetic_template
+project,What was the data pipeline in your college project?,synthetic_template
+scenario,Imagine two teammates disagree on the approach. What would you do?,synthetic_template
+hr,What is your view on expectation from your manager?,synthetic_template
+hr,How would you decide between a higher salary and a better role?,synthetic_template
+technical,How would you decide which configuration to use with React?,synthetic_template
+behavioral,Tell me about a time when you worked with a difficult person.,synthetic_template
+project,What was the team structure in your college project?,synthetic_template
+technical,When would you avoid using machine learning?,synthetic_template
+hr,What do you know about our mission and values?,synthetic_template
+technical,How do you choose the right chart for a REST APIs problem?,synthetic_template
+project,How did you handle the limitations while building your college?,synthetic_template
+scenario,Scenario: a dashboard shows numbers that do not match the database. Walk me through your next steps.,synthetic_template
+technical,Explain how Django works internally.,synthetic_template
+hr,Tell us about your reasons for changing jobs and how it fits this company.,synthetic_template
+technical,How do you handle version upgrades in Excel?,synthetic_template
+behavioral,Tell me about a time when you helped a colleague who was falling behind.,synthetic_template
+project,Describe the architecture you chose for your final year.,synthetic_template
+scenario,Say the client changes the requirements halfway through. How would you investigate and fix it?,synthetic_template
+technical,Write down the steps to set up and configure Spring Boot for a new team.,synthetic_template
+technical,How would you decide which framework to use with Linux?,synthetic_template
+behavioral,Describe a situation where you had to say no to a request.,synthetic_template
+project,Describe the your own contribution you chose for your internship.,synthetic_template
+scenario,Imagine your model's accuracy suddenly drops in production. What would you do?,synthetic_template
+technical,How would you decide which framework to use with Kafka?,synthetic_template
+behavioral,Can you share an experience where you managed conflicting priorities?,synthetic_template
+project,Describe the limitations you chose for your capstone.,synthetic_template
+scenario,Your team notices that the labels in your dataset look unreliable. How do you respond?,synthetic_template
+technical,What security considerations apply when using React?,synthetic_template
+technical,How do you handle errors and exceptions in XGBoost?,synthetic_template
+project,What was the limitations in your internship project?,synthetic_template
+technical,Compare Linux with ETL and explain the trade-offs.,synthetic_template
+hr,How important is notice period and availability to you?,synthetic_template
+technical,How do you handle errors and exceptions in system design?,synthetic_template
+behavioral,Can you share an experience where you received harsh feedback?,synthetic_template
+project,How did you handle the design decisions while building your capstone?,synthetic_template
+technical,How do you test code or systems that rely on Power BI?,synthetic_template
+hr,How would you explain your motivation for applying to us?,synthetic_template
+behavioral,Think of an occasion when you resolved a disagreement in your team. What happened?,synthetic_template
+project,Describe the results you chose for your team.,synthetic_template
+scenario,Scenario: a stakeholder asks for a result by tomorrow but the data is messy. Walk me through your next steps.,synthetic_template
+hr,How do you handle unclear requirements?,synthetic_template
+technical,How do you handle memory problems in GraphQL?,synthetic_template
+project,What was the scalability plan in your team project?,synthetic_template
+technical,Write down the steps to set up and configure Linux for a new team.,synthetic_template
+technical,How do you choose the right model for a data visualization problem?,synthetic_template
+behavioral,Give me an example of when you managed conflicting priorities.,synthetic_template
+project,Explain the evaluation metrics of your internship project.,synthetic_template
+scenario,Consider a case where an experiment shows a small uplift that is not significant. What is your approach?,synthetic_template
+technical,What security considerations apply when using deep learning?,synthetic_template
+hr,Are you comfortable with frequent travel?,synthetic_template
+technical,How would you decide which configuration to use with NLP?,synthetic_template
+behavioral,Tell me about a time when you had to say no to a request.,synthetic_template
+project,Walk me through the dataset used in the open-source you built.,synthetic_template
+technical,How would you optimise a solution built with CI/CD?,synthetic_template
+hr,Tell us about your learning attitude and how it fits this company.,synthetic_template
+technical,How do you handle concurrency in Terraform?,synthetic_template
+behavioral,Think of an occasion when you adapted to a sudden change in plans. What happened?,synthetic_template
+project,Explain the biggest challenge of your college project.,synthetic_template
+scenario,Consider a case where a dashboard shows numbers that do not match the database. What is your approach?,synthetic_template
+technical,When would you avoid using Python?,synthetic_template
+hr,Do you have any doubts for us?,synthetic_template
+technical,How do you choose the right data structure for a data structures problem?,synthetic_template
+project,Walk me through the results in the team you built.,synthetic_template
+technical,What is the difference between basic and advanced usage of NLP?,synthetic_template
+hr,Describe your long-term plans.,synthetic_template
+technical,How do you choose the right model for a TensorFlow problem?,synthetic_template
+behavioral,Give me an example of when you took the lead on a task.,synthetic_template
+project,How did you handle the architecture while building your data analysis?,synthetic_template
+scenario,Suppose a new data source has a different format. How would you handle it?,synthetic_template
+technical,How would you debug a performance problem involving Excel?,synthetic_template
+technical,How do you choose the right model for a system design problem?,synthetic_template
+behavioral,Describe a situation where you convinced a sceptical stakeholder.,synthetic_template
+project,Walk me through the data pipeline in the team you built.,synthetic_template
+technical,How do you test code or systems that rely on AWS?,synthetic_template
+hr,How would you explain your reasons for changing jobs to us?,synthetic_template
+technical,How do you handle version upgrades in recommendation systems?,synthetic_template
+project,Describe the deployment process you chose for your open-source.,synthetic_template
+scenario,What would you do if a new data source has a different format?,synthetic_template
+technical,What are common pitfalls when working with ETL?,synthetic_template
+technical,How would you decide which framework to use with data visualization?,synthetic_template
+project,Explain the architecture of your data analysis project.,synthetic_template
+scenario,Say a key feature turns out to leak the target. How would you investigate and fix it?,synthetic_template
+technical,How would you decide which index to use with ETL?,synthetic_template
+behavioral,Think of an occasion when you learned something completely new in a short time. What happened?,synthetic_template
+project,Describe the evaluation metrics you chose for your final year.,synthetic_template
+technical,What are the advantages and limitations of system design?,synthetic_template
+hr,How would you explain your career goals to us?,synthetic_template
+hr,Are you comfortable with remote work?,synthetic_template
+technical,How do you choose the right library for a CSS problem?,synthetic_template
+behavioral,Can you share an experience where you convinced a sceptical stakeholder?,synthetic_template
+project,Describe the architecture you chose for your data analysis.,synthetic_template
+scenario,Imagine the client changes the requirements halfway through. What would you do?,synthetic_template
+technical,When would you avoid using Pandas?,synthetic_template
+hr,What is your view on personality at work?,synthetic_template
+technical,How would you decide which tool to use with data structures?,synthetic_template
+project,What was the results in your college project?,synthetic_template
+scenario,What would you do if the client changes the requirements halfway through?,synthetic_template
+technical,How would you optimise a solution built with data structures?,synthetic_template
+technical,How do you handle memory problems in object-oriented programming?,synthetic_template
+scenario,Consider a case where a report has duplicate and inconsistent records. What is your approach?,synthetic_template
+technical,Write down the steps to set up and configure machine learning for a new team.,synthetic_template
+hr,How important is salary expectations to you?,synthetic_template
+technical,How do you choose the right algorithm for a scikit-learn problem?,synthetic_template
+behavioral,Give me an example of when you recovered from a mistake at work.,synthetic_template
+project,How did you handle the limitations while building your web application?,synthetic_template
+scenario,Say a deployed model must run on limited hardware. How would you investigate and fix it?,synthetic_template
+technical,When would you avoid using React?,synthetic_template
+hr,Tell us about your attitude to feedback and how it fits this company.,synthetic_template
+hr,Are you comfortable with working on weekends?,synthetic_template
+technical,How would you decide which tool to use with REST APIs?,synthetic_template
+project,Walk me through the scalability plan in the web application you built.,synthetic_template
+scenario,Imagine a colleague claims a correlation proves causation. What would you do?,synthetic_template
+technical,What security considerations apply when using Django?,synthetic_template
+technical,How do you choose the right algorithm for a React problem?,synthetic_template
+project,Explain the testing approach of your final year project.,synthetic_template
+technical,Compare Django with Java and explain the trade-offs.,synthetic_template
+hr,Describe your ideal work culture.,synthetic_template
+technical,How do you choose the right design pattern for a object-oriented programming problem?,synthetic_template
+project,Describe the architecture you chose for your capstone.,synthetic_template
+technical,What are the advantages and limitations of JavaScript?,synthetic_template
+behavioral,Tell me about a time when you took the lead on a task.,synthetic_template
+project,How did you handle the limitations while building your team?,synthetic_template
+scenario,Imagine the labels in your dataset look unreliable. What would you do?,synthetic_template
+technical,When would you avoid using Java?,synthetic_template
+hr,Tell us about your career goals and how it fits this company.,synthetic_template
+technical,How do you choose the right design pattern for a machine learning problem?,synthetic_template
+project,What was the design decisions in your final year project?,synthetic_template
+technical,What security considerations apply when using testing?,synthetic_template
+technical,How would you decide which index to use with object-oriented programming?,synthetic_template
+project,Explain the your own contribution of your machine learning project.,synthetic_template
+scenario,Imagine your query takes minutes on a growing table. What would you do?,synthetic_template
+technical,How would you decide which configuration to use with CI/CD?,synthetic_template
+project,How did you handle the user feedback while building your college?,synthetic_template
+technical,What are common pitfalls when working with CSS?,synthetic_template
+technical,How do you choose the right chart for a Kubernetes problem?,synthetic_template
+project,What was the data pipeline in your capstone project?,synthetic_template
+scenario,Scenario: a key feature turns out to leak the target. Walk me through your next steps.,synthetic_template
+technical,Can you describe the architecture behind data visualization?,synthetic_template
+technical,How do you choose the right model for a deep learning problem?,synthetic_template
+project,What was the results in your internship project?,synthetic_template
+technical,What are common pitfalls when working with XGBoost?,synthetic_template
+technical,How do you choose the right algorithm for a object-oriented programming problem?,synthetic_template
+behavioral,Think of an occasion when you managed conflicting priorities. What happened?,synthetic_template
+project,How did you handle the technology stack while building your web application?,synthetic_template
+technical,Explain how SQL works internally.,synthetic_template
+technical,How do you handle missing values in object-oriented programming?,synthetic_template
+project,Walk me through the user feedback in the personal you built.,synthetic_template
+technical,What are the advantages and limitations of testing?,synthetic_template
+project,Describe the limitations you chose for your data analysis.,synthetic_template
+scenario,Your team notices that a report has duplicate and inconsistent records. How do you respond?,synthetic_template
+technical,How would you debug a performance problem involving data structures?,synthetic_template
+technical,How would you decide which framework to use with computer vision?,synthetic_template
+behavioral,Can you share an experience where you had to make a quick decision?,synthetic_template
+project,What was the evaluation metrics in your team project?,synthetic_template
+scenario,What would you do if you discover a serious bug a day before the deadline?,synthetic_template
+technical,Compare Kubernetes with data structures and explain the trade-offs.,synthetic_template
+technical,How do you choose the right model for a React problem?,synthetic_template
+scenario,Scenario: your query takes minutes on a growing table. Walk me through your next steps.,synthetic_template
+technical,How would you optimise a solution built with Linux?,synthetic_template
+technical,How would you decide which configuration to use with machine learning?,synthetic_template
+project,Explain the team structure of your open-source project.,synthetic_template
+technical,How do you handle errors and exceptions in TensorFlow?,synthetic_template
+project,Walk me through the technology stack in the open-source you built.,synthetic_template
+scenario,Suppose the client changes the requirements halfway through. How would you handle it?,synthetic_template
+technical,Compare Power BI with testing and explain the trade-offs.,synthetic_template
+technical,How do you handle memory problems in Pandas?,synthetic_template
+project,How did you handle the scalability plan while building your open-source?,synthetic_template
+scenario,Your team notices that your chatbot gives answers that are not in the documents. How do you respond?,synthetic_template
+technical,Can you describe the architecture behind REST APIs?,synthetic_template
+technical,How do you handle errors and exceptions in LLMs?,synthetic_template
+behavioral,Can you share an experience where you recovered from a mistake at work?,synthetic_template
+project,Walk me through the limitations in the data analysis you built.,synthetic_template
+scenario,Imagine a dashboard shows numbers that do not match the database. What would you do?,synthetic_template
+technical,Can you describe the architecture behind time series forecasting?,synthetic_template
+technical,How do you choose the right library for a machine learning problem?,synthetic_template
+behavioral,Can you share an experience where you resolved a disagreement in your team?,synthetic_template
+project,Describe the results you chose for your machine learning.,synthetic_template
+scenario,Scenario: a report has duplicate and inconsistent records. Walk me through your next steps.,synthetic_template
+technical,Compare time series forecasting with NLP and explain the trade-offs.,synthetic_template
+hr,How important is learning attitude to you?,synthetic_template
+technical,How do you handle memory problems in Redis?,synthetic_template
+project,Explain the architecture of your internship project.,synthetic_template
+technical,What are common pitfalls when working with Kafka?,synthetic_template
+technical,How do you choose the right chart for a system design problem?,synthetic_template
+scenario,Scenario: a colleague claims a correlation proves causation. Walk me through your next steps.,synthetic_template
+technical,How do you test code or systems that rely on SQL?,synthetic_template
+behavioral,Describe a situation where you resolved a disagreement in your team.,synthetic_template
+project,Describe the design decisions you chose for your capstone.,synthetic_template
+scenario,Suppose your model's accuracy suddenly drops in production. How would you handle it?,synthetic_template
+technical,Compare XGBoost with Power BI and explain the trade-offs.,synthetic_template
+hr,How would you explain your long-term plans to us?,synthetic_template
+technical,How do you handle large inputs in ETL?,synthetic_template
+project,How did you handle the technology stack while building your internship?,synthetic_template
+technical,How would you optimise a solution built with system design?,synthetic_template
+technical,How do you choose the right model for a JavaScript problem?,synthetic_template
+hr,How would you decide between a startup and a large company?,synthetic_template
+technical,How do you choose the right design pattern for a MongoDB problem?,synthetic_template
+project,Walk me through the scalability plan in the team you built.,synthetic_template
+technical,How would you debug a performance problem involving CI/CD?,synthetic_template
+technical,How do you choose the right library for a Kafka problem?,synthetic_template
+project,Explain the results of your internship project.,synthetic_template
+technical,Write down the steps to set up and configure GraphQL for a new team.,synthetic_template
+hr,What is your view on ideal work culture?,synthetic_template
+technical,How do you handle version upgrades in TypeScript?,synthetic_template
+project,What was the user feedback in your final year project?,synthetic_template
+technical,When would you avoid using statistics?,synthetic_template
+hr,Tell us about your motivation for applying and how it fits this company.,synthetic_template
+technical,How do you handle schema changes in Excel?,synthetic_template
+project,Explain the design decisions of your data analysis project.,synthetic_template
+technical,Can you describe the architecture behind AWS?,synthetic_template
+technical,How do you handle errors and exceptions in ETL?,synthetic_template
+behavioral,Describe a situation where you missed a deadline.,synthetic_template
+project,What was the testing approach in your machine learning project?,synthetic_template
+scenario,Your team notices that two teammates disagree on the approach. How do you respond?,synthetic_template
+technical,Can you describe the architecture behind Spark?,synthetic_template
+hr,How important is career goals to you?,synthetic_template
+technical,How do you choose the right model for a LLMs problem?,synthetic_template
+project,What was the technology stack in your open-source project?,synthetic_template
+scenario,Suppose your chatbot gives answers that are not in the documents. How would you handle it?,synthetic_template
+technical,What are common pitfalls when working with object-oriented programming?,synthetic_template
+hr,How do you prioritise learning goals?,synthetic_template
+technical,How do you handle large inputs in statistics?,synthetic_template
+project,Describe the biggest challenge you chose for your open-source.,synthetic_template
+scenario,Consider a case where your API becomes slow after a traffic spike. What is your approach?,synthetic_template
+technical,What is the difference between basic and advanced usage of Docker?,synthetic_template
+technical,How do you choose the right data structure for a TensorFlow problem?,synthetic_template
+project,Explain the results of your personal project.,synthetic_template
+scenario,What would you do if a key feature turns out to leak the target?,synthetic_template
+technical,When would you avoid using SQL?,synthetic_template
+hr,Describe your personality at work.,synthetic_template
+technical,How do you handle missing values in Kafka?,synthetic_template
+project,How did you handle the evaluation metrics while building your internship?,synthetic_template
+hr,Tell us about your long-term plans and how it fits this company.,synthetic_template
+technical,How would you decide which index to use with React?,synthetic_template
+behavioral,Tell me about a time when you missed a deadline.,synthetic_template
+project,What was the deployment process in your team project?,synthetic_template
+technical,Explain best practices for using HTML in production.,synthetic_template
+technical,How would you decide which framework to use with Java?,synthetic_template
+project,Explain the limitations of your final year project.,synthetic_template
+scenario,Your team notices that a new data source has a different format. How do you respond?,synthetic_template
+technical,How do you handle version upgrades in Power BI?,synthetic_template
+project,What was the biggest challenge in your web application project?,synthetic_template
+scenario,Suppose the labels in your dataset look unreliable. How would you handle it?,synthetic_template
+hr,What is your view on career goals?,synthetic_template
+technical,How would you decide which tool to use with Power BI?,synthetic_template
+behavioral,Can you share an experience where you went beyond your job description?,synthetic_template
+project,Walk me through the your own contribution in the college you built.,synthetic_template
+technical,What is the difference between basic and advanced usage of Kafka?,synthetic_template
+hr,How would you explain your work-life balance to us?,synthetic_template
+technical,How do you handle errors and exceptions in Spring Boot?,synthetic_template
+project,What was the team structure in your capstone project?,synthetic_template
+scenario,Your team notices that your pipeline fails every night at the same step. How do you respond?,synthetic_template
+technical,What are the key concepts you should know about Pandas?,synthetic_template
+technical,How would you decide which index to use with GraphQL?,synthetic_template
+technical,Explain best practices for using data structures in production.,synthetic_template
+technical,How would you decide which configuration to use with data visualization?,synthetic_template
+technical,Explain best practices for using Kafka in production.,synthetic_template
+behavioral,Describe a situation where you helped a colleague who was falling behind.,synthetic_template
+project,What was the biggest challenge in your college project?,synthetic_template
+scenario,Consider a case where your chatbot gives answers that are not in the documents. What is your approach?,synthetic_template
+technical,When would you avoid using recommendation systems?,synthetic_template
+technical,How would you decide which tool to use with Kubernetes?,synthetic_template
+technical,What are common pitfalls when working with Python?,synthetic_template
+hr,How would you explain your strengths and weaknesses to us?,synthetic_template
+technical,How would you decide which tool to use with Terraform?,synthetic_template
+project,Describe the results you chose for your college.,synthetic_template
+technical,What are the key concepts you should know about Linux?,synthetic_template
+technical,How would you decide which configuration to use with RAG?,synthetic_template
+behavioral,Give me an example of when you received harsh feedback.,synthetic_template
+project,Explain the technology stack of your college project.,synthetic_template
+scenario,Your team notices that you discover a serious bug a day before the deadline. How do you respond?,synthetic_template
+technical,When would you avoid using Spring Boot?,synthetic_template
+technical,How would you decide which framework to use with Docker?,synthetic_template
+behavioral,Tell me about a time when you learned something completely new in a short time.,synthetic_template
+project,How did you handle the team structure while building your data analysis?,synthetic_template
+scenario,Consider a case where a stakeholder asks for a result by tomorrow but the data is messy. What is your approach?,synthetic_template
+technical,How do you handle large inputs in object-oriented programming?,synthetic_template
+behavioral,Can you share an experience where you handled a demanding client?,synthetic_template
+project,What was the evaluation metrics in your open-source project?,synthetic_template
+scenario,Suppose you discover a serious bug a day before the deadline. How would you handle it?,synthetic_template
+technical,Compare CSS with Spark and explain the trade-offs.,synthetic_template
+technical,How do you choose the right chart for a TypeScript problem?,synthetic_template
+behavioral,Give me an example of when you missed a deadline.,synthetic_template
+project,What was the dataset used in your personal project?,synthetic_template
+technical,Compare RAG with HTML and explain the trade-offs.,synthetic_template
+technical,How do you choose the right data structure for a HTML problem?,synthetic_template
+behavioral,Describe a situation where you received harsh feedback.,synthetic_template
+project,What was the technology stack in your capstone project?,synthetic_template
+technical,How do you test code or systems that rely on data visualization?,synthetic_template
+hr,What is your view on strengths and weaknesses?,synthetic_template
+technical,How do you choose the right algorithm for a SQL problem?,synthetic_template
+project,Describe the data pipeline you chose for your open-source.,synthetic_template
+scenario,Consider a case where the client changes the requirements halfway through. What is your approach?,synthetic_template
+technical,When would you avoid using CSS?,synthetic_template
+technical,How do you handle concurrency in model deployment?,synthetic_template
+behavioral,Give me an example of when you learned something completely new in a short time.,synthetic_template
+project,Walk me through the data pipeline in the internship you built.,synthetic_template
+technical,How do you handle errors and exceptions in Spark?,synthetic_template
+behavioral,Think of an occasion when you received harsh feedback. What happened?,synthetic_template
+project,What was the deployment process in your data analysis project?,synthetic_template
+technical,How do you test code or systems that rely on object-oriented programming?,synthetic_template
+behavioral,Can you share an experience where you worked under heavy pressure?,synthetic_template
+project,How did you handle the technology stack while building your capstone?,synthetic_template
+scenario,Consider a case where your query takes minutes on a growing table. What is your approach?,synthetic_template
+technical,What security considerations apply when using Kubernetes?,synthetic_template
+technical,How do you handle concurrency in REST APIs?,synthetic_template
+project,Explain the deployment process of your open-source project.,synthetic_template
+technical,What is the difference between basic and advanced usage of Redis?,synthetic_template
+technical,How do you handle missing values in Spring Boot?,synthetic_template
+scenario,What would you do if an experiment shows a small uplift that is not significant?,synthetic_template
+technical,How would you debug a performance problem involving Spark?,synthetic_template
+technical,How do you choose the right algorithm for a GraphQL problem?,synthetic_template
+project,How did you handle the user feedback while building your capstone?,synthetic_template
+technical,How do you test code or systems that rely on testing?,synthetic_template
+technical,How do you choose the right algorithm for a model deployment problem?,synthetic_template
+project,Explain the scalability plan of your data analysis project.,synthetic_template
+technical,What are the advantages and limitations of Docker?,synthetic_template
+technical,How do you handle memory problems in A/B testing?,synthetic_template
+project,Describe the user feedback you chose for your machine learning.,synthetic_template
+technical,What are the key concepts you should know about data cleaning?,synthetic_template
+behavioral,Think of an occasion when you convinced a sceptical stakeholder. What happened?,synthetic_template
+project,Describe the testing approach you chose for your open-source.,synthetic_template
+technical,How do you test code or systems that rely on statistics?,synthetic_template
+hr,Tell us about your expectation from your manager and how it fits this company.,synthetic_template
+technical,How do you handle concurrency in data structures?,synthetic_template
+project,Explain the evaluation metrics of your data analysis project.,synthetic_template
+scenario,What would you do if your API becomes slow after a traffic spike?,synthetic_template
+technical,Can you describe the architecture behind CSS?,synthetic_template
+technical,How do you handle large inputs in Docker?,synthetic_template
+behavioral,Can you share an experience where you adapted to a sudden change in plans?,synthetic_template
+technical,What are the key concepts you should know about machine learning?,synthetic_template
+project,Describe the architecture you chose for your machine learning.,synthetic_template
+technical,What are the advantages and limitations of Linux?,synthetic_template
+project,How did you handle the results while building your machine learning?,synthetic_template
+technical,What is the difference between basic and advanced usage of Spring Boot?,synthetic_template
+hr,Describe your learning attitude.,synthetic_template
+behavioral,Think of an occasion when you had to say no to a request. What happened?,synthetic_template
+project,Walk me through the scalability plan in the machine learning you built.,synthetic_template
+technical,Can you describe the architecture behind testing?,synthetic_template
+technical,How do you choose the right model for a data structures problem?,synthetic_template
+behavioral,Describe a situation where you recovered from a mistake at work.,synthetic_template
+project,Walk me through the design decisions in the data analysis you built.,synthetic_template
+scenario,Say your chatbot gives answers that are not in the documents. How would you investigate and fix it?,synthetic_template
+technical,What are common pitfalls when working with TypeScript?,synthetic_template
+technical,How would you decide which configuration to use with Excel?,synthetic_template
+technical,Write down the steps to set up and configure RAG for a new team.,synthetic_template
+technical,How would you decide which index to use with Terraform?,synthetic_template
+behavioral,Give me an example of when you resolved a disagreement in your team.,synthetic_template
+project,Explain the data pipeline of your personal project.,synthetic_template
+scenario,Imagine a stakeholder asks for a result by tomorrow but the data is messy. What would you do?,synthetic_template
+technical,Explain how REST APIs works internally.,synthetic_template
+technical,How do you handle concurrency in Docker?,synthetic_template
+project,What was the design decisions in your machine learning project?,synthetic_template
+scenario,Your team notices that your training data has many missing values. How do you respond?,synthetic_template
+technical,Explain best practices for using Pandas in production.,synthetic_template
+behavioral,Can you share an experience where you had to say no to a request?,synthetic_template
+project,How did you handle the data pipeline while building your machine learning?,synthetic_template
+project,Walk me through the team structure in the internship you built.,synthetic_template
+technical,How would you debug a performance problem involving XGBoost?,synthetic_template
+technical,How do you choose the right model for a NLP problem?,synthetic_template
+behavioral,Describe a situation where you mentored a junior.,synthetic_template
+project,Describe the limitations you chose for your open-source.,synthetic_template
+technical,How do you handle errors and exceptions in NLP?,synthetic_template
+project,What was the user feedback in your data analysis project?,synthetic_template
+technical,What are the advantages and limitations of TensorFlow?,synthetic_template
+technical,How do you handle missing values in TypeScript?,synthetic_template
+project,Describe the dataset used you chose for your college.,synthetic_template
+scenario,Your team notices that an experiment shows a small uplift that is not significant. How do you respond?,synthetic_template
+project,Explain the biggest challenge of your capstone project.,synthetic_template
+technical,When would you avoid using Excel?,synthetic_template
+hr,How do you handle workplace stress?,synthetic_template
+technical,How would you decide which configuration to use with Docker?,synthetic_template
+project,What was the design decisions in your capstone project?,synthetic_template
+scenario,Say your model's accuracy suddenly drops in production. How would you investigate and fix it?,synthetic_template
+technical,When would you avoid using Spark?,synthetic_template
+hr,How important is strengths and weaknesses to you?,synthetic_template
+technical,How do you choose the right data structure for a MongoDB problem?,synthetic_template
+behavioral,Tell me about a time when you improved how your team worked.,synthetic_template
+project,Explain the biggest challenge of your team project.,synthetic_template
+technical,What are the key concepts you should know about Python?,synthetic_template
+technical,How do you choose the right data structure for a ETL problem?,synthetic_template
+project,What was the your own contribution in your capstone project?,synthetic_template
+technical,How do you choose the right algorithm for a Excel problem?,synthetic_template
+project,Walk me through the your own contribution in the open-source you built.,synthetic_template
+technical,How do you test code or systems that rely on Spring Boot?,synthetic_template
+technical,How would you decide which configuration to use with Python?,synthetic_template
+project,How did you handle the scalability plan while building your web application?,synthetic_template
+technical,Explain how Java works internally.,synthetic_template
+technical,How would you decide which framework to use with LLMs?,synthetic_template
+project,Explain the limitations of your open-source project.,synthetic_template
+scenario,Imagine your neural network stops improving after a few epochs. What would you do?,synthetic_template
+technical,When would you avoid using data structures?,synthetic_template
+hr,What is your view on preferred team size?,synthetic_template
+technical,How do you handle memory problems in statistics?,synthetic_template
+project,Walk me through the deployment process in the personal you built.,synthetic_template
+technical,Write down the steps to set up and configure data structures for a new team.,synthetic_template
+technical,How do you handle version upgrades in ETL?,synthetic_template
+project,Walk me through the technology stack in the college you built.,synthetic_template
+technical,What is the difference between basic and advanced usage of model deployment?,synthetic_template
+technical,How do you handle version upgrades in object-oriented programming?,synthetic_template
+project,Explain the scalability plan of your machine learning project.,synthetic_template
+technical,How would you optimise a solution built with Redis?,synthetic_template
+hr,Describe your expectation from your manager.,synthetic_template
+technical,How do you choose the right algorithm for a machine learning problem?,synthetic_template
+project,Walk me through the user feedback in the open-source you built.,synthetic_template
+technical,Compare recommendation systems with SQL and explain the trade-offs.,synthetic_template
+technical,How would you decide which index to use with feature engineering?,synthetic_template
+project,Describe the deployment process you chose for your final year.,synthetic_template
+technical,Compare CSS with object-oriented programming and explain the trade-offs.,synthetic_template
+technical,How do you choose the right chart for a LLMs problem?,synthetic_template
+project,What was the evaluation metrics in your final year project?,synthetic_template
+scenario,Scenario: a new data source has a different format. Walk me through your next steps.,synthetic_template
+technical,Write down the steps to set up and configure React for a new team.,synthetic_template
+scenario,Scenario: a classifier is biased against one group. Walk me through your next steps.,synthetic_template
+technical,Can you describe the architecture behind Docker?,synthetic_template
+hr,What is your view on interest in this industry?,synthetic_template
+technical,How do you choose the right algorithm for a Pandas problem?,synthetic_template
+project,Describe the biggest challenge you chose for your final year.,synthetic_template
+scenario,Consider a case where a colleague claims a correlation proves causation. What is your approach?,synthetic_template
+technical,Can you describe the architecture behind Python?,synthetic_template
+technical,How would you decide which index to use with statistics?,synthetic_template
+technical,How do you test code or systems that rely on system design?,synthetic_template
+behavioral,Think of an occasion when you made an unpopular decision. What happened?,synthetic_template
+project,How did you handle the your own contribution while building your web application?,synthetic_template
+technical,What is the difference between basic and advanced usage of Python?,synthetic_template
+technical,How do you choose the right data structure for a Spark problem?,synthetic_template
+project,What was the technology stack in your internship project?,synthetic_template
+scenario,What would you do if your training data has many missing values?,synthetic_template
+technical,What are the key concepts you should know about Spark?,synthetic_template
+technical,What is the difference between basic and advanced usage of HTML?,synthetic_template
+technical,How do you choose the right algorithm for a NLP problem?,synthetic_template
+project,How did you handle the evaluation metrics while building your capstone?,synthetic_template
+scenario,Consider a case where your training data has many missing values. What is your approach?,synthetic_template
+technical,What security considerations apply when using system design?,synthetic_template
+technical,How do you handle errors and exceptions in microservices?,synthetic_template
+project,Walk me through the data pipeline in the final year you built.,synthetic_template
+technical,What are the key concepts you should know about Terraform?,synthetic_template
+project,Explain the deployment process of your capstone project.,synthetic_template
+scenario,Scenario: an experiment shows a small uplift that is not significant. Walk me through your next steps.,synthetic_template
+technical,How would you optimise a solution built with Kafka?,synthetic_template
+technical,How do you choose the right design pattern for a Tableau problem?,synthetic_template
+project,What was the limitations in your final year project?,synthetic_template
+technical,Write down the steps to set up and configure NLP for a new team.,synthetic_template
+behavioral,Give me an example of when you handled a demanding client.,synthetic_template
+project,How did you handle the user feedback while building your final year?,synthetic_template
+technical,Write down the steps to set up and configure object-oriented programming for a new team.,synthetic_template
+behavioral,Think of an occasion when you worked under heavy pressure. What happened?,synthetic_template
+project,What was the user feedback in your capstone project?,synthetic_template
+scenario,Imagine an experiment shows a small uplift that is not significant. What would you do?,synthetic_template
+technical,What is the difference between basic and advanced usage of TypeScript?,synthetic_template
+behavioral,Think of an occasion when you improved how your team worked. What happened?,synthetic_template
+project,Describe the dataset used you chose for your capstone.,synthetic_template
+scenario,Imagine you discover a serious bug a day before the deadline. What would you do?,synthetic_template
+technical,What is the difference between basic and advanced usage of Pandas?,synthetic_template
+scenario,Scenario: your chatbot gives answers that are not in the documents. Walk me through your next steps.,synthetic_template
+technical,How do you choose the right model for a XGBoost problem?,synthetic_template
+behavioral,Give me an example of when you worked under heavy pressure.,synthetic_template
+project,How did you handle the limitations while building your capstone?,synthetic_template
+scenario,Suppose a deployed model must run on limited hardware. How would you handle it?,synthetic_template
+technical,What security considerations apply when using JavaScript?,synthetic_template
+technical,How do you handle memory problems in Git?,synthetic_template
+project,Explain the deployment process of your final year project.,synthetic_template
+technical,What is the difference between basic and advanced usage of Linux?,synthetic_template
+project,Describe the technology stack you chose for your data analysis.,synthetic_template
+scenario,Suppose two teammates disagree on the approach. How would you handle it?,synthetic_template
+technical,How do you choose the right model for a scikit-learn problem?,synthetic_template
+project,Explain the deployment process of your internship project.,synthetic_template
+scenario,What would you do if a classifier is biased against one group?,synthetic_template
+technical,How do you choose the right library for a TypeScript problem?,synthetic_template
+behavioral,Think of an occasion when you took the lead on a task. What happened?,synthetic_template
+project,Explain the results of your data analysis project.,synthetic_template
+technical,How would you optimise a solution built with time series forecasting?,synthetic_template
+technical,How do you handle large inputs in Java?,synthetic_template
+behavioral,Tell me about a time when you disagreed with a senior colleague.,synthetic_template
+technical,How do you handle concurrency in React?,synthetic_template
+project,What was the results in your web application project?,synthetic_template
+technical,How would you debug a performance problem involving Kubernetes?,synthetic_template
+technical,How do you choose the right library for a Django problem?,synthetic_template
+project,What was the deployment process in your capstone project?,synthetic_template
+scenario,Your team notices that a dashboard shows numbers that do not match the database. How do you respond?,synthetic_template
+technical,Explain best practices for using NLP in production.,synthetic_template
+technical,How do you choose the right design pattern for a Excel problem?,synthetic_template
+project,Walk me through the dataset used in the capstone you built.,synthetic_template
+scenario,Your team notices that the client changes the requirements halfway through. How do you respond?,synthetic_template
+technical,How would you optimise a solution built with Docker?,synthetic_template
+hr,Describe your career goals.,synthetic_template
+technical,How do you handle large inputs in A/B testing?,synthetic_template
+project,How did you handle the deployment process while building your college?,synthetic_template
+technical,What are the key concepts you should know about Git?,synthetic_template
+technical,Compare Excel with system design and explain the trade-offs.,synthetic_template
+hr,How would you explain your ideal work culture to us?,synthetic_template
+technical,How would you decide which index to use with JavaScript?,synthetic_template
+project,Describe the evaluation metrics you chose for your capstone.,synthetic_template
+technical,Write down the steps to set up and configure HTML for a new team.,synthetic_template
+technical,How do you handle schema changes in statistics?,synthetic_template
+project,How did you handle the data pipeline while building your team?,synthetic_template
+technical,What security considerations apply when using REST APIs?,synthetic_template
+technical,How would you decide which index to use with TensorFlow?,synthetic_template
+behavioral,Tell me about a time when you had to make a quick decision.,synthetic_template
+project,Describe the data pipeline you chose for your web application.,synthetic_template
+technical,Can you describe the architecture behind recommendation systems?,synthetic_template
+technical,How do you handle schema changes in GraphQL?,synthetic_template
+project,Explain the architecture of your capstone project.,synthetic_template
+technical,How would you debug a performance problem involving recommendation systems?,synthetic_template
+technical,How do you handle version upgrades in Docker?,synthetic_template
+project,What was the dataset used in your data analysis project?,synthetic_template
+project,How did you handle the deployment process while building your web application?,synthetic_template
+scenario,Say an experiment shows a small uplift that is not significant. How would you investigate and fix it?,synthetic_template
+technical,How would you optimise a solution built with GraphQL?,synthetic_template
+technical,How do you choose the right chart for a XGBoost problem?,synthetic_template
+project,How did you handle the dataset used while building your data analysis?,synthetic_template
+scenario,Consider a case where your model's accuracy suddenly drops in production. What is your approach?,synthetic_template
+technical,Explain how data structures works internally.,synthetic_template
+hr,Describe your attitude to feedback.,synthetic_template
+technical,How would you decide which index to use with system design?,synthetic_template
+project,Describe the data pipeline you chose for your college.,synthetic_template
+scenario,What would you do if your chatbot gives answers that are not in the documents?,synthetic_template
+technical,How do you choose the right data structure for a NLP problem?,synthetic_template
+project,Walk me through the technology stack in the web application you built.,synthetic_template
+technical,Compare React with HTML and explain the trade-offs.,synthetic_template
+technical,How do you handle errors and exceptions in SQL?,synthetic_template
+project,How did you handle the architecture while building your team?,synthetic_template
+technical,What are the advantages and limitations of Pandas?,synthetic_template
+technical,How would you decide which tool to use with Flask?,synthetic_template
+project,Explain the dataset used of your machine learning project.,synthetic_template
+technical,What are the advantages and limitations of RAG?,synthetic_template
+technical,How would you decide which index to use with AWS?,synthetic_template
+project,Walk me through the deployment process in the machine learning you built.,synthetic_template
+technical,What are the key concepts you should know about statistics?,synthetic_template
+technical,How would you decide which framework to use with A/B testing?,synthetic_template
+project,Describe the dataset used you chose for your internship.,synthetic_template
+technical,How would you debug a performance problem involving Docker?,synthetic_template
+behavioral,Can you share an experience where you disagreed with a senior colleague?,synthetic_template
+project,Describe the your own contribution you chose for your team.,synthetic_template
+technical,Explain best practices for using JavaScript in production.,synthetic_template
+technical,How would you decide which tool to use with time series forecasting?,synthetic_template
+project,Describe the data pipeline you chose for your final year.,synthetic_template
+technical,How do you handle version upgrades in machine learning?,synthetic_template
+behavioral,Give me an example of when you worked with a difficult person.,synthetic_template
+project,Explain the limitations of your team project.,synthetic_template
+technical,What are the advantages and limitations of CSS?,synthetic_template
+technical,How do you handle missing values in MongoDB?,synthetic_template
+project,How did you handle the scalability plan while building your machine learning?,synthetic_template
+scenario,What would you do if your pipeline fails every night at the same step?,synthetic_template
+technical,When would you avoid using Git?,synthetic_template
+technical,How do you choose the right chart for a microservices problem?,synthetic_template
+behavioral,Describe a situation where you made an unpopular decision.,synthetic_template
+project,Describe the scalability plan you chose for your web application.,synthetic_template
+technical,What are the key concepts you should know about Tableau?,synthetic_template
+technical,How do you handle large inputs in deep learning?,synthetic_template
+project,How did you handle the results while building your team?,synthetic_template
+technical,Explain best practices for using testing in production.,synthetic_template
+technical,How do you handle schema changes in Spring Boot?,synthetic_template
+behavioral,Tell me about a time when you convinced a sceptical stakeholder.,synthetic_template
+technical,What are the advantages and limitations of time series forecasting?,synthetic_template
+project,Explain the team structure of your capstone project.,synthetic_template
+technical,Explain best practices for using data cleaning in production.,synthetic_template
+project,Explain the evaluation metrics of your web application project.,synthetic_template
+technical,Compare React with microservices and explain the trade-offs.,synthetic_template
+project,Explain the technology stack of your team project.,synthetic_template
+technical,When would you avoid using model deployment?,synthetic_template
+project,What was the architecture in your team project?,synthetic_template
+scenario,Say a report has duplicate and inconsistent records. How would you investigate and fix it?,synthetic_template
+technical,What are the key concepts you should know about object-oriented programming?,synthetic_template
+technical,How would you decide which configuration to use with JavaScript?,synthetic_template
+project,Walk me through the evaluation metrics in the internship you built.,synthetic_template
+technical,How would you debug a performance problem involving MongoDB?,synthetic_template
+project,Walk me through the design decisions in the open-source you built.,synthetic_template
+technical,How would you optimise a solution built with RAG?,synthetic_template
+technical,How would you decide which index to use with Flask?,synthetic_template
+project,Walk me through the architecture in the data analysis you built.,synthetic_template
+technical,What is the difference between basic and advanced usage of A/B testing?,synthetic_template
+technical,How do you handle schema changes in NLP?,synthetic_template
+project,Describe the biggest challenge you chose for your web application.,synthetic_template
+technical,How do you handle large inputs in microservices?,synthetic_template
+technical,What are common pitfalls when working with React?,synthetic_template
+technical,How would you decide which index to use with computer vision?,synthetic_template
+project,Describe the limitations you chose for your internship.,synthetic_template
+scenario,What would you do if a colleague claims a correlation proves causation?,synthetic_template
+technical,Explain best practices for using RAG in production.,synthetic_template
+project,What was the data pipeline in your team project?,synthetic_template
+technical,Compare microservices with Docker and explain the trade-offs.,synthetic_template
+technical,How do you choose the right design pattern for a GraphQL problem?,synthetic_template
+project,Describe the user feedback you chose for your internship.,synthetic_template
+technical,What are the advantages and limitations of React?,synthetic_template
+project,How did you handle the deployment process while building your machine learning?,synthetic_template
+scenario,Consider a case where a classifier is biased against one group. What is your approach?,synthetic_template
+technical,Explain best practices for using scikit-learn in production.,synthetic_template
+technical,How do you handle concurrency in Kubernetes?,synthetic_template
+technical,Explain how NLP works internally.,synthetic_template
+technical,How would you debug a performance problem involving CSS?,synthetic_template
+technical,How do you handle version upgrades in LLMs?,synthetic_template
+technical,What are the advantages and limitations of Python?,synthetic_template
+technical,How do you choose the right library for a Pandas problem?,synthetic_template
+technical,When would you avoid using time series forecasting?,synthetic_template
+technical,How do you handle schema changes in Power BI?,synthetic_template
+project,Explain the evaluation metrics of your college project.,synthetic_template
+technical,What is the difference between basic and advanced usage of MongoDB?,synthetic_template
+project,What was the dataset used in your college project?,synthetic_template
+technical,How do you choose the right model for a Python problem?,synthetic_template
+project,How did you handle the user feedback while building your open-source?,synthetic_template
+technical,Explain best practices for using deep learning in production.,synthetic_template
+technical,Can you describe the architecture behind machine learning?,synthetic_template
+project,Walk me through the results in the final year you built.,synthetic_template
+technical,What security considerations apply when using Pandas?,synthetic_template
+technical,How do you choose the right data structure for a scikit-learn problem?,synthetic_template
+project,Describe the data pipeline you chose for your team.,synthetic_template
+scenario,Scenario: the client changes the requirements halfway through. Walk me through your next steps.,synthetic_template
+technical,What are the advantages and limitations of statistics?,synthetic_template
+technical,How do you choose the right chart for a SQL problem?,synthetic_template
+technical,Compare React with Power BI and explain the trade-offs.,synthetic_template
+project,How did you handle the technology stack while building your data analysis?,synthetic_template
+technical,What security considerations apply when using CI/CD?,synthetic_template
+technical,How would you decide which configuration to use with REST APIs?,synthetic_template
+project,Explain the team structure of your personal project.,synthetic_template
+technical,How do you test code or systems that rely on machine learning?,synthetic_template
+project,How did you handle the deployment process while building your team?,synthetic_template
+technical,What is the difference between basic and advanced usage of testing?,synthetic_template
+technical,How would you decide which framework to use with ETL?,synthetic_template
+technical,Can you describe the architecture behind CI/CD?,synthetic_template
+technical,How do you choose the right library for a computer vision problem?,synthetic_template
+behavioral,Describe a situation where you improved how your team worked.,synthetic_template
+technical,What are the advantages and limitations of CI/CD?,synthetic_template
+scenario,Scenario: two teammates disagree on the approach. Walk me through your next steps.,synthetic_template
+technical,How would you debug a performance problem involving machine learning?,synthetic_template
+technical,How do you choose the right chart for a MongoDB problem?,synthetic_template
+scenario,Say a new data source has a different format. How would you investigate and fix it?,synthetic_template
+technical,Write down the steps to set up and configure Git for a new team.,synthetic_template
+technical,How do you handle schema changes in system design?,synthetic_template
+scenario,Imagine a classifier is biased against one group. What would you do?,synthetic_template
+hr,What is your view on motivation for applying?,synthetic_template
+technical,How do you handle memory problems in SQL?,synthetic_template
+technical,How would you debug a performance problem involving TypeScript?,synthetic_template
+project,What was the biggest challenge in your machine learning project?,synthetic_template
+project,Walk me through the limitations in the open-source you built.,synthetic_template
+technical,How do you test code or systems that rely on A/B testing?,synthetic_template
+project,What was the your own contribution in your personal project?,synthetic_template
+technical,When would you avoid using Terraform?,synthetic_template
+technical,How do you choose the right chart for a A/B testing problem?,synthetic_template
+project,Walk me through the design decisions in the college you built.,synthetic_template
+technical,How would you debug a performance problem involving React?,synthetic_template
+technical,How do you handle version upgrades in deep learning?,synthetic_template
+project,What was the data pipeline in your personal project?,synthetic_template
+scenario,Consider a case where a deployed model must run on limited hardware. What is your approach?,synthetic_template
+technical,Explain best practices for using CI/CD in production.,synthetic_template
+technical,How do you handle schema changes in XGBoost?,synthetic_template
+project,Explain the evaluation metrics of your final year project.,synthetic_template
+scenario,Your team notices that your query takes minutes on a growing table. How do you respond?,synthetic_template
+technical,How do you choose the right algorithm for a Kafka problem?,synthetic_template
+project,What was the scalability plan in your college project?,synthetic_template
+technical,Compare data structures with Spring Boot and explain the trade-offs.,synthetic_template
+hr,How do you handle tight deadlines?,synthetic_template
+technical,How do you handle errors and exceptions in CSS?,synthetic_template
+project,Walk me through the team structure in the final year you built.,synthetic_template
+project,How did you handle the dataset used while building your machine learning?,synthetic_template
+technical,How do you test code or systems that rely on Kafka?,synthetic_template
+technical,How do you choose the right chart for a feature engineering problem?,synthetic_template
+project,Walk me through the limitations in the internship you built.,synthetic_template
+technical,When would you avoid using ETL?,synthetic_template
+technical,How do you choose the right design pattern for a Python problem?,synthetic_template
+project,Walk me through the user feedback in the final year you built.,synthetic_template
+technical,What security considerations apply when using Java?,synthetic_template
+project,Explain the results of your capstone project.,synthetic_template
+technical,Explain best practices for using Docker in production.,synthetic_template
+technical,Explain how Terraform works internally.,synthetic_template
+technical,How would you decide which framework to use with model deployment?,synthetic_template
+project,Describe the data pipeline you chose for your capstone.,synthetic_template
+technical,Explain best practices for using CSS in production.,synthetic_template
+project,Walk me through the dataset used in the internship you built.,synthetic_template
+technical,How would you optimise a solution built with LLMs?,synthetic_template
+technical,How do you choose the right model for a ETL problem?,synthetic_template
+technical,Explain how MongoDB works internally.,synthetic_template
+project,What was the architecture in your web application project?,synthetic_template
+technical,What are the key concepts you should know about REST APIs?,synthetic_template
+technical,How do you choose the right algorithm for a Redis problem?,synthetic_template
+behavioral,Think of an occasion when you helped a colleague who was falling behind. What happened?,synthetic_template
+technical,How do you choose the right library for a A/B testing problem?,synthetic_template
+technical,What are the advantages and limitations of machine learning?,synthetic_template
+technical,How would you decide which tool to use with computer vision?,synthetic_template
+project,Describe the data pipeline you chose for your machine learning.,synthetic_template
+scenario,Your team notices that a key feature turns out to leak the target. How do you respond?,synthetic_template
+technical,Explain best practices for using Git in production.,synthetic_template
+technical,How do you choose the right library for a testing problem?,synthetic_template
+technical,How would you decide which framework to use with statistics?,synthetic_template
+technical,What security considerations apply when using Python?,synthetic_template
+project,Describe the design decisions you chose for your internship.,synthetic_template
+technical,When would you avoid using HTML?,synthetic_template
+technical,How would you decide which configuration to use with Flask?,synthetic_template
+technical,Explain how Pandas works internally.,synthetic_template
+technical,How do you handle large inputs in data visualization?,synthetic_template
+project,How did you handle the design decisions while building your internship?,synthetic_template
+scenario,Imagine your pipeline fails every night at the same step. What would you do?,synthetic_template
+project,Explain the design decisions of your college project.,synthetic_template
+technical,How would you decide which index to use with Git?,synthetic_template
+technical,How would you debug a performance problem involving REST APIs?,synthetic_template
+technical,How do you choose the right design pattern for a Linux problem?,synthetic_template
+scenario,Imagine a new data source has a different format. What would you do?,synthetic_template
+technical,How would you decide which tool to use with Django?,synthetic_template
+project,How did you handle the deployment process while building your internship?,synthetic_template
+technical,Compare React with machine learning and explain the trade-offs.,synthetic_template
+technical,How would you decide which tool to use with ETL?,synthetic_template
+project,How did you handle the testing approach while building your final year?,synthetic_template
+technical,Can you describe the architecture behind Power BI?,synthetic_template
+technical,How would you decide which tool to use with machine learning?,synthetic_template
+project,Describe the dataset used you chose for your final year.,synthetic_template
+scenario,Suppose a key feature turns out to leak the target. How would you handle it?,synthetic_template
+technical,When would you avoid using XGBoost?,synthetic_template
+technical,How do you choose the right model for a computer vision problem?,synthetic_template
+project,Explain the evaluation metrics of your open-source project.,synthetic_template
+technical,Compare object-oriented programming with TypeScript and explain the trade-offs.,synthetic_template
+technical,How do you choose the right library for a REST APIs problem?,synthetic_template
+project,Explain the design decisions of your personal project.,synthetic_template
+technical,What security considerations apply when using NLP?,synthetic_template
+technical,How would you decide which index to use with REST APIs?,synthetic_template
+project,Explain the testing approach of your web application project.,synthetic_template
+technical,How would you debug a performance problem involving time series forecasting?,synthetic_template
+project,Walk me through the biggest challenge in the open-source you built.,synthetic_template
+technical,Explain how Excel works internally.,synthetic_template
+technical,How do you handle missing values in Kubernetes?,synthetic_template
+project,What was the architecture in your internship project?,synthetic_template
+technical,How would you debug a performance problem involving model deployment?,synthetic_template
+technical,How would you decide which index to use with Excel?,synthetic_template
+scenario,Scenario: your pipeline fails every night at the same step. Walk me through your next steps.,synthetic_template
+technical,How do you choose the right chart for a JavaScript problem?,synthetic_template
+project,Explain the data pipeline of your open-source project.,synthetic_template
+scenario,What would you do if the labels in your dataset look unreliable?,synthetic_template
+technical,How do you choose the right data structure for a React problem?,synthetic_template
+project,Explain the data pipeline of your final year project.,synthetic_template
+technical,Compare JavaScript with TensorFlow and explain the trade-offs.,synthetic_template
+technical,How do you choose the right chart for a ETL problem?,synthetic_template
+technical,Explain best practices for using SQL in production.,synthetic_template
+technical,How would you decide which configuration to use with Tableau?,synthetic_template
+project,Describe the your own contribution you chose for your open-source.,synthetic_template
+technical,Can you describe the architecture behind SQL?,synthetic_template
+project,What was the design decisions in your data analysis project?,synthetic_template
+scenario,What would you do if a dashboard shows numbers that do not match the database?,synthetic_template
+technical,How do you handle concurrency in machine learning?,synthetic_template
+project,How did you handle the results while building your final year?,synthetic_template
+technical,Explain best practices for using LLMs in production.,synthetic_template
+project,How did you handle the design decisions while building your team?,synthetic_template
+technical,How would you optimise a solution built with data visualization?,synthetic_template
+project,Walk me through the your own contribution in the web application you built.,synthetic_template
+technical,How do you handle schema changes in time series forecasting?,synthetic_template
+project,Walk me through the data pipeline in the web application you built.,synthetic_template
+technical,How would you decide which tool to use with RAG?,synthetic_template
+scenario,Imagine a deployed model must run on limited hardware. What would you do?,synthetic_template
+technical,What is the difference between basic and advanced usage of data structures?,synthetic_template
+technical,How do you handle memory problems in microservices?,synthetic_template
+technical,What are the key concepts you should know about Excel?,synthetic_template
+project,What was the results in your capstone project?,synthetic_template
+technical,Can you describe the architecture behind Tableau?,synthetic_template
+technical,How would you decide which tool to use with A/B testing?,synthetic_template
+scenario,Suppose your training data has many missing values. How would you handle it?,synthetic_template
+technical,Can you describe the architecture behind Terraform?,synthetic_template
+project,Explain the biggest challenge of your internship project.,synthetic_template
+technical,Explain how object-oriented programming works internally.,synthetic_template
+technical,How do you choose the right chart for a model deployment problem?,synthetic_template
+technical,How do you choose the right model for a TypeScript problem?,synthetic_template
+project,How did you handle the testing approach while building your college?,synthetic_template
+technical,What are common pitfalls when working with Docker?,synthetic_template
+technical,How do you handle missing values in SQL?,synthetic_template
+technical,Can you describe the architecture behind Excel?,synthetic_template
+technical,How would you decide which framework to use with recommendation systems?,synthetic_template
+project,What was the testing approach in your team project?,synthetic_template
+technical,How do you choose the right chart for a NLP problem?,synthetic_template
+project,Explain the biggest challenge of your personal project.,synthetic_template
+technical,How do you choose the right library for a feature engineering problem?,synthetic_template
+project,Explain the design decisions of your open-source project.,synthetic_template
+technical,How would you optimise a solution built with microservices?,synthetic_template
+technical,How do you choose the right design pattern for a NLP problem?,synthetic_template
+project,Explain the scalability plan of your web application project.,synthetic_template
+scenario,Scenario: your API becomes slow after a traffic spike. Walk me through your next steps.,synthetic_template
+technical,How do you choose the right model for a Java problem?,synthetic_template
+project,Describe the scalability plan you chose for your final year.,synthetic_template
+technical,What is the difference between basic and advanced usage of object-oriented programming?,synthetic_template
+technical,How do you handle large inputs in testing?,synthetic_template
+technical,Explain how Kafka works internally.,synthetic_template
+technical,How do you choose the right algorithm for a time series forecasting problem?,synthetic_template
+project,What was the results in your final year project?,synthetic_template
+scenario,Imagine a report has duplicate and inconsistent records. What would you do?,synthetic_template
+technical,How would you decide which configuration to use with Kubernetes?,synthetic_template
+project,Explain the team structure of your final year project.,synthetic_template
+technical,How do you handle large inputs in Pandas?,synthetic_template
+project,Walk me through the limitations in the capstone you built.,synthetic_template
+technical,Compare Pandas with data structures and explain the trade-offs.,synthetic_template
+project,What was the your own contribution in your internship project?,synthetic_template
+technical,Compare Linux with deep learning and explain the trade-offs.,synthetic_template
+technical,How do you handle large inputs in TypeScript?,synthetic_template
+project,Explain the evaluation metrics of your team project.,synthetic_template
+technical,Explain how JavaScript works internally.,synthetic_template
+technical,How do you handle errors and exceptions in REST APIs?,synthetic_template
+project,How did you handle the your own contribution while building your internship?,synthetic_template
+technical,What are the advantages and limitations of TypeScript?,synthetic_template
+project,What was the technology stack in your web application project?,synthetic_template
+technical,How would you decide which index to use with model deployment?,synthetic_template
+technical,What are the key concepts you should know about AWS?,synthetic_template
+project,What was the dataset used in your final year project?,synthetic_template
+technical,How would you optimise a solution built with JavaScript?,synthetic_template
+project,Explain the user feedback of your web application project.,synthetic_template
+technical,What is the difference between basic and advanced usage of Excel?,synthetic_template
+technical,How do you choose the right library for a Redis problem?,synthetic_template
+project,Describe the results you chose for your internship.,synthetic_template
+technical,How would you decide which framework to use with object-oriented programming?,synthetic_template
+project,How did you handle the dataset used while building your internship?,synthetic_template
+technical,What are the key concepts you should know about NLP?,synthetic_template
+technical,How would you decide which configuration to use with computer vision?,synthetic_template
+project,Walk me through the limitations in the final year you built.,synthetic_template
+technical,How would you decide which configuration to use with LLMs?,synthetic_template
+behavioral,Describe a situation where you worked with a difficult person.,synthetic_template
+technical,How do you choose the right chart for a Excel problem?,synthetic_template
+project,Explain the user feedback of your team project.,synthetic_template
+technical,What are the advantages and limitations of SQL?,synthetic_template
+technical,How do you handle version upgrades in statistics?,synthetic_template
+scenario,Say your query takes minutes on a growing table. How would you investigate and fix it?,synthetic_template
+technical,How would you debug a performance problem involving HTML?,synthetic_template
+technical,How do you choose the right library for a object-oriented programming problem?,synthetic_template
+project,What was the your own contribution in your machine learning project?,synthetic_template
+project,Walk me through the data pipeline in the college you built.,synthetic_template
+technical,How do you choose the right design pattern for a React problem?,synthetic_template
+project,Describe the user feedback you chose for your final year.,synthetic_template
+technical,How do you handle missing values in Python?,synthetic_template

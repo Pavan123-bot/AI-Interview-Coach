@@ -1,0 +1,21 @@
+Orion Systems is hiring a Backend Developer.
+
+Responsibilities
+- Design and build scalable backend services and APIs
+- Write clean, tested and maintainable code
+- Optimise database queries and system performance
+
+Requirements
+- 0-2 years of relevant experience
+- Hands-on experience with Java
+- Hands-on experience with Spring Boot
+- Hands-on experience with REST APIs
+- Hands-on experience with MySQL
+- Experience with Docker
+
+Preferred qualifications
+- Knowledge of Kafka is a plus
+- Knowledge of AWS is a plus
+
+Education
+- Bachelor's degree in Computer Science or a related field

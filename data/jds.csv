@@ -1,0 +1,3024 @@
+jd_id,role,years_required,required_skills,preferred_skills,text,source
+JD001,Data Scientist,4,pandas|scikit-learn|machine learning|sql|statistics,nlp|spark|numpy|deep learning,"Helix Logistics is hiring a Data Scientist.
+
+About the role
+You will join a growing team and design experiments and measure impact. We value ownership and clear communication.
+
+Responsibilities
+- Design experiments and measure impact
+- Communicate insights to non-technical stakeholders
+- Translate business questions into analytical problems
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with Pandas
+- Hands-on experience with scikit-learn
+- Hands-on experience with machine learning
+- Hands-on experience with SQL
+- Hands-on experience with statistics
+
+Preferred qualifications
+- Knowledge of NLP is a plus
+- Knowledge of Spark is a plus
+- Knowledge of NumPy is a plus
+- Knowledge of deep learning is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD002,Data Scientist,4,data visualization|sql|machine learning|python|pandas|feature engineering|scikit-learn,nlp|xgboost,"Helix Logistics is hiring a Data Scientist.
+
+About the role
+You will join a growing team and design experiments and measure impact. We value ownership and clear communication.
+
+Responsibilities
+- Design experiments and measure impact
+- Build and evaluate predictive models on large datasets
+- Translate business questions into analytical problems
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with data visualization
+- Hands-on experience with SQL
+- Hands-on experience with machine learning
+- Hands-on experience with Python
+- Hands-on experience with Pandas
+- Hands-on experience with feature engineering
+- Hands-on experience with scikit-learn
+
+Preferred qualifications
+- Knowledge of NLP is a plus
+- Knowledge of XGBoost is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD003,Data Scientist,2,pandas|feature engineering|machine learning|sql|python|data visualization|statistics,deep learning|xgboost,"Helix Logistics is hiring a Data Scientist.
+
+About the role
+You will join a growing team and communicate insights to non-technical stakeholders. We value ownership and clear communication.
+
+Responsibilities
+- Communicate insights to non-technical stakeholders
+- Build and evaluate predictive models on large datasets
+- Design experiments and measure impact
+
+Requirements
+- 2+ years of relevant experience
+- Hands-on experience with Pandas
+- Hands-on experience with feature engineering
+- Hands-on experience with machine learning
+- Hands-on experience with SQL
+- Hands-on experience with Python
+- Hands-on experience with data visualization
+- Hands-on experience with statistics
+
+Preferred qualifications
+- Knowledge of deep learning is a plus
+- Knowledge of XGBoost is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD004,Data Scientist,2,python|feature engineering|pandas|sql|statistics|machine learning|scikit-learn,xgboost|nlp,"Pioneer Health is hiring a Data Scientist.
+
+About the role
+You will join a growing team and build and evaluate predictive models on large datasets. We value ownership and clear communication.
+
+Responsibilities
+- Build and evaluate predictive models on large datasets
+- Communicate insights to non-technical stakeholders
+- Translate business questions into analytical problems
+
+Requirements
+- 2+ years of relevant experience
+- Hands-on experience with Python
+- Hands-on experience with feature engineering
+- Hands-on experience with Pandas
+- Hands-on experience with SQL
+- Hands-on experience with statistics
+- Hands-on experience with machine learning
+- Hands-on experience with scikit-learn
+
+Preferred qualifications
+- Knowledge of XGBoost is a plus
+- Knowledge of NLP is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD005,Data Scientist,3,statistics|scikit-learn|pandas|python|data visualization|machine learning|feature engineering,time series|a/b testing|deep learning|spark,"Quanta Works is hiring a Data Scientist.
+
+About the role
+You will join a growing team and build and evaluate predictive models on large datasets. We value ownership and clear communication.
+
+Responsibilities
+- Build and evaluate predictive models on large datasets
+- Translate business questions into analytical problems
+- Design experiments and measure impact
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with statistics
+- Hands-on experience with scikit-learn
+- Hands-on experience with Pandas
+- Hands-on experience with Python
+- Hands-on experience with data visualization
+- Hands-on experience with machine learning
+- Hands-on experience with feature engineering
+
+Preferred qualifications
+- Knowledge of time series forecasting is a plus
+- Knowledge of A/B testing is a plus
+- Knowledge of deep learning is a plus
+- Knowledge of Spark is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD006,Data Scientist,0,statistics|pandas|feature engineering|python|sql,numpy|deep learning|xgboost,"Meridian Cloud is hiring a Junior Data Scientist.
+
+About the role
+You will join a growing team and build and evaluate predictive models on large datasets. We value ownership and clear communication.
+
+Responsibilities
+- Build and evaluate predictive models on large datasets
+- Design experiments and measure impact
+- Communicate insights to non-technical stakeholders
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with statistics
+- Hands-on experience with Pandas
+- Hands-on experience with feature engineering
+- Hands-on experience with Python
+- Hands-on experience with SQL
+
+Preferred qualifications
+- Knowledge of NumPy is a plus
+- Knowledge of deep learning is a plus
+- Knowledge of XGBoost is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD007,Data Scientist,0,scikit-learn|python|feature engineering|pandas|sql,spark|time series|a/b testing,"Quanta Works is hiring a Junior Data Scientist.
+
+About the role
+You will join a growing team and build and evaluate predictive models on large datasets. We value ownership and clear communication.
+
+Responsibilities
+- Build and evaluate predictive models on large datasets
+- Design experiments and measure impact
+- Communicate insights to non-technical stakeholders
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with scikit-learn
+- Hands-on experience with Python
+- Hands-on experience with feature engineering
+- Hands-on experience with Pandas
+- Hands-on experience with SQL
+
+Preferred qualifications
+- Knowledge of Spark is a plus
+- Knowledge of time series forecasting is a plus
+- Knowledge of A/B testing is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD008,Data Scientist,0,sql|scikit-learn|pandas|feature engineering|statistics|data visualization,a/b testing|time series|matplotlib|numpy,"Kestrel Labs is hiring a Junior Data Scientist.
+
+About the role
+You will join a growing team and translate business questions into analytical problems. We value ownership and clear communication.
+
+Responsibilities
+- Translate business questions into analytical problems
+- Communicate insights to non-technical stakeholders
+- Build and evaluate predictive models on large datasets
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with SQL
+- Hands-on experience with scikit-learn
+- Hands-on experience with Pandas
+- Hands-on experience with feature engineering
+- Hands-on experience with statistics
+- Hands-on experience with data visualization
+
+Preferred qualifications
+- Knowledge of A/B testing is a plus
+- Knowledge of time series forecasting is a plus
+- Knowledge of Matplotlib is a plus
+- Knowledge of NumPy is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD009,Data Scientist,1,python|scikit-learn|machine learning|statistics|data visualization|sql|feature engineering,a/b testing|matplotlib,"BrightPath Tech is hiring a Junior Data Scientist.
+
+About the role
+You will join a growing team and build and evaluate predictive models on large datasets. We value ownership and clear communication.
+
+Responsibilities
+- Build and evaluate predictive models on large datasets
+- Translate business questions into analytical problems
+- Design experiments and measure impact
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with Python
+- Hands-on experience with scikit-learn
+- Hands-on experience with machine learning
+- Hands-on experience with statistics
+- Hands-on experience with data visualization
+- Hands-on experience with SQL
+- Hands-on experience with feature engineering
+
+Preferred qualifications
+- Knowledge of A/B testing is a plus
+- Knowledge of Matplotlib is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD010,Data Scientist,3,python|pandas|data visualization|scikit-learn|feature engineering,time series|pytorch|tensorflow|xgboost,"Nimbus Analytics is hiring a Data Scientist.
+
+About the role
+You will join a growing team and design experiments and measure impact. We value ownership and clear communication.
+
+Responsibilities
+- Design experiments and measure impact
+- Build and evaluate predictive models on large datasets
+- Communicate insights to non-technical stakeholders
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with Python
+- Hands-on experience with Pandas
+- Hands-on experience with data visualization
+- Hands-on experience with scikit-learn
+- Hands-on experience with feature engineering
+
+Preferred qualifications
+- Knowledge of time series forecasting is a plus
+- Knowledge of PyTorch is a plus
+- Knowledge of TensorFlow is a plus
+- Knowledge of XGBoost is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD011,Data Scientist,0,sql|python|pandas|scikit-learn|feature engineering,a/b testing|matplotlib,"BrightPath Tech is hiring a Junior Data Scientist.
+
+About the role
+You will join a growing team and build and evaluate predictive models on large datasets. We value ownership and clear communication.
+
+Responsibilities
+- Build and evaluate predictive models on large datasets
+- Design experiments and measure impact
+- Translate business questions into analytical problems
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with SQL
+- Hands-on experience with Python
+- Hands-on experience with Pandas
+- Hands-on experience with scikit-learn
+- Hands-on experience with feature engineering
+
+Preferred qualifications
+- Knowledge of A/B testing is a plus
+- Knowledge of Matplotlib is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD012,Data Scientist,0,scikit-learn|statistics|pandas|machine learning|feature engineering|data visualization,tensorflow|matplotlib,"Meridian Cloud is hiring a Junior Data Scientist.
+
+About the role
+You will join a growing team and build and evaluate predictive models on large datasets. We value ownership and clear communication.
+
+Responsibilities
+- Build and evaluate predictive models on large datasets
+- Translate business questions into analytical problems
+- Communicate insights to non-technical stakeholders
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with scikit-learn
+- Hands-on experience with statistics
+- Hands-on experience with Pandas
+- Hands-on experience with machine learning
+- Hands-on experience with feature engineering
+- Hands-on experience with data visualization
+
+Preferred qualifications
+- Knowledge of TensorFlow is a plus
+- Knowledge of Matplotlib is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD013,Data Scientist,3,machine learning|sql|scikit-learn|statistics|feature engineering|data visualization,deep learning|tensorflow,"Zenith Retail is hiring a Data Scientist.
+
+About the role
+You will join a growing team and translate business questions into analytical problems. We value ownership and clear communication.
+
+Responsibilities
+- Translate business questions into analytical problems
+- Design experiments and measure impact
+- Communicate insights to non-technical stakeholders
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with machine learning
+- Hands-on experience with SQL
+- Hands-on experience with scikit-learn
+- Hands-on experience with statistics
+- Hands-on experience with feature engineering
+- Hands-on experience with data visualization
+
+Preferred qualifications
+- Knowledge of deep learning is a plus
+- Knowledge of TensorFlow is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD014,Data Scientist,4,feature engineering|sql|statistics|pandas|data visualization|scikit-learn|machine learning,a/b testing|eda|nlp|tensorflow,"Quanta Works is hiring a Data Scientist.
+
+About the role
+You will join a growing team and translate business questions into analytical problems. We value ownership and clear communication.
+
+Responsibilities
+- Translate business questions into analytical problems
+- Communicate insights to non-technical stakeholders
+- Build and evaluate predictive models on large datasets
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with feature engineering
+- Hands-on experience with SQL
+- Hands-on experience with statistics
+- Hands-on experience with Pandas
+- Hands-on experience with data visualization
+- Hands-on experience with scikit-learn
+- Hands-on experience with machine learning
+
+Preferred qualifications
+- Knowledge of A/B testing is a plus
+- Knowledge of exploratory data analysis is a plus
+- Knowledge of NLP is a plus
+- Knowledge of TensorFlow is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD015,Machine Learning Engineer,0,machine learning|scikit-learn|model deployment|git|docker,rag|llm,"Verdant Energy is hiring a Junior Machine Learning Engineer.
+
+About the role
+You will join a growing team and monitor model performance and drift. We value ownership and clear communication.
+
+Responsibilities
+- Monitor model performance and drift
+- Take models from research to production
+- Build scalable training and inference pipelines
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with machine learning
+- Hands-on experience with scikit-learn
+- Hands-on experience with model deployment
+- Hands-on experience with Git
+- Hands-on experience with Docker
+
+Preferred qualifications
+- Knowledge of RAG is a plus
+- Knowledge of LLMs is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD016,Machine Learning Engineer,2,docker|python|deep learning|pytorch|git|model deployment,ci/cd|aws|kubernetes,"BrightPath Tech is hiring a Machine Learning Engineer.
+
+About the role
+You will join a growing team and monitor model performance and drift. We value ownership and clear communication.
+
+Responsibilities
+- Monitor model performance and drift
+- Build scalable training and inference pipelines
+- Collaborate with data scientists and platform teams
+
+Requirements
+- 2+ years of relevant experience
+- Hands-on experience with Docker
+- Hands-on experience with Python
+- Hands-on experience with deep learning
+- Hands-on experience with PyTorch
+- Hands-on experience with Git
+- Hands-on experience with model deployment
+
+Preferred qualifications
+- Knowledge of CI/CD is a plus
+- Knowledge of AWS is a plus
+- Knowledge of Kubernetes is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD017,Machine Learning Engineer,3,git|deep learning|scikit-learn|machine learning|docker|pytorch,computer vision|nlp,"Lumen Software is hiring a Machine Learning Engineer.
+
+About the role
+You will join a growing team and build scalable training and inference pipelines. We value ownership and clear communication.
+
+Responsibilities
+- Build scalable training and inference pipelines
+- Monitor model performance and drift
+- Collaborate with data scientists and platform teams
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with Git
+- Hands-on experience with deep learning
+- Hands-on experience with scikit-learn
+- Hands-on experience with machine learning
+- Hands-on experience with Docker
+- Hands-on experience with PyTorch
+
+Preferred qualifications
+- Knowledge of computer vision is a plus
+- Knowledge of NLP is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD018,Machine Learning Engineer,4,python|machine learning|deep learning|scikit-learn|docker|git|model deployment,vector database|transformers,"Atlas Fintech is hiring a Machine Learning Engineer.
+
+About the role
+You will join a growing team and build scalable training and inference pipelines. We value ownership and clear communication.
+
+Responsibilities
+- Build scalable training and inference pipelines
+- Collaborate with data scientists and platform teams
+- Monitor model performance and drift
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with Python
+- Hands-on experience with machine learning
+- Hands-on experience with deep learning
+- Hands-on experience with scikit-learn
+- Hands-on experience with Docker
+- Hands-on experience with Git
+- Hands-on experience with model deployment
+
+Preferred qualifications
+- Knowledge of FAISS is a plus
+- Knowledge of Transformers is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD019,Machine Learning Engineer,0,deep learning|git|python|docker|scikit-learn|model deployment|pytorch,nlp|llm|vector database,"Nimbus Analytics is hiring a Junior Machine Learning Engineer.
+
+About the role
+You will join a growing team and build scalable training and inference pipelines. We value ownership and clear communication.
+
+Responsibilities
+- Build scalable training and inference pipelines
+- Monitor model performance and drift
+- Collaborate with data scientists and platform teams
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with deep learning
+- Hands-on experience with Git
+- Hands-on experience with Python
+- Hands-on experience with Docker
+- Hands-on experience with scikit-learn
+- Hands-on experience with model deployment
+- Hands-on experience with PyTorch
+
+Preferred qualifications
+- Knowledge of NLP is a plus
+- Knowledge of LLMs is a plus
+- Knowledge of FAISS is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD020,Machine Learning Engineer,0,git|model deployment|pytorch|docker|scikit-learn|deep learning,kubernetes|tensorflow|ci/cd|rag,"Verdant Energy is hiring a Junior Machine Learning Engineer.
+
+About the role
+You will join a growing team and monitor model performance and drift. We value ownership and clear communication.
+
+Responsibilities
+- Monitor model performance and drift
+- Take models from research to production
+- Collaborate with data scientists and platform teams
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with Git
+- Hands-on experience with model deployment
+- Hands-on experience with PyTorch
+- Hands-on experience with Docker
+- Hands-on experience with scikit-learn
+- Hands-on experience with deep learning
+
+Preferred qualifications
+- Knowledge of Kubernetes is a plus
+- Knowledge of TensorFlow is a plus
+- Knowledge of CI/CD is a plus
+- Knowledge of RAG is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD021,Machine Learning Engineer,0,machine learning|model deployment|scikit-learn|docker|pytorch|git|python,computer vision|tensorflow,"BrightPath Tech is hiring a Junior Machine Learning Engineer.
+
+About the role
+You will join a growing team and monitor model performance and drift. We value ownership and clear communication.
+
+Responsibilities
+- Monitor model performance and drift
+- Build scalable training and inference pipelines
+- Take models from research to production
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with machine learning
+- Hands-on experience with model deployment
+- Hands-on experience with scikit-learn
+- Hands-on experience with Docker
+- Hands-on experience with PyTorch
+- Hands-on experience with Git
+- Hands-on experience with Python
+
+Preferred qualifications
+- Knowledge of computer vision is a plus
+- Knowledge of TensorFlow is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD022,Machine Learning Engineer,5,model deployment|machine learning|python|deep learning|scikit-learn|pytorch|git,ci/cd|tensorflow|transformers,"Kestrel Labs is hiring a Senior Machine Learning Engineer.
+
+About the role
+You will join a growing team and take models from research to production. We value ownership and clear communication.
+
+Responsibilities
+- Take models from research to production
+- Collaborate with data scientists and platform teams
+- Monitor model performance and drift
+
+Requirements
+- 5+ years of relevant experience
+- Hands-on experience with model deployment
+- Hands-on experience with machine learning
+- Hands-on experience with Python
+- Hands-on experience with deep learning
+- Hands-on experience with scikit-learn
+- Hands-on experience with PyTorch
+- Hands-on experience with Git
+
+Preferred qualifications
+- Knowledge of CI/CD is a plus
+- Knowledge of TensorFlow is a plus
+- Knowledge of Transformers is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD023,Machine Learning Engineer,4,pytorch|machine learning|python|git|model deployment|docker|deep learning,tensorflow|kubernetes|rag,"Atlas Fintech is hiring a Machine Learning Engineer.
+
+About the role
+You will join a growing team and build scalable training and inference pipelines. We value ownership and clear communication.
+
+Responsibilities
+- Build scalable training and inference pipelines
+- Collaborate with data scientists and platform teams
+- Monitor model performance and drift
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with PyTorch
+- Hands-on experience with machine learning
+- Hands-on experience with Python
+- Hands-on experience with Git
+- Hands-on experience with model deployment
+- Hands-on experience with Docker
+- Hands-on experience with deep learning
+
+Preferred qualifications
+- Knowledge of TensorFlow is a plus
+- Knowledge of Kubernetes is a plus
+- Knowledge of RAG is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD024,Machine Learning Engineer,2,deep learning|scikit-learn|machine learning|git|pytorch|docker|model deployment,vector database|airflow|computer vision|ci/cd,"Quanta Works is hiring a Machine Learning Engineer.
+
+About the role
+You will join a growing team and build scalable training and inference pipelines. We value ownership and clear communication.
+
+Responsibilities
+- Build scalable training and inference pipelines
+- Collaborate with data scientists and platform teams
+- Monitor model performance and drift
+
+Requirements
+- 2+ years of relevant experience
+- Hands-on experience with deep learning
+- Hands-on experience with scikit-learn
+- Hands-on experience with machine learning
+- Hands-on experience with Git
+- Hands-on experience with PyTorch
+- Hands-on experience with Docker
+- Hands-on experience with model deployment
+
+Preferred qualifications
+- Knowledge of FAISS is a plus
+- Knowledge of Airflow is a plus
+- Knowledge of computer vision is a plus
+- Knowledge of CI/CD is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD025,Machine Learning Engineer,3,python|docker|machine learning|pytorch|git|deep learning,kubernetes|vector database,"BrightPath Tech is hiring a Machine Learning Engineer.
+
+About the role
+You will join a growing team and take models from research to production. We value ownership and clear communication.
+
+Responsibilities
+- Take models from research to production
+- Build scalable training and inference pipelines
+- Collaborate with data scientists and platform teams
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with Python
+- Hands-on experience with Docker
+- Hands-on experience with machine learning
+- Hands-on experience with PyTorch
+- Hands-on experience with Git
+- Hands-on experience with deep learning
+
+Preferred qualifications
+- Knowledge of Kubernetes is a plus
+- Knowledge of FAISS is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD026,Machine Learning Engineer,1,docker|model deployment|scikit-learn|git|pytorch,ci/cd|tensorflow,"Atlas Fintech is hiring a Junior Machine Learning Engineer.
+
+About the role
+You will join a growing team and monitor model performance and drift. We value ownership and clear communication.
+
+Responsibilities
+- Monitor model performance and drift
+- Build scalable training and inference pipelines
+- Take models from research to production
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with Docker
+- Hands-on experience with model deployment
+- Hands-on experience with scikit-learn
+- Hands-on experience with Git
+- Hands-on experience with PyTorch
+
+Preferred qualifications
+- Knowledge of CI/CD is a plus
+- Knowledge of TensorFlow is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD027,Machine Learning Engineer,1,deep learning|python|docker|model deployment|scikit-learn,kubernetes|airflow|tensorflow|vector database,"Lumen Software is hiring a Junior Machine Learning Engineer.
+
+About the role
+You will join a growing team and take models from research to production. We value ownership and clear communication.
+
+Responsibilities
+- Take models from research to production
+- Monitor model performance and drift
+- Build scalable training and inference pipelines
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with deep learning
+- Hands-on experience with Python
+- Hands-on experience with Docker
+- Hands-on experience with model deployment
+- Hands-on experience with scikit-learn
+
+Preferred qualifications
+- Knowledge of Kubernetes is a plus
+- Knowledge of Airflow is a plus
+- Knowledge of TensorFlow is a plus
+- Knowledge of FAISS is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD028,Machine Learning Engineer,0,model deployment|git|docker|deep learning|scikit-learn,transformers|airflow|llm,"Nimbus Analytics is hiring a Junior Machine Learning Engineer.
+
+About the role
+You will join a growing team and collaborate with data scientists and platform teams. We value ownership and clear communication.
+
+Responsibilities
+- Collaborate with data scientists and platform teams
+- Monitor model performance and drift
+- Take models from research to production
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with model deployment
+- Hands-on experience with Git
+- Hands-on experience with Docker
+- Hands-on experience with deep learning
+- Hands-on experience with scikit-learn
+
+Preferred qualifications
+- Knowledge of Transformers is a plus
+- Knowledge of Airflow is a plus
+- Knowledge of LLMs is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD029,Data Analyst,2,sql|python|data cleaning|tableau|power bi|excel|data visualization,communication|etl,"Zenith Retail is hiring a Data Analyst.
+
+About the role
+You will join a growing team and build dashboards and recurring reports. We value ownership and clear communication.
+
+Responsibilities
+- Build dashboards and recurring reports
+- Work with business teams to define metrics
+- Query and clean data from multiple sources
+
+Requirements
+- 2+ years of relevant experience
+- Hands-on experience with SQL
+- Hands-on experience with Python
+- Hands-on experience with data cleaning
+- Hands-on experience with Tableau
+- Hands-on experience with Power BI
+- Hands-on experience with Excel
+- Hands-on experience with data visualization
+
+Preferred qualifications
+- Knowledge of communication is a plus
+- Knowledge of ETL is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD030,Data Analyst,2,statistics|sql|power bi|data cleaning|excel|python,matplotlib|a/b testing,"Verdant Energy is hiring a Data Analyst.
+
+About the role
+You will join a growing team and work with business teams to define metrics. We value ownership and clear communication.
+
+Responsibilities
+- Work with business teams to define metrics
+- Query and clean data from multiple sources
+- Build dashboards and recurring reports
+
+Requirements
+- 2+ years of relevant experience
+- Hands-on experience with statistics
+- Hands-on experience with SQL
+- Hands-on experience with Power BI
+- Hands-on experience with data cleaning
+- Hands-on experience with Excel
+- Hands-on experience with Python
+
+Preferred qualifications
+- Knowledge of Matplotlib is a plus
+- Knowledge of A/B testing is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD031,Data Analyst,4,power bi|sql|tableau|statistics|data visualization|excel,etl|communication,"Quanta Works is hiring a Data Analyst.
+
+About the role
+You will join a growing team and identify trends and present recommendations. We value ownership and clear communication.
+
+Responsibilities
+- Identify trends and present recommendations
+- Query and clean data from multiple sources
+- Work with business teams to define metrics
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with Power BI
+- Hands-on experience with SQL
+- Hands-on experience with Tableau
+- Hands-on experience with statistics
+- Hands-on experience with data visualization
+- Hands-on experience with Excel
+
+Preferred qualifications
+- Knowledge of ETL is a plus
+- Knowledge of communication is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD032,Data Analyst,5,excel|power bi|data cleaning|statistics|sql|data visualization,seaborn|matplotlib|business analysis|etl,"Atlas Fintech is hiring a Senior Data Analyst.
+
+About the role
+You will join a growing team and identify trends and present recommendations. We value ownership and clear communication.
+
+Responsibilities
+- Identify trends and present recommendations
+- Work with business teams to define metrics
+- Query and clean data from multiple sources
+
+Requirements
+- 5+ years of relevant experience
+- Hands-on experience with Excel
+- Hands-on experience with Power BI
+- Hands-on experience with data cleaning
+- Hands-on experience with statistics
+- Hands-on experience with SQL
+- Hands-on experience with data visualization
+
+Preferred qualifications
+- Knowledge of Seaborn is a plus
+- Knowledge of Matplotlib is a plus
+- Knowledge of business analysis is a plus
+- Knowledge of ETL is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD033,Data Analyst,4,sql|statistics|python|excel|power bi,communication|matplotlib,"Atlas Fintech is hiring a Data Analyst.
+
+About the role
+You will join a growing team and identify trends and present recommendations. We value ownership and clear communication.
+
+Responsibilities
+- Identify trends and present recommendations
+- Build dashboards and recurring reports
+- Query and clean data from multiple sources
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with SQL
+- Hands-on experience with statistics
+- Hands-on experience with Python
+- Hands-on experience with Excel
+- Hands-on experience with Power BI
+
+Preferred qualifications
+- Knowledge of communication is a plus
+- Knowledge of Matplotlib is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD034,Data Analyst,0,sql|power bi|statistics|excel|data cleaning|data visualization|python,a/b testing|pandas|seaborn|eda,"Zenith Retail is hiring a Junior Data Analyst.
+
+About the role
+You will join a growing team and work with business teams to define metrics. We value ownership and clear communication.
+
+Responsibilities
+- Work with business teams to define metrics
+- Identify trends and present recommendations
+- Query and clean data from multiple sources
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with SQL
+- Hands-on experience with Power BI
+- Hands-on experience with statistics
+- Hands-on experience with Excel
+- Hands-on experience with data cleaning
+- Hands-on experience with data visualization
+- Hands-on experience with Python
+
+Preferred qualifications
+- Knowledge of A/B testing is a plus
+- Knowledge of Pandas is a plus
+- Knowledge of Seaborn is a plus
+- Knowledge of exploratory data analysis is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD035,Data Analyst,4,tableau|sql|statistics|data cleaning|power bi,a/b testing|business analysis|etl,"Atlas Fintech is hiring a Data Analyst.
+
+About the role
+You will join a growing team and build dashboards and recurring reports. We value ownership and clear communication.
+
+Responsibilities
+- Build dashboards and recurring reports
+- Work with business teams to define metrics
+- Identify trends and present recommendations
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with Tableau
+- Hands-on experience with SQL
+- Hands-on experience with statistics
+- Hands-on experience with data cleaning
+- Hands-on experience with Power BI
+
+Preferred qualifications
+- Knowledge of A/B testing is a plus
+- Knowledge of business analysis is a plus
+- Knowledge of ETL is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD036,Data Analyst,5,power bi|data visualization|statistics|python|sql|excel,seaborn|communication|a/b testing|pandas,"BrightPath Tech is hiring a Senior Data Analyst.
+
+About the role
+You will join a growing team and work with business teams to define metrics. We value ownership and clear communication.
+
+Responsibilities
+- Work with business teams to define metrics
+- Identify trends and present recommendations
+- Build dashboards and recurring reports
+
+Requirements
+- 5+ years of relevant experience
+- Hands-on experience with Power BI
+- Hands-on experience with data visualization
+- Hands-on experience with statistics
+- Hands-on experience with Python
+- Hands-on experience with SQL
+- Hands-on experience with Excel
+
+Preferred qualifications
+- Knowledge of Seaborn is a plus
+- Knowledge of communication is a plus
+- Knowledge of A/B testing is a plus
+- Knowledge of Pandas is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD037,Data Analyst,5,power bi|tableau|data cleaning|python|data visualization,pandas|etl|eda,"Pioneer Health is hiring a Senior Data Analyst.
+
+About the role
+You will join a growing team and work with business teams to define metrics. We value ownership and clear communication.
+
+Responsibilities
+- Work with business teams to define metrics
+- Identify trends and present recommendations
+- Query and clean data from multiple sources
+
+Requirements
+- 5+ years of relevant experience
+- Hands-on experience with Power BI
+- Hands-on experience with Tableau
+- Hands-on experience with data cleaning
+- Hands-on experience with Python
+- Hands-on experience with data visualization
+
+Preferred qualifications
+- Knowledge of Pandas is a plus
+- Knowledge of ETL is a plus
+- Knowledge of exploratory data analysis is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD038,Data Analyst,4,sql|excel|data cleaning|statistics|power bi|python|data visualization,pandas|etl|a/b testing|communication,"Atlas Fintech is hiring a Data Analyst.
+
+About the role
+You will join a growing team and query and clean data from multiple sources. We value ownership and clear communication.
+
+Responsibilities
+- Query and clean data from multiple sources
+- Build dashboards and recurring reports
+- Identify trends and present recommendations
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with SQL
+- Hands-on experience with Excel
+- Hands-on experience with data cleaning
+- Hands-on experience with statistics
+- Hands-on experience with Power BI
+- Hands-on experience with Python
+- Hands-on experience with data visualization
+
+Preferred qualifications
+- Knowledge of Pandas is a plus
+- Knowledge of ETL is a plus
+- Knowledge of A/B testing is a plus
+- Knowledge of communication is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD039,Data Analyst,0,data cleaning|power bi|excel|statistics|python|sql|data visualization,business analysis|a/b testing,"BrightPath Tech is hiring a Junior Data Analyst.
+
+About the role
+You will join a growing team and work with business teams to define metrics. We value ownership and clear communication.
+
+Responsibilities
+- Work with business teams to define metrics
+- Identify trends and present recommendations
+- Query and clean data from multiple sources
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with data cleaning
+- Hands-on experience with Power BI
+- Hands-on experience with Excel
+- Hands-on experience with statistics
+- Hands-on experience with Python
+- Hands-on experience with SQL
+- Hands-on experience with data visualization
+
+Preferred qualifications
+- Knowledge of business analysis is a plus
+- Knowledge of A/B testing is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD040,Data Analyst,0,sql|python|power bi|statistics|excel|tableau,matplotlib|business analysis,"Verdant Energy is hiring a Junior Data Analyst.
+
+About the role
+You will join a growing team and identify trends and present recommendations. We value ownership and clear communication.
+
+Responsibilities
+- Identify trends and present recommendations
+- Build dashboards and recurring reports
+- Work with business teams to define metrics
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with SQL
+- Hands-on experience with Python
+- Hands-on experience with Power BI
+- Hands-on experience with statistics
+- Hands-on experience with Excel
+- Hands-on experience with Tableau
+
+Preferred qualifications
+- Knowledge of Matplotlib is a plus
+- Knowledge of business analysis is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD041,Data Analyst,4,excel|python|statistics|data cleaning|sql|power bi,matplotlib|seaborn|a/b testing|pandas,"Nimbus Analytics is hiring a Data Analyst.
+
+About the role
+You will join a growing team and query and clean data from multiple sources. We value ownership and clear communication.
+
+Responsibilities
+- Query and clean data from multiple sources
+- Build dashboards and recurring reports
+- Work with business teams to define metrics
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with Excel
+- Hands-on experience with Python
+- Hands-on experience with statistics
+- Hands-on experience with data cleaning
+- Hands-on experience with SQL
+- Hands-on experience with Power BI
+
+Preferred qualifications
+- Knowledge of Matplotlib is a plus
+- Knowledge of Seaborn is a plus
+- Knowledge of A/B testing is a plus
+- Knowledge of Pandas is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD042,Data Analyst,0,excel|data cleaning|python|power bi|tableau|data visualization,communication|seaborn|a/b testing,"Pioneer Health is hiring a Junior Data Analyst.
+
+About the role
+You will join a growing team and work with business teams to define metrics. We value ownership and clear communication.
+
+Responsibilities
+- Work with business teams to define metrics
+- Query and clean data from multiple sources
+- Build dashboards and recurring reports
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with Excel
+- Hands-on experience with data cleaning
+- Hands-on experience with Python
+- Hands-on experience with Power BI
+- Hands-on experience with Tableau
+- Hands-on experience with data visualization
+
+Preferred qualifications
+- Knowledge of communication is a plus
+- Knowledge of Seaborn is a plus
+- Knowledge of A/B testing is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD043,Backend Developer,3,microservices|sql|mysql|java|git|oop|rest api,aws|kafka|postgresql,"Pioneer Health is hiring a Backend Developer.
+
+About the role
+You will join a growing team and write clean, tested and maintainable code. We value ownership and clear communication.
+
+Responsibilities
+- Write clean, tested and maintainable code
+- Optimise database queries and system performance
+- Design and build scalable backend services and APIs
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with microservices
+- Hands-on experience with SQL
+- Hands-on experience with MySQL
+- Hands-on experience with Java
+- Hands-on experience with Git
+- Hands-on experience with object-oriented programming
+- Hands-on experience with REST APIs
+
+Preferred qualifications
+- Knowledge of AWS is a plus
+- Knowledge of Kafka is a plus
+- Knowledge of PostgreSQL is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD044,Backend Developer,3,rest api|java|sql|spring boot|microservices|oop|mysql,ci/cd|redis|testing,"BrightPath Tech is hiring a Backend Developer.
+
+About the role
+You will join a growing team and write clean, tested and maintainable code. We value ownership and clear communication.
+
+Responsibilities
+- Write clean, tested and maintainable code
+- Participate in code reviews and design discussions
+- Design and build scalable backend services and APIs
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with REST APIs
+- Hands-on experience with Java
+- Hands-on experience with SQL
+- Hands-on experience with Spring Boot
+- Hands-on experience with microservices
+- Hands-on experience with object-oriented programming
+- Hands-on experience with MySQL
+
+Preferred qualifications
+- Knowledge of CI/CD is a plus
+- Knowledge of Redis is a plus
+- Knowledge of testing is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD045,Backend Developer,2,java|sql|oop|rest api|microservices|spring boot,ci/cd|kafka,"Meridian Cloud is hiring a Backend Developer.
+
+About the role
+You will join a growing team and participate in code reviews and design discussions. We value ownership and clear communication.
+
+Responsibilities
+- Participate in code reviews and design discussions
+- Optimise database queries and system performance
+- Write clean, tested and maintainable code
+
+Requirements
+- 2+ years of relevant experience
+- Hands-on experience with Java
+- Hands-on experience with SQL
+- Hands-on experience with object-oriented programming
+- Hands-on experience with REST APIs
+- Hands-on experience with microservices
+- Hands-on experience with Spring Boot
+
+Preferred qualifications
+- Knowledge of CI/CD is a plus
+- Knowledge of Kafka is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD046,Backend Developer,4,microservices|java|rest api|git|mysql|sql|oop,system design|testing|django,"Quanta Works is hiring a Backend Developer.
+
+About the role
+You will join a growing team and design and build scalable backend services and apis. We value ownership and clear communication.
+
+Responsibilities
+- Design and build scalable backend services and APIs
+- Optimise database queries and system performance
+- Participate in code reviews and design discussions
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with microservices
+- Hands-on experience with Java
+- Hands-on experience with REST APIs
+- Hands-on experience with Git
+- Hands-on experience with MySQL
+- Hands-on experience with SQL
+- Hands-on experience with object-oriented programming
+
+Preferred qualifications
+- Knowledge of system design is a plus
+- Knowledge of testing is a plus
+- Knowledge of Django is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD047,Backend Developer,4,microservices|java|oop|mysql|rest api,django|redis,"Atlas Fintech is hiring a Backend Developer.
+
+About the role
+You will join a growing team and design and build scalable backend services and apis. We value ownership and clear communication.
+
+Responsibilities
+- Design and build scalable backend services and APIs
+- Write clean, tested and maintainable code
+- Participate in code reviews and design discussions
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with microservices
+- Hands-on experience with Java
+- Hands-on experience with object-oriented programming
+- Hands-on experience with MySQL
+- Hands-on experience with REST APIs
+
+Preferred qualifications
+- Knowledge of Django is a plus
+- Knowledge of Redis is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD048,Backend Developer,2,rest api|spring boot|mysql|sql|microservices|java,kafka|system design,"Zenith Retail is hiring a Backend Developer.
+
+About the role
+You will join a growing team and design and build scalable backend services and apis. We value ownership and clear communication.
+
+Responsibilities
+- Design and build scalable backend services and APIs
+- Participate in code reviews and design discussions
+- Optimise database queries and system performance
+
+Requirements
+- 2+ years of relevant experience
+- Hands-on experience with REST APIs
+- Hands-on experience with Spring Boot
+- Hands-on experience with MySQL
+- Hands-on experience with SQL
+- Hands-on experience with microservices
+- Hands-on experience with Java
+
+Preferred qualifications
+- Knowledge of Kafka is a plus
+- Knowledge of system design is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD049,Backend Developer,0,oop|rest api|mysql|java|sql|spring boot,ci/cd|mongodb,"Meridian Cloud is hiring a Junior Backend Developer.
+
+About the role
+You will join a growing team and design and build scalable backend services and apis. We value ownership and clear communication.
+
+Responsibilities
+- Design and build scalable backend services and APIs
+- Write clean, tested and maintainable code
+- Participate in code reviews and design discussions
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with object-oriented programming
+- Hands-on experience with REST APIs
+- Hands-on experience with MySQL
+- Hands-on experience with Java
+- Hands-on experience with SQL
+- Hands-on experience with Spring Boot
+
+Preferred qualifications
+- Knowledge of CI/CD is a plus
+- Knowledge of MongoDB is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD050,Backend Developer,1,sql|rest api|mysql|java|microservices|oop|spring boot,docker|mongodb,"Kestrel Labs is hiring a Junior Backend Developer.
+
+About the role
+You will join a growing team and optimise database queries and system performance. We value ownership and clear communication.
+
+Responsibilities
+- Optimise database queries and system performance
+- Participate in code reviews and design discussions
+- Write clean, tested and maintainable code
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with SQL
+- Hands-on experience with REST APIs
+- Hands-on experience with MySQL
+- Hands-on experience with Java
+- Hands-on experience with microservices
+- Hands-on experience with object-oriented programming
+- Hands-on experience with Spring Boot
+
+Preferred qualifications
+- Knowledge of Docker is a plus
+- Knowledge of MongoDB is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD051,Backend Developer,2,mysql|microservices|rest api|java|git|oop|spring boot,docker|kafka|ci/cd|django,"Nimbus Analytics is hiring a Backend Developer.
+
+About the role
+You will join a growing team and participate in code reviews and design discussions. We value ownership and clear communication.
+
+Responsibilities
+- Participate in code reviews and design discussions
+- Write clean, tested and maintainable code
+- Optimise database queries and system performance
+
+Requirements
+- 2+ years of relevant experience
+- Hands-on experience with MySQL
+- Hands-on experience with microservices
+- Hands-on experience with REST APIs
+- Hands-on experience with Java
+- Hands-on experience with Git
+- Hands-on experience with object-oriented programming
+- Hands-on experience with Spring Boot
+
+Preferred qualifications
+- Knowledge of Docker is a plus
+- Knowledge of Kafka is a plus
+- Knowledge of CI/CD is a plus
+- Knowledge of Django is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD052,Backend Developer,1,oop|rest api|sql|java|mysql|git,postgresql|ci/cd|kafka,"Helix Logistics is hiring a Junior Backend Developer.
+
+About the role
+You will join a growing team and participate in code reviews and design discussions. We value ownership and clear communication.
+
+Responsibilities
+- Participate in code reviews and design discussions
+- Write clean, tested and maintainable code
+- Design and build scalable backend services and APIs
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with object-oriented programming
+- Hands-on experience with REST APIs
+- Hands-on experience with SQL
+- Hands-on experience with Java
+- Hands-on experience with MySQL
+- Hands-on experience with Git
+
+Preferred qualifications
+- Knowledge of PostgreSQL is a plus
+- Knowledge of CI/CD is a plus
+- Knowledge of Kafka is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD053,Backend Developer,3,git|sql|spring boot|oop|java,mongodb|node.js,"Verdant Energy is hiring a Backend Developer.
+
+About the role
+You will join a growing team and design and build scalable backend services and apis. We value ownership and clear communication.
+
+Responsibilities
+- Design and build scalable backend services and APIs
+- Optimise database queries and system performance
+- Participate in code reviews and design discussions
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with Git
+- Hands-on experience with SQL
+- Hands-on experience with Spring Boot
+- Hands-on experience with object-oriented programming
+- Hands-on experience with Java
+
+Preferred qualifications
+- Knowledge of MongoDB is a plus
+- Knowledge of Node.js is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD054,Backend Developer,3,git|oop|spring boot|microservices|rest api|java|mysql,docker|aws,"Quanta Works is hiring a Backend Developer.
+
+About the role
+You will join a growing team and optimise database queries and system performance. We value ownership and clear communication.
+
+Responsibilities
+- Optimise database queries and system performance
+- Design and build scalable backend services and APIs
+- Participate in code reviews and design discussions
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with Git
+- Hands-on experience with object-oriented programming
+- Hands-on experience with Spring Boot
+- Hands-on experience with microservices
+- Hands-on experience with REST APIs
+- Hands-on experience with Java
+- Hands-on experience with MySQL
+
+Preferred qualifications
+- Knowledge of Docker is a plus
+- Knowledge of AWS is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD055,Backend Developer,1,sql|microservices|oop|java|mysql|spring boot,mongodb|docker|ci/cd,"Lumen Software is hiring a Junior Backend Developer.
+
+About the role
+You will join a growing team and write clean, tested and maintainable code. We value ownership and clear communication.
+
+Responsibilities
+- Write clean, tested and maintainable code
+- Participate in code reviews and design discussions
+- Optimise database queries and system performance
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with SQL
+- Hands-on experience with microservices
+- Hands-on experience with object-oriented programming
+- Hands-on experience with Java
+- Hands-on experience with MySQL
+- Hands-on experience with Spring Boot
+
+Preferred qualifications
+- Knowledge of MongoDB is a plus
+- Knowledge of Docker is a plus
+- Knowledge of CI/CD is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD056,Backend Developer,5,rest api|mysql|java|microservices|oop|sql|git,postgresql|testing|aws|mongodb,"Pioneer Health is hiring a Senior Backend Developer.
+
+About the role
+You will join a growing team and optimise database queries and system performance. We value ownership and clear communication.
+
+Responsibilities
+- Optimise database queries and system performance
+- Design and build scalable backend services and APIs
+- Participate in code reviews and design discussions
+
+Requirements
+- 5+ years of relevant experience
+- Hands-on experience with REST APIs
+- Hands-on experience with MySQL
+- Hands-on experience with Java
+- Hands-on experience with microservices
+- Hands-on experience with object-oriented programming
+- Hands-on experience with SQL
+- Hands-on experience with Git
+
+Preferred qualifications
+- Knowledge of PostgreSQL is a plus
+- Knowledge of testing is a plus
+- Knowledge of AWS is a plus
+- Knowledge of MongoDB is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD057,Frontend Developer,3,testing|rest api|css|javascript|typescript|html,redux|agile|angular,"Atlas Fintech is hiring a Frontend Developer.
+
+About the role
+You will join a growing team and write unit and integration tests for ui components. We value ownership and clear communication.
+
+Responsibilities
+- Write unit and integration tests for UI components
+- Collaborate with designers and backend engineers
+- Optimise web performance
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with testing
+- Hands-on experience with REST APIs
+- Hands-on experience with CSS
+- Hands-on experience with JavaScript
+- Hands-on experience with TypeScript
+- Hands-on experience with HTML
+
+Preferred qualifications
+- Knowledge of Redux is a plus
+- Knowledge of Agile is a plus
+- Knowledge of Angular is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD058,Frontend Developer,4,rest api|html|javascript|typescript|css|testing,redux|node.js|agile|graphql,"Orion Systems is hiring a Frontend Developer.
+
+About the role
+You will join a growing team and build responsive, accessible user interfaces. We value ownership and clear communication.
+
+Responsibilities
+- Build responsive, accessible user interfaces
+- Write unit and integration tests for UI components
+- Optimise web performance
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with REST APIs
+- Hands-on experience with HTML
+- Hands-on experience with JavaScript
+- Hands-on experience with TypeScript
+- Hands-on experience with CSS
+- Hands-on experience with testing
+
+Preferred qualifications
+- Knowledge of Redux is a plus
+- Knowledge of Node.js is a plus
+- Knowledge of Agile is a plus
+- Knowledge of GraphQL is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD059,Frontend Developer,0,testing|html|git|typescript|react|javascript,agile|vue,"Orion Systems is hiring a Junior Frontend Developer.
+
+About the role
+You will join a growing team and build responsive, accessible user interfaces. We value ownership and clear communication.
+
+Responsibilities
+- Build responsive, accessible user interfaces
+- Optimise web performance
+- Write unit and integration tests for UI components
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with testing
+- Hands-on experience with HTML
+- Hands-on experience with Git
+- Hands-on experience with TypeScript
+- Hands-on experience with React
+- Hands-on experience with JavaScript
+
+Preferred qualifications
+- Knowledge of Agile is a plus
+- Knowledge of Vue is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD060,Frontend Developer,0,git|css|react|typescript|testing|html,agile|communication|redux|ci/cd,"Helix Logistics is hiring a Junior Frontend Developer.
+
+About the role
+You will join a growing team and build responsive, accessible user interfaces. We value ownership and clear communication.
+
+Responsibilities
+- Build responsive, accessible user interfaces
+- Write unit and integration tests for UI components
+- Collaborate with designers and backend engineers
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with Git
+- Hands-on experience with CSS
+- Hands-on experience with React
+- Hands-on experience with TypeScript
+- Hands-on experience with testing
+- Hands-on experience with HTML
+
+Preferred qualifications
+- Knowledge of Agile is a plus
+- Knowledge of communication is a plus
+- Knowledge of Redux is a plus
+- Knowledge of CI/CD is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD061,Frontend Developer,4,react|rest api|javascript|html|testing|typescript|git,angular|communication|redux|node.js,"Zenith Retail is hiring a Frontend Developer.
+
+About the role
+You will join a growing team and write unit and integration tests for ui components. We value ownership and clear communication.
+
+Responsibilities
+- Write unit and integration tests for UI components
+- Optimise web performance
+- Build responsive, accessible user interfaces
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with React
+- Hands-on experience with REST APIs
+- Hands-on experience with JavaScript
+- Hands-on experience with HTML
+- Hands-on experience with testing
+- Hands-on experience with TypeScript
+- Hands-on experience with Git
+
+Preferred qualifications
+- Knowledge of Angular is a plus
+- Knowledge of communication is a plus
+- Knowledge of Redux is a plus
+- Knowledge of Node.js is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD062,Frontend Developer,0,git|testing|html|typescript|javascript,communication|graphql|angular|redux,"BrightPath Tech is hiring a Junior Frontend Developer.
+
+About the role
+You will join a growing team and build responsive, accessible user interfaces. We value ownership and clear communication.
+
+Responsibilities
+- Build responsive, accessible user interfaces
+- Collaborate with designers and backend engineers
+- Write unit and integration tests for UI components
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with Git
+- Hands-on experience with testing
+- Hands-on experience with HTML
+- Hands-on experience with TypeScript
+- Hands-on experience with JavaScript
+
+Preferred qualifications
+- Knowledge of communication is a plus
+- Knowledge of GraphQL is a plus
+- Knowledge of Angular is a plus
+- Knowledge of Redux is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD063,Frontend Developer,4,react|typescript|javascript|css|git|html|rest api,redux|ci/cd,"Zenith Retail is hiring a Frontend Developer.
+
+About the role
+You will join a growing team and write unit and integration tests for ui components. We value ownership and clear communication.
+
+Responsibilities
+- Write unit and integration tests for UI components
+- Build responsive, accessible user interfaces
+- Optimise web performance
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with React
+- Hands-on experience with TypeScript
+- Hands-on experience with JavaScript
+- Hands-on experience with CSS
+- Hands-on experience with Git
+- Hands-on experience with HTML
+- Hands-on experience with REST APIs
+
+Preferred qualifications
+- Knowledge of Redux is a plus
+- Knowledge of CI/CD is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD064,Frontend Developer,2,html|testing|typescript|git|rest api|javascript|css,graphql|communication|node.js,"Atlas Fintech is hiring a Frontend Developer.
+
+About the role
+You will join a growing team and collaborate with designers and backend engineers. We value ownership and clear communication.
+
+Responsibilities
+- Collaborate with designers and backend engineers
+- Optimise web performance
+- Build responsive, accessible user interfaces
+
+Requirements
+- 2+ years of relevant experience
+- Hands-on experience with HTML
+- Hands-on experience with testing
+- Hands-on experience with TypeScript
+- Hands-on experience with Git
+- Hands-on experience with REST APIs
+- Hands-on experience with JavaScript
+- Hands-on experience with CSS
+
+Preferred qualifications
+- Knowledge of GraphQL is a plus
+- Knowledge of communication is a plus
+- Knowledge of Node.js is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD065,Frontend Developer,5,react|rest api|html|git|css|typescript,communication|vue,"Zenith Retail is hiring a Senior Frontend Developer.
+
+About the role
+You will join a growing team and write unit and integration tests for ui components. We value ownership and clear communication.
+
+Responsibilities
+- Write unit and integration tests for UI components
+- Optimise web performance
+- Collaborate with designers and backend engineers
+
+Requirements
+- 5+ years of relevant experience
+- Hands-on experience with React
+- Hands-on experience with REST APIs
+- Hands-on experience with HTML
+- Hands-on experience with Git
+- Hands-on experience with CSS
+- Hands-on experience with TypeScript
+
+Preferred qualifications
+- Knowledge of communication is a plus
+- Knowledge of Vue is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD066,Frontend Developer,2,react|javascript|testing|css|html|rest api,ci/cd|vue,"Lumen Software is hiring a Frontend Developer.
+
+About the role
+You will join a growing team and build responsive, accessible user interfaces. We value ownership and clear communication.
+
+Responsibilities
+- Build responsive, accessible user interfaces
+- Collaborate with designers and backend engineers
+- Write unit and integration tests for UI components
+
+Requirements
+- 2+ years of relevant experience
+- Hands-on experience with React
+- Hands-on experience with JavaScript
+- Hands-on experience with testing
+- Hands-on experience with CSS
+- Hands-on experience with HTML
+- Hands-on experience with REST APIs
+
+Preferred qualifications
+- Knowledge of CI/CD is a plus
+- Knowledge of Vue is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD067,Frontend Developer,5,testing|html|javascript|rest api|typescript|git|react,node.js|ci/cd,"Quanta Works is hiring a Senior Frontend Developer.
+
+About the role
+You will join a growing team and build responsive, accessible user interfaces. We value ownership and clear communication.
+
+Responsibilities
+- Build responsive, accessible user interfaces
+- Collaborate with designers and backend engineers
+- Optimise web performance
+
+Requirements
+- 5+ years of relevant experience
+- Hands-on experience with testing
+- Hands-on experience with HTML
+- Hands-on experience with JavaScript
+- Hands-on experience with REST APIs
+- Hands-on experience with TypeScript
+- Hands-on experience with Git
+- Hands-on experience with React
+
+Preferred qualifications
+- Knowledge of Node.js is a plus
+- Knowledge of CI/CD is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD068,Frontend Developer,0,javascript|react|typescript|rest api|testing|html,agile|graphql|ci/cd,"Nimbus Analytics is hiring a Junior Frontend Developer.
+
+About the role
+You will join a growing team and write unit and integration tests for ui components. We value ownership and clear communication.
+
+Responsibilities
+- Write unit and integration tests for UI components
+- Build responsive, accessible user interfaces
+- Optimise web performance
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with JavaScript
+- Hands-on experience with React
+- Hands-on experience with TypeScript
+- Hands-on experience with REST APIs
+- Hands-on experience with testing
+- Hands-on experience with HTML
+
+Preferred qualifications
+- Knowledge of Agile is a plus
+- Knowledge of GraphQL is a plus
+- Knowledge of CI/CD is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD069,Frontend Developer,1,javascript|testing|git|typescript|react,redux|graphql|communication,"Zenith Retail is hiring a Junior Frontend Developer.
+
+About the role
+You will join a growing team and build responsive, accessible user interfaces. We value ownership and clear communication.
+
+Responsibilities
+- Build responsive, accessible user interfaces
+- Collaborate with designers and backend engineers
+- Write unit and integration tests for UI components
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with JavaScript
+- Hands-on experience with testing
+- Hands-on experience with Git
+- Hands-on experience with TypeScript
+- Hands-on experience with React
+
+Preferred qualifications
+- Knowledge of Redux is a plus
+- Knowledge of GraphQL is a plus
+- Knowledge of communication is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD070,Frontend Developer,2,react|git|testing|javascript|css|rest api,redux|vue|agile|ci/cd,"Pioneer Health is hiring a Frontend Developer.
+
+About the role
+You will join a growing team and build responsive, accessible user interfaces. We value ownership and clear communication.
+
+Responsibilities
+- Build responsive, accessible user interfaces
+- Collaborate with designers and backend engineers
+- Optimise web performance
+
+Requirements
+- 2+ years of relevant experience
+- Hands-on experience with React
+- Hands-on experience with Git
+- Hands-on experience with testing
+- Hands-on experience with JavaScript
+- Hands-on experience with CSS
+- Hands-on experience with REST APIs
+
+Preferred qualifications
+- Knowledge of Redux is a plus
+- Knowledge of Vue is a plus
+- Knowledge of Agile is a plus
+- Knowledge of CI/CD is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD071,Full Stack Developer,5,css|git|react|mongodb|rest api|node.js,python|redis|sql,"Meridian Cloud is hiring a Senior Full Stack Developer.
+
+About the role
+You will join a growing team and deploy and maintain web applications. We value ownership and clear communication.
+
+Responsibilities
+- Deploy and maintain web applications
+- Develop end-to-end features across the frontend and backend
+- Design REST APIs and database schemas
+
+Requirements
+- 5+ years of relevant experience
+- Hands-on experience with CSS
+- Hands-on experience with Git
+- Hands-on experience with React
+- Hands-on experience with MongoDB
+- Hands-on experience with REST APIs
+- Hands-on experience with Node.js
+
+Preferred qualifications
+- Knowledge of Python is a plus
+- Knowledge of Redis is a plus
+- Knowledge of SQL is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD072,Full Stack Developer,4,rest api|node.js|javascript|mongodb|react|html|css,postgresql|redis,"Nimbus Analytics is hiring a Full Stack Developer.
+
+About the role
+You will join a growing team and deploy and maintain web applications. We value ownership and clear communication.
+
+Responsibilities
+- Deploy and maintain web applications
+- Develop end-to-end features across the frontend and backend
+- Design REST APIs and database schemas
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with REST APIs
+- Hands-on experience with Node.js
+- Hands-on experience with JavaScript
+- Hands-on experience with MongoDB
+- Hands-on experience with React
+- Hands-on experience with HTML
+- Hands-on experience with CSS
+
+Preferred qualifications
+- Knowledge of PostgreSQL is a plus
+- Knowledge of Redis is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD073,Full Stack Developer,0,react|node.js|html|mongodb|git,sql|redis|postgresql,"Quanta Works is hiring a Junior Full Stack Developer.
+
+About the role
+You will join a growing team and deploy and maintain web applications. We value ownership and clear communication.
+
+Responsibilities
+- Deploy and maintain web applications
+- Collaborate in an agile team
+- Design REST APIs and database schemas
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with React
+- Hands-on experience with Node.js
+- Hands-on experience with HTML
+- Hands-on experience with MongoDB
+- Hands-on experience with Git
+
+Preferred qualifications
+- Knowledge of SQL is a plus
+- Knowledge of Redis is a plus
+- Knowledge of PostgreSQL is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD074,Full Stack Developer,3,html|mongodb|css|react|node.js,graphql|aws,"Atlas Fintech is hiring a Full Stack Developer.
+
+About the role
+You will join a growing team and collaborate in an agile team. We value ownership and clear communication.
+
+Responsibilities
+- Collaborate in an agile team
+- Deploy and maintain web applications
+- Design REST APIs and database schemas
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with HTML
+- Hands-on experience with MongoDB
+- Hands-on experience with CSS
+- Hands-on experience with React
+- Hands-on experience with Node.js
+
+Preferred qualifications
+- Knowledge of GraphQL is a plus
+- Knowledge of AWS is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD075,Full Stack Developer,2,rest api|mongodb|node.js|javascript|html|css|react,typescript|graphql,"BrightPath Tech is hiring a Full Stack Developer.
+
+About the role
+You will join a growing team and deploy and maintain web applications. We value ownership and clear communication.
+
+Responsibilities
+- Deploy and maintain web applications
+- Develop end-to-end features across the frontend and backend
+- Collaborate in an agile team
+
+Requirements
+- 2+ years of relevant experience
+- Hands-on experience with REST APIs
+- Hands-on experience with MongoDB
+- Hands-on experience with Node.js
+- Hands-on experience with JavaScript
+- Hands-on experience with HTML
+- Hands-on experience with CSS
+- Hands-on experience with React
+
+Preferred qualifications
+- Knowledge of TypeScript is a plus
+- Knowledge of GraphQL is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD076,Full Stack Developer,3,git|javascript|node.js|mongodb|html|rest api|css,aws|graphql|redis|python,"Meridian Cloud is hiring a Full Stack Developer.
+
+About the role
+You will join a growing team and deploy and maintain web applications. We value ownership and clear communication.
+
+Responsibilities
+- Deploy and maintain web applications
+- Collaborate in an agile team
+- Design REST APIs and database schemas
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with Git
+- Hands-on experience with JavaScript
+- Hands-on experience with Node.js
+- Hands-on experience with MongoDB
+- Hands-on experience with HTML
+- Hands-on experience with REST APIs
+- Hands-on experience with CSS
+
+Preferred qualifications
+- Knowledge of AWS is a plus
+- Knowledge of GraphQL is a plus
+- Knowledge of Redis is a plus
+- Knowledge of Python is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD077,Full Stack Developer,0,javascript|git|mongodb|rest api|html|react,aws|django|typescript,"Lumen Software is hiring a Junior Full Stack Developer.
+
+About the role
+You will join a growing team and develop end-to-end features across the frontend and backend. We value ownership and clear communication.
+
+Responsibilities
+- Develop end-to-end features across the frontend and backend
+- Collaborate in an agile team
+- Deploy and maintain web applications
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with JavaScript
+- Hands-on experience with Git
+- Hands-on experience with MongoDB
+- Hands-on experience with REST APIs
+- Hands-on experience with HTML
+- Hands-on experience with React
+
+Preferred qualifications
+- Knowledge of AWS is a plus
+- Knowledge of Django is a plus
+- Knowledge of TypeScript is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD078,Full Stack Developer,5,git|html|css|mongodb|javascript,graphql|sql|redis|testing,"Orion Systems is hiring a Senior Full Stack Developer.
+
+About the role
+You will join a growing team and deploy and maintain web applications. We value ownership and clear communication.
+
+Responsibilities
+- Deploy and maintain web applications
+- Develop end-to-end features across the frontend and backend
+- Design REST APIs and database schemas
+
+Requirements
+- 5+ years of relevant experience
+- Hands-on experience with Git
+- Hands-on experience with HTML
+- Hands-on experience with CSS
+- Hands-on experience with MongoDB
+- Hands-on experience with JavaScript
+
+Preferred qualifications
+- Knowledge of GraphQL is a plus
+- Knowledge of SQL is a plus
+- Knowledge of Redis is a plus
+- Knowledge of testing is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD079,Full Stack Developer,5,rest api|css|node.js|react|html|git,postgresql|ci/cd|aws|docker,"Quanta Works is hiring a Senior Full Stack Developer.
+
+About the role
+You will join a growing team and design rest apis and database schemas. We value ownership and clear communication.
+
+Responsibilities
+- Design REST APIs and database schemas
+- Deploy and maintain web applications
+- Develop end-to-end features across the frontend and backend
+
+Requirements
+- 5+ years of relevant experience
+- Hands-on experience with REST APIs
+- Hands-on experience with CSS
+- Hands-on experience with Node.js
+- Hands-on experience with React
+- Hands-on experience with HTML
+- Hands-on experience with Git
+
+Preferred qualifications
+- Knowledge of PostgreSQL is a plus
+- Knowledge of CI/CD is a plus
+- Knowledge of AWS is a plus
+- Knowledge of Docker is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD080,Full Stack Developer,0,css|node.js|javascript|html|rest api|mongodb,python|aws|sql,"Verdant Energy is hiring a Junior Full Stack Developer.
+
+About the role
+You will join a growing team and design rest apis and database schemas. We value ownership and clear communication.
+
+Responsibilities
+- Design REST APIs and database schemas
+- Collaborate in an agile team
+- Develop end-to-end features across the frontend and backend
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with CSS
+- Hands-on experience with Node.js
+- Hands-on experience with JavaScript
+- Hands-on experience with HTML
+- Hands-on experience with REST APIs
+- Hands-on experience with MongoDB
+
+Preferred qualifications
+- Knowledge of Python is a plus
+- Knowledge of AWS is a plus
+- Knowledge of SQL is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD081,Full Stack Developer,3,rest api|css|git|node.js|react|mongodb|html,testing|docker|python|ci/cd,"Verdant Energy is hiring a Full Stack Developer.
+
+About the role
+You will join a growing team and develop end-to-end features across the frontend and backend. We value ownership and clear communication.
+
+Responsibilities
+- Develop end-to-end features across the frontend and backend
+- Collaborate in an agile team
+- Design REST APIs and database schemas
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with REST APIs
+- Hands-on experience with CSS
+- Hands-on experience with Git
+- Hands-on experience with Node.js
+- Hands-on experience with React
+- Hands-on experience with MongoDB
+- Hands-on experience with HTML
+
+Preferred qualifications
+- Knowledge of testing is a plus
+- Knowledge of Docker is a plus
+- Knowledge of Python is a plus
+- Knowledge of CI/CD is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD082,Full Stack Developer,3,git|mongodb|css|rest api|node.js|react|html,typescript|sql|redis,"Nimbus Analytics is hiring a Full Stack Developer.
+
+About the role
+You will join a growing team and develop end-to-end features across the frontend and backend. We value ownership and clear communication.
+
+Responsibilities
+- Develop end-to-end features across the frontend and backend
+- Deploy and maintain web applications
+- Design REST APIs and database schemas
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with Git
+- Hands-on experience with MongoDB
+- Hands-on experience with CSS
+- Hands-on experience with REST APIs
+- Hands-on experience with Node.js
+- Hands-on experience with React
+- Hands-on experience with HTML
+
+Preferred qualifications
+- Knowledge of TypeScript is a plus
+- Knowledge of SQL is a plus
+- Knowledge of Redis is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD083,Full Stack Developer,5,rest api|node.js|javascript|mongodb|css|git,docker|graphql|aws|django,"Meridian Cloud is hiring a Senior Full Stack Developer.
+
+About the role
+You will join a growing team and deploy and maintain web applications. We value ownership and clear communication.
+
+Responsibilities
+- Deploy and maintain web applications
+- Design REST APIs and database schemas
+- Collaborate in an agile team
+
+Requirements
+- 5+ years of relevant experience
+- Hands-on experience with REST APIs
+- Hands-on experience with Node.js
+- Hands-on experience with JavaScript
+- Hands-on experience with MongoDB
+- Hands-on experience with CSS
+- Hands-on experience with Git
+
+Preferred qualifications
+- Knowledge of Docker is a plus
+- Knowledge of GraphQL is a plus
+- Knowledge of AWS is a plus
+- Knowledge of Django is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD084,Full Stack Developer,5,node.js|css|git|mongodb|rest api|react|javascript,sql|docker,"Kestrel Labs is hiring a Senior Full Stack Developer.
+
+About the role
+You will join a growing team and collaborate in an agile team. We value ownership and clear communication.
+
+Responsibilities
+- Collaborate in an agile team
+- Develop end-to-end features across the frontend and backend
+- Deploy and maintain web applications
+
+Requirements
+- 5+ years of relevant experience
+- Hands-on experience with Node.js
+- Hands-on experience with CSS
+- Hands-on experience with Git
+- Hands-on experience with MongoDB
+- Hands-on experience with REST APIs
+- Hands-on experience with React
+- Hands-on experience with JavaScript
+
+Preferred qualifications
+- Knowledge of SQL is a plus
+- Knowledge of Docker is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD085,DevOps Engineer,1,docker|git|ci/cd|terraform|aws,monitoring|ansible|azure,"Atlas Fintech is hiring a Junior DevOps Engineer.
+
+About the role
+You will join a growing team and automate repetitive operational tasks. We value ownership and clear communication.
+
+Responsibilities
+- Automate repetitive operational tasks
+- Improve reliability, monitoring and incident response
+- Manage cloud infrastructure using code
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with Docker
+- Hands-on experience with Git
+- Hands-on experience with CI/CD
+- Hands-on experience with Terraform
+- Hands-on experience with AWS
+
+Preferred qualifications
+- Knowledge of monitoring is a plus
+- Knowledge of Ansible is a plus
+- Knowledge of Azure is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD086,DevOps Engineer,0,bash|terraform|docker|aws|ci/cd|linux,github actions|jenkins|ansible|monitoring,"Meridian Cloud is hiring a Junior DevOps Engineer.
+
+About the role
+You will join a growing team and build and maintain ci/cd pipelines. We value ownership and clear communication.
+
+Responsibilities
+- Build and maintain CI/CD pipelines
+- Improve reliability, monitoring and incident response
+- Manage cloud infrastructure using code
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with Bash
+- Hands-on experience with Terraform
+- Hands-on experience with Docker
+- Hands-on experience with AWS
+- Hands-on experience with CI/CD
+- Hands-on experience with Linux
+
+Preferred qualifications
+- Knowledge of GitHub Actions is a plus
+- Knowledge of Jenkins is a plus
+- Knowledge of Ansible is a plus
+- Knowledge of monitoring is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD087,DevOps Engineer,0,terraform|aws|ci/cd|docker|linux,github actions|azure|ansible|python,"Helix Logistics is hiring a Junior DevOps Engineer.
+
+About the role
+You will join a growing team and manage cloud infrastructure using code. We value ownership and clear communication.
+
+Responsibilities
+- Manage cloud infrastructure using code
+- Automate repetitive operational tasks
+- Improve reliability, monitoring and incident response
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with Terraform
+- Hands-on experience with AWS
+- Hands-on experience with CI/CD
+- Hands-on experience with Docker
+- Hands-on experience with Linux
+
+Preferred qualifications
+- Knowledge of GitHub Actions is a plus
+- Knowledge of Azure is a plus
+- Knowledge of Ansible is a plus
+- Knowledge of Python is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD088,DevOps Engineer,3,kubernetes|terraform|ci/cd|bash|git|linux|aws,azure|networking|jenkins|ansible,"Quanta Works is hiring a DevOps Engineer.
+
+About the role
+You will join a growing team and improve reliability, monitoring and incident response. We value ownership and clear communication.
+
+Responsibilities
+- Improve reliability, monitoring and incident response
+- Manage cloud infrastructure using code
+- Build and maintain CI/CD pipelines
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with Kubernetes
+- Hands-on experience with Terraform
+- Hands-on experience with CI/CD
+- Hands-on experience with Bash
+- Hands-on experience with Git
+- Hands-on experience with Linux
+- Hands-on experience with AWS
+
+Preferred qualifications
+- Knowledge of Azure is a plus
+- Knowledge of networking is a plus
+- Knowledge of Jenkins is a plus
+- Knowledge of Ansible is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD089,DevOps Engineer,1,linux|kubernetes|terraform|aws|docker|ci/cd,gcp|ansible|azure|networking,"Atlas Fintech is hiring a Junior DevOps Engineer.
+
+About the role
+You will join a growing team and build and maintain ci/cd pipelines. We value ownership and clear communication.
+
+Responsibilities
+- Build and maintain CI/CD pipelines
+- Automate repetitive operational tasks
+- Improve reliability, monitoring and incident response
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with Linux
+- Hands-on experience with Kubernetes
+- Hands-on experience with Terraform
+- Hands-on experience with AWS
+- Hands-on experience with Docker
+- Hands-on experience with CI/CD
+
+Preferred qualifications
+- Knowledge of GCP is a plus
+- Knowledge of Ansible is a plus
+- Knowledge of Azure is a plus
+- Knowledge of networking is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD090,DevOps Engineer,3,kubernetes|terraform|ci/cd|linux|docker|bash,github actions|azure,"Orion Systems is hiring a DevOps Engineer.
+
+About the role
+You will join a growing team and improve reliability, monitoring and incident response. We value ownership and clear communication.
+
+Responsibilities
+- Improve reliability, monitoring and incident response
+- Build and maintain CI/CD pipelines
+- Automate repetitive operational tasks
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with Kubernetes
+- Hands-on experience with Terraform
+- Hands-on experience with CI/CD
+- Hands-on experience with Linux
+- Hands-on experience with Docker
+- Hands-on experience with Bash
+
+Preferred qualifications
+- Knowledge of GitHub Actions is a plus
+- Knowledge of Azure is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD091,DevOps Engineer,4,bash|kubernetes|aws|docker|linux,networking|monitoring,"Quanta Works is hiring a DevOps Engineer.
+
+About the role
+You will join a growing team and improve reliability, monitoring and incident response. We value ownership and clear communication.
+
+Responsibilities
+- Improve reliability, monitoring and incident response
+- Automate repetitive operational tasks
+- Build and maintain CI/CD pipelines
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with Bash
+- Hands-on experience with Kubernetes
+- Hands-on experience with AWS
+- Hands-on experience with Docker
+- Hands-on experience with Linux
+
+Preferred qualifications
+- Knowledge of networking is a plus
+- Knowledge of monitoring is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD092,DevOps Engineer,5,ci/cd|docker|git|aws|terraform|linux|kubernetes,monitoring|networking,"Orion Systems is hiring a Senior DevOps Engineer.
+
+About the role
+You will join a growing team and manage cloud infrastructure using code. We value ownership and clear communication.
+
+Responsibilities
+- Manage cloud infrastructure using code
+- Improve reliability, monitoring and incident response
+- Build and maintain CI/CD pipelines
+
+Requirements
+- 5+ years of relevant experience
+- Hands-on experience with CI/CD
+- Hands-on experience with Docker
+- Hands-on experience with Git
+- Hands-on experience with AWS
+- Hands-on experience with Terraform
+- Hands-on experience with Linux
+- Hands-on experience with Kubernetes
+
+Preferred qualifications
+- Knowledge of monitoring is a plus
+- Knowledge of networking is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD093,DevOps Engineer,3,docker|bash|kubernetes|terraform|aws|git|ci/cd,gcp|python|monitoring,"Atlas Fintech is hiring a DevOps Engineer.
+
+About the role
+You will join a growing team and improve reliability, monitoring and incident response. We value ownership and clear communication.
+
+Responsibilities
+- Improve reliability, monitoring and incident response
+- Build and maintain CI/CD pipelines
+- Automate repetitive operational tasks
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with Docker
+- Hands-on experience with Bash
+- Hands-on experience with Kubernetes
+- Hands-on experience with Terraform
+- Hands-on experience with AWS
+- Hands-on experience with Git
+- Hands-on experience with CI/CD
+
+Preferred qualifications
+- Knowledge of GCP is a plus
+- Knowledge of Python is a plus
+- Knowledge of monitoring is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD094,DevOps Engineer,4,ci/cd|docker|aws|kubernetes|linux|bash,python|github actions|gcp|azure,"Atlas Fintech is hiring a DevOps Engineer.
+
+About the role
+You will join a growing team and manage cloud infrastructure using code. We value ownership and clear communication.
+
+Responsibilities
+- Manage cloud infrastructure using code
+- Automate repetitive operational tasks
+- Improve reliability, monitoring and incident response
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with CI/CD
+- Hands-on experience with Docker
+- Hands-on experience with AWS
+- Hands-on experience with Kubernetes
+- Hands-on experience with Linux
+- Hands-on experience with Bash
+
+Preferred qualifications
+- Knowledge of Python is a plus
+- Knowledge of GitHub Actions is a plus
+- Knowledge of GCP is a plus
+- Knowledge of Azure is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD095,DevOps Engineer,4,terraform|linux|docker|aws|bash|ci/cd,networking|github actions,"Meridian Cloud is hiring a DevOps Engineer.
+
+About the role
+You will join a growing team and manage cloud infrastructure using code. We value ownership and clear communication.
+
+Responsibilities
+- Manage cloud infrastructure using code
+- Automate repetitive operational tasks
+- Improve reliability, monitoring and incident response
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with Terraform
+- Hands-on experience with Linux
+- Hands-on experience with Docker
+- Hands-on experience with AWS
+- Hands-on experience with Bash
+- Hands-on experience with CI/CD
+
+Preferred qualifications
+- Knowledge of networking is a plus
+- Knowledge of GitHub Actions is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD096,DevOps Engineer,0,git|ci/cd|kubernetes|aws|linux|terraform|docker,gcp|azure|github actions,"Helix Logistics is hiring a Junior DevOps Engineer.
+
+About the role
+You will join a growing team and improve reliability, monitoring and incident response. We value ownership and clear communication.
+
+Responsibilities
+- Improve reliability, monitoring and incident response
+- Automate repetitive operational tasks
+- Manage cloud infrastructure using code
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with Git
+- Hands-on experience with CI/CD
+- Hands-on experience with Kubernetes
+- Hands-on experience with AWS
+- Hands-on experience with Linux
+- Hands-on experience with Terraform
+- Hands-on experience with Docker
+
+Preferred qualifications
+- Knowledge of GCP is a plus
+- Knowledge of Azure is a plus
+- Knowledge of GitHub Actions is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD097,DevOps Engineer,1,bash|ci/cd|git|linux|terraform|docker|kubernetes,gcp|monitoring|azure,"Helix Logistics is hiring a Junior DevOps Engineer.
+
+About the role
+You will join a growing team and improve reliability, monitoring and incident response. We value ownership and clear communication.
+
+Responsibilities
+- Improve reliability, monitoring and incident response
+- Manage cloud infrastructure using code
+- Build and maintain CI/CD pipelines
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with Bash
+- Hands-on experience with CI/CD
+- Hands-on experience with Git
+- Hands-on experience with Linux
+- Hands-on experience with Terraform
+- Hands-on experience with Docker
+- Hands-on experience with Kubernetes
+
+Preferred qualifications
+- Knowledge of GCP is a plus
+- Knowledge of monitoring is a plus
+- Knowledge of Azure is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD098,DevOps Engineer,1,ci/cd|terraform|git|kubernetes|docker,monitoring|python|azure,"Atlas Fintech is hiring a Junior DevOps Engineer.
+
+About the role
+You will join a growing team and improve reliability, monitoring and incident response. We value ownership and clear communication.
+
+Responsibilities
+- Improve reliability, monitoring and incident response
+- Manage cloud infrastructure using code
+- Build and maintain CI/CD pipelines
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with CI/CD
+- Hands-on experience with Terraform
+- Hands-on experience with Git
+- Hands-on experience with Kubernetes
+- Hands-on experience with Docker
+
+Preferred qualifications
+- Knowledge of monitoring is a plus
+- Knowledge of Python is a plus
+- Knowledge of Azure is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD099,Business Analyst,1,sql|excel|business analysis|jira|power bi|data visualization,teamwork|leadership|python,"BrightPath Tech is hiring a Junior Business Analyst.
+
+About the role
+You will join a growing team and work with stakeholders and technical teams. We value ownership and clear communication.
+
+Responsibilities
+- Work with stakeholders and technical teams
+- Analyse process data and recommend improvements
+- Prepare dashboards and presentations
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with SQL
+- Hands-on experience with Excel
+- Hands-on experience with business analysis
+- Hands-on experience with Jira
+- Hands-on experience with Power BI
+- Hands-on experience with data visualization
+
+Preferred qualifications
+- Knowledge of teamwork is a plus
+- Knowledge of leadership is a plus
+- Knowledge of Python is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD100,Business Analyst,2,excel|power bi|data visualization|jira|agile,statistics|teamwork,"Helix Logistics is hiring a Business Analyst.
+
+About the role
+You will join a growing team and analyse process data and recommend improvements. We value ownership and clear communication.
+
+Responsibilities
+- Analyse process data and recommend improvements
+- Gather and document business requirements
+- Prepare dashboards and presentations
+
+Requirements
+- 2+ years of relevant experience
+- Hands-on experience with Excel
+- Hands-on experience with Power BI
+- Hands-on experience with data visualization
+- Hands-on experience with Jira
+- Hands-on experience with Agile
+
+Preferred qualifications
+- Knowledge of statistics is a plus
+- Knowledge of teamwork is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD101,Business Analyst,3,agile|business analysis|data visualization|communication|power bi|excel,python|tableau|statistics,"Lumen Software is hiring a Business Analyst.
+
+About the role
+You will join a growing team and work with stakeholders and technical teams. We value ownership and clear communication.
+
+Responsibilities
+- Work with stakeholders and technical teams
+- Analyse process data and recommend improvements
+- Prepare dashboards and presentations
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with Agile
+- Hands-on experience with business analysis
+- Hands-on experience with data visualization
+- Hands-on experience with communication
+- Hands-on experience with Power BI
+- Hands-on experience with Excel
+
+Preferred qualifications
+- Knowledge of Python is a plus
+- Knowledge of Tableau is a plus
+- Knowledge of statistics is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD102,Business Analyst,1,jira|sql|agile|excel|power bi|business analysis,problem solving|leadership,"Lumen Software is hiring a Junior Business Analyst.
+
+About the role
+You will join a growing team and prepare dashboards and presentations. We value ownership and clear communication.
+
+Responsibilities
+- Prepare dashboards and presentations
+- Gather and document business requirements
+- Analyse process data and recommend improvements
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with Jira
+- Hands-on experience with SQL
+- Hands-on experience with Agile
+- Hands-on experience with Excel
+- Hands-on experience with Power BI
+- Hands-on experience with business analysis
+
+Preferred qualifications
+- Knowledge of problem solving is a plus
+- Knowledge of leadership is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD103,Business Analyst,4,agile|power bi|data visualization|communication|excel|business analysis,problem solving|python|statistics,"Kestrel Labs is hiring a Business Analyst.
+
+About the role
+You will join a growing team and gather and document business requirements. We value ownership and clear communication.
+
+Responsibilities
+- Gather and document business requirements
+- Work with stakeholders and technical teams
+- Analyse process data and recommend improvements
+
+Requirements
+- 4+ years of relevant experience
+- Hands-on experience with Agile
+- Hands-on experience with Power BI
+- Hands-on experience with data visualization
+- Hands-on experience with communication
+- Hands-on experience with Excel
+- Hands-on experience with business analysis
+
+Preferred qualifications
+- Knowledge of problem solving is a plus
+- Knowledge of Python is a plus
+- Knowledge of statistics is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD104,Business Analyst,1,business analysis|data visualization|excel|communication|agile,leadership|python,"Quanta Works is hiring a Junior Business Analyst.
+
+About the role
+You will join a growing team and prepare dashboards and presentations. We value ownership and clear communication.
+
+Responsibilities
+- Prepare dashboards and presentations
+- Gather and document business requirements
+- Work with stakeholders and technical teams
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with business analysis
+- Hands-on experience with data visualization
+- Hands-on experience with Excel
+- Hands-on experience with communication
+- Hands-on experience with Agile
+
+Preferred qualifications
+- Knowledge of leadership is a plus
+- Knowledge of Python is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD105,Business Analyst,1,data visualization|power bi|sql|communication|business analysis|jira,python|leadership,"BrightPath Tech is hiring a Junior Business Analyst.
+
+About the role
+You will join a growing team and work with stakeholders and technical teams. We value ownership and clear communication.
+
+Responsibilities
+- Work with stakeholders and technical teams
+- Analyse process data and recommend improvements
+- Gather and document business requirements
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with data visualization
+- Hands-on experience with Power BI
+- Hands-on experience with SQL
+- Hands-on experience with communication
+- Hands-on experience with business analysis
+- Hands-on experience with Jira
+
+Preferred qualifications
+- Knowledge of Python is a plus
+- Knowledge of leadership is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD106,Business Analyst,3,sql|jira|business analysis|agile|excel,leadership|problem solving|teamwork,"Nimbus Analytics is hiring a Business Analyst.
+
+About the role
+You will join a growing team and analyse process data and recommend improvements. We value ownership and clear communication.
+
+Responsibilities
+- Analyse process data and recommend improvements
+- Work with stakeholders and technical teams
+- Gather and document business requirements
+
+Requirements
+- 3+ years of relevant experience
+- Hands-on experience with SQL
+- Hands-on experience with Jira
+- Hands-on experience with business analysis
+- Hands-on experience with Agile
+- Hands-on experience with Excel
+
+Preferred qualifications
+- Knowledge of leadership is a plus
+- Knowledge of problem solving is a plus
+- Knowledge of teamwork is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD107,Business Analyst,5,agile|communication|jira|excel|business analysis,leadership|problem solving|python,"Orion Systems is hiring a Senior Business Analyst.
+
+About the role
+You will join a growing team and analyse process data and recommend improvements. We value ownership and clear communication.
+
+Responsibilities
+- Analyse process data and recommend improvements
+- Prepare dashboards and presentations
+- Work with stakeholders and technical teams
+
+Requirements
+- 5+ years of relevant experience
+- Hands-on experience with Agile
+- Hands-on experience with communication
+- Hands-on experience with Jira
+- Hands-on experience with Excel
+- Hands-on experience with business analysis
+
+Preferred qualifications
+- Knowledge of leadership is a plus
+- Knowledge of problem solving is a plus
+- Knowledge of Python is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD108,Business Analyst,2,data visualization|communication|jira|agile|excel,problem solving|leadership|tableau|python,"Nimbus Analytics is hiring a Business Analyst.
+
+About the role
+You will join a growing team and prepare dashboards and presentations. We value ownership and clear communication.
+
+Responsibilities
+- Prepare dashboards and presentations
+- Work with stakeholders and technical teams
+- Analyse process data and recommend improvements
+
+Requirements
+- 2+ years of relevant experience
+- Hands-on experience with data visualization
+- Hands-on experience with communication
+- Hands-on experience with Jira
+- Hands-on experience with Agile
+- Hands-on experience with Excel
+
+Preferred qualifications
+- Knowledge of problem solving is a plus
+- Knowledge of leadership is a plus
+- Knowledge of Tableau is a plus
+- Knowledge of Python is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD109,Business Analyst,1,agile|jira|communication|business analysis|excel,python|tableau|leadership,"Verdant Energy is hiring a Junior Business Analyst.
+
+About the role
+You will join a growing team and work with stakeholders and technical teams. We value ownership and clear communication.
+
+Responsibilities
+- Work with stakeholders and technical teams
+- Analyse process data and recommend improvements
+- Gather and document business requirements
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with Agile
+- Hands-on experience with Jira
+- Hands-on experience with communication
+- Hands-on experience with business analysis
+- Hands-on experience with Excel
+
+Preferred qualifications
+- Knowledge of Python is a plus
+- Knowledge of Tableau is a plus
+- Knowledge of leadership is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD110,Business Analyst,0,agile|sql|excel|power bi|communication|jira,statistics|problem solving|tableau|leadership,"Pioneer Health is hiring a Junior Business Analyst.
+
+About the role
+You will join a growing team and analyse process data and recommend improvements. We value ownership and clear communication.
+
+Responsibilities
+- Analyse process data and recommend improvements
+- Work with stakeholders and technical teams
+- Prepare dashboards and presentations
+
+Requirements
+- 0+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with Agile
+- Hands-on experience with SQL
+- Hands-on experience with Excel
+- Hands-on experience with Power BI
+- Hands-on experience with communication
+- Hands-on experience with Jira
+
+Preferred qualifications
+- Knowledge of statistics is a plus
+- Knowledge of problem solving is a plus
+- Knowledge of Tableau is a plus
+- Knowledge of leadership is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD111,Business Analyst,5,business analysis|jira|communication|agile|sql|data visualization|power bi,tableau|teamwork|leadership|python,"Meridian Cloud is hiring a Senior Business Analyst.
+
+About the role
+You will join a growing team and analyse process data and recommend improvements. We value ownership and clear communication.
+
+Responsibilities
+- Analyse process data and recommend improvements
+- Work with stakeholders and technical teams
+- Gather and document business requirements
+
+Requirements
+- 5+ years of relevant experience
+- Hands-on experience with business analysis
+- Hands-on experience with Jira
+- Hands-on experience with communication
+- Hands-on experience with Agile
+- Hands-on experience with SQL
+- Hands-on experience with data visualization
+- Hands-on experience with Power BI
+
+Preferred qualifications
+- Knowledge of Tableau is a plus
+- Knowledge of teamwork is a plus
+- Knowledge of leadership is a plus
+- Knowledge of Python is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic
+JD112,Business Analyst,1,jira|agile|excel|data visualization|sql|communication,problem solving|python,"Kestrel Labs is hiring a Junior Business Analyst.
+
+About the role
+You will join a growing team and gather and document business requirements. We value ownership and clear communication.
+
+Responsibilities
+- Gather and document business requirements
+- Prepare dashboards and presentations
+- Analyse process data and recommend improvements
+
+Requirements
+- 1+ years of relevant experience (freshers with strong projects may apply)
+- Hands-on experience with Jira
+- Hands-on experience with Agile
+- Hands-on experience with Excel
+- Hands-on experience with data visualization
+- Hands-on experience with SQL
+- Hands-on experience with communication
+
+Preferred qualifications
+- Knowledge of problem solving is a plus
+- Knowledge of Python is a plus
+
+Education
+- Bachelor's degree in Computer Science, Engineering, Statistics or a related field
+",synthetic

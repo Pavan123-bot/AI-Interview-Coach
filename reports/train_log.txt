@@ -1,0 +1,12 @@
+datasets: {'questions': 159, 'train_questions': 1123, 'jds': 112, 'resumes': 480}
+[question] Logistic Regression    base F1=0.886  cv F1=0.847  test F1=0.945  (5s)
+[question] Linear SVM             base F1=0.945  cv F1=0.895  test F1=0.945  (4s)
+[question] Random Forest          base F1=0.887  cv F1=0.877  test F1=0.844  (23s)
+[question] XGBoost                base F1=0.859  cv F1=0.880  test F1=0.833  (104s)
+[question] Neural Net (MLP)       base F1=0.857  cv F1=0.909  test F1=0.834  (34s)
+[resume] Logistic Regression    base F1=0.990  cv F1=0.997  test F1=0.990  (2s)
+[resume] Linear SVM             base F1=1.000  cv F1=1.000  test F1=1.000  (2s)
+[resume] Random Forest          base F1=1.000  cv F1=1.000  test F1=1.000  (17s)
+[resume] XGBoost                base F1=1.000  cv F1=0.972  test F1=1.000  (36s)
+[resume] Neural Net (MLP)       base F1=0.969  cv F1=0.997  test F1=0.918  (11s)
+best question model: Neural Net (MLP)  | best resume model: Linear SVM

@@ -1,0 +1,160 @@
+qid,type,skill,difficulty,question,key_points,source
+Q001,technical,python,Easy,What is the difference between a list and a tuple in Python?,mutable vs immutable;tuples hashable;memory and speed;use cases,handwritten
+Q002,technical,python,Hard,Explain how Python's garbage collection and the GIL affect multi-threaded programs.,reference counting;cyclic garbage collector;GIL allows one thread executing bytecode;use multiprocessing for CPU-bound;threads fine for IO-bound,handwritten
+Q003,technical,sql,Easy,What is the difference between INNER JOIN and LEFT JOIN?,inner returns matching rows only;left keeps all left rows;null for unmatched;example,handwritten
+Q004,technical,sql,Hard,How would you find the second highest salary per department and how do window functions help?,window functions;dense_rank or row_number;partition by department;order by salary desc;filter rank equals 2,handwritten
+Q005,technical,machine learning,Easy,What is the difference between supervised and unsupervised learning?,labelled data;predict target;clustering;examples of each,handwritten
+Q006,technical,machine learning,Medium,How do you handle an imbalanced classification dataset?,resampling smote;class weights;precision recall f1 instead of accuracy;stratified split;threshold tuning,handwritten
+Q007,technical,machine learning,Hard,Explain the bias-variance tradeoff and how you diagnose it in practice.,underfitting high bias;overfitting high variance;learning curves;regularization;cross validation;more data,handwritten
+Q008,technical,deep learning,Medium,What is backpropagation and why do we need activation functions?,gradient of loss;chain rule;weights updated by gradient descent;non-linearity;relu sigmoid,handwritten
+Q009,technical,deep learning,Expert,How do vanishing gradients occur and how can you mitigate them?,repeated multiplication of small gradients;relu;residual connections;batch normalization;lstm gates;proper initialization,handwritten
+Q010,technical,nlp,Medium,How does TF-IDF differ from word embeddings for text representation?,term frequency inverse document frequency;sparse vs dense;no semantic similarity in tfidf;embeddings capture context;tradeoffs,handwritten
+Q011,technical,nlp,Hard,Explain the attention mechanism in transformers and why it replaced RNNs for many tasks.,query key value;weighted sum;parallel computation;long range dependencies;self attention,handwritten
+Q012,technical,pandas,Easy,How do you handle missing values in a pandas DataFrame?,isna;dropna;fillna mean median;imputation based on distribution;flag missingness,handwritten
+Q013,technical,pandas,Medium,"What is the difference between merge, join and concat in pandas?",merge on keys;join on index;concat stacks axis;how parameter inner outer left,handwritten
+Q014,technical,statistics,Medium,Explain p-value and what it does not tell you.,probability of data at least as extreme under null;not probability null is true;significance threshold;effect size matters,handwritten
+Q015,technical,statistics,Hard,When would you use a t-test versus a chi-square test?,t-test compares means;chi-square for categorical association;assumptions normality independence;example,handwritten
+Q016,technical,data structures,Easy,What is the difference between a stack and a queue?,lifo vs fifo;push pop;enqueue dequeue;use cases,handwritten
+Q017,technical,data structures,Hard,How does a hash table handle collisions and what is its time complexity?,chaining;open addressing;load factor and resizing;average O(1);worst case O(n),handwritten
+Q018,technical,oop,Easy,Explain the four pillars of object oriented programming.,encapsulation;abstraction;inheritance;polymorphism;example,handwritten
+Q019,technical,oop,Medium,What is the difference between abstract classes and interfaces?,partial implementation vs contract;multiple inheritance;when to use each;default methods,handwritten
+Q020,technical,rest api,Easy,What are the main HTTP methods used in REST APIs and what do they do?,get;post;put;delete;patch;idempotency;status codes,handwritten
+Q021,technical,rest api,Hard,How would you design authentication and rate limiting for a public REST API?,jwt or oauth2;api keys;token expiry;rate limit by key or ip;429 response;https,handwritten
+Q022,technical,docker,Easy,What is the difference between a Docker image and a container?,image is read-only template;container is running instance;layers;dockerfile,handwritten
+Q023,technical,docker,Medium,How would you reduce the size of a Docker image?,multi-stage builds;slim base image;combine layers;dockerignore;remove caches,handwritten
+Q024,technical,kubernetes,Hard,"Explain pods, deployments and services in Kubernetes.",pod smallest unit;deployment manages replicas and rollouts;service stable networking;labels and selectors;scaling,handwritten
+Q025,technical,aws,Medium,"What is the difference between EC2, S3 and Lambda?",ec2 virtual machines;s3 object storage;lambda serverless functions;pricing model;use cases,handwritten
+Q026,technical,git,Easy,What is the difference between git merge and git rebase?,merge creates merge commit;rebase rewrites history linear;avoid rebasing shared branches;conflict resolution,handwritten
+Q027,technical,javascript,Medium,Explain closures and the event loop in JavaScript.,function remembers outer scope;call stack;task queue;microtasks promises;asynchronous behaviour,handwritten
+Q028,technical,javascript,Medium,"What is the difference between var, let and const?",function vs block scope;hoisting;reassignment;temporal dead zone,handwritten
+Q029,technical,react,Medium,How do React hooks like useState and useEffect work?,state in function components;re-render on state change;effect side effects;dependency array;cleanup,handwritten
+Q030,technical,react,Hard,How would you optimise performance in a large React application?,memoization react.memo usememo;code splitting lazy;virtualized lists;avoid unnecessary renders;profiling,handwritten
+Q031,technical,java,Medium,What is the difference between HashMap and ConcurrentHashMap?,thread safety;segment or bin level locking;null keys;performance under contention,handwritten
+Q032,technical,spring boot,Medium,What does Spring Boot auto-configuration do and how does dependency injection work?,convention over configuration;starters;inversion of control;beans;annotations autowired,handwritten
+Q033,technical,mongodb,Medium,When would you choose MongoDB over a relational database?,flexible schema;document model;horizontal scaling;joins limited;consistency tradeoffs,handwritten
+Q034,technical,microservices,Hard,What are the trade-offs of microservices versus a monolith?,independent deployment and scaling;network latency;distributed data consistency;operational complexity;team ownership,handwritten
+Q035,technical,ci/cd,Medium,What does a CI/CD pipeline do and what stages would you include?,build;automated tests;lint;artifact;deploy staging production;rollback,handwritten
+Q036,technical,linux,Easy,How do you check running processes and disk usage on a Linux server?,ps top htop;df du;kill;permissions chmod,handwritten
+Q037,technical,time series,Hard,How do you validate a forecasting model on time series data?,no random shuffle;walk forward validation;train before test in time;metrics mae rmse mape;seasonality and stationarity,handwritten
+Q038,technical,feature engineering,Medium,What feature engineering steps would you apply to improve a tabular model?,encoding categorical variables;scaling;interaction features;date features;handling outliers;feature selection,handwritten
+Q039,technical,model deployment,Hard,How would you deploy a machine learning model to production and monitor it?,serialize model;rest api fastapi;docker;monitoring latency;data drift detection;retraining pipeline;versioning,handwritten
+Q040,technical,data visualization,Easy,How do you choose the right chart for your data?,bar for comparison;line for trends;scatter for relationships;avoid clutter;audience and message,handwritten
+Q041,technical,power bi,Medium,What is the difference between a calculated column and a measure in Power BI?,column computed row by row stored in model;measure computed at query time with filter context;dax;performance,handwritten
+Q042,technical,etl,Medium,What are the key steps and challenges in building an ETL pipeline?,extract;transform cleaning;load;idempotency;scheduling;data quality checks;error handling,handwritten
+Q043,technical,spark,Hard,How does Spark process data differently from Hadoop MapReduce?,in-memory processing;dag of transformations;lazy evaluation;rdd dataframe;faster iterative jobs,handwritten
+Q044,technical,system design,Expert,How would you design a URL shortener that handles millions of requests per day?,key generation base62 or hashing;database choice;caching hot urls;load balancer;collision handling;scaling reads;analytics,handwritten
+Q045,technical,testing,Medium,"What is the difference between unit, integration and end-to-end tests?",unit tests one component;integration tests components together;end to end tests full flow;test pyramid;mocks,handwritten
+Q046,technical,rag,Hard,What is retrieval-augmented generation and why does it reduce hallucination?,retrieve relevant documents;add to prompt as context;ground answers in sources;embeddings and vector search;chunking;limitations,handwritten
+Q047,technical,flask,Easy,How do you structure a Flask application and handle routes?,app factory;blueprints;route decorators;request response;config and environment,handwritten
+Q048,technical,django,Medium,Explain Django's MVT architecture and the ORM.,model view template;orm maps tables to classes;migrations;urls routing;admin,handwritten
+Q049,technical,html,Easy,What is semantic HTML and why does it matter?,meaningful tags header nav article;accessibility;seo;maintainability,handwritten
+Q050,technical,css,Medium,Explain the CSS box model and the difference between flexbox and grid.,content padding border margin;flexbox one dimensional;grid two dimensional;responsive layout,handwritten
+Q051,technical,typescript,Medium,What advantages does TypeScript give over JavaScript?,static typing;compile time errors;interfaces;better tooling;maintainability,handwritten
+Q052,technical,redis,Medium,How is Redis typically used and what are its persistence options?,in-memory key value store;caching;session store;rdb snapshots;aof log;eviction policies,handwritten
+Q053,technical,scikit-learn,Medium,How do you build and tune a model pipeline in scikit-learn?,pipeline with preprocessing;train test split;gridsearchcv or randomizedsearchcv;cross validation;avoid data leakage,handwritten
+Q054,technical,tensorflow,Medium,How do you prevent overfitting when training a neural network in TensorFlow or Keras?,dropout;early stopping;regularization;data augmentation;validation split,handwritten
+Q055,technical,data cleaning,Easy,What steps do you take to clean a messy dataset?,remove duplicates;handle missing values;fix data types;outliers;standardise formats;validate,handwritten
+Q056,technical,a/b testing,Hard,How would you design and analyse an A/B test?,hypothesis;random assignment;sample size and power;significance;avoid peeking;interpret effect size,handwritten
+Q057,technical,xgboost,Medium,Why does gradient boosting often outperform random forests on tabular data?,sequential trees correct errors;bagging vs boosting;regularization;learning rate;overfitting risk,handwritten
+Q058,technical,computer vision,Hard,How does a convolutional neural network learn image features?,convolution filters;pooling;feature hierarchy edges to objects;weight sharing;backpropagation,handwritten
+Q059,technical,excel,Easy,How do you use pivot tables and lookup functions in Excel?,summarise data;rows columns values;vlookup or xlookup;index match;filters,handwritten
+Q060,technical,tableau,Medium,How do you build an interactive dashboard in Tableau?,connect data source;dimensions and measures;calculated fields;filters and actions;publish,handwritten
+Q061,technical,kafka,Hard,What is Kafka and how does it guarantee message ordering?,distributed log;topics partitions;ordering within partition;consumer groups;offsets;replication,handwritten
+Q062,technical,graphql,Medium,How does GraphQL differ from REST?,single endpoint;client specifies fields;avoids over-fetching;schema and types;caching tradeoffs,handwritten
+Q063,technical,terraform,Medium,What is infrastructure as code and how does Terraform manage state?,declarative configuration;plan and apply;state file;remote backend;modules;drift,handwritten
+Q064,technical,recommendation systems,Hard,Compare collaborative filtering and content-based recommendation.,user item interactions;item features;cold start problem;matrix factorization;hybrid approaches,handwritten
+Q065,technical,llm,Hard,What are the limitations of large language models and how can you mitigate them?,hallucination;outdated knowledge;context window;grounding with rag;prompt design;evaluation,handwritten
+Q066,hr,communication,Easy,Tell me about yourself.,current role or education;key skills;relevant achievement;why this role,handwritten
+Q067,hr,communication,Easy,Why do you want to work for our company?,research the company;align with values or products;how skills fit;long term interest,handwritten
+Q068,hr,communication,Easy,Why should we hire you for this role?,skills match job;proof through projects;learning ability;impact,handwritten
+Q069,hr,communication,Easy,What are your strengths?,two or three strengths;example for each;relevance to role,handwritten
+Q070,hr,communication,Easy,What is your biggest weakness?,genuine weakness;steps to improve;progress made,handwritten
+Q071,hr,communication,Easy,Where do you see yourself in five years?,growth in skills;increasing responsibility;aligned with company,handwritten
+Q072,hr,communication,Easy,Why are you leaving your current job or why are you looking for a change?,positive framing;growth opportunity;no blaming,handwritten
+Q073,hr,communication,Medium,What are your salary expectations?,market research;flexible range;total compensation;value offered,handwritten
+Q074,hr,communication,Easy,What motivates you at work?,learning;impact;collaboration;example,handwritten
+Q075,hr,communication,Medium,How do you handle work pressure and tight deadlines?,prioritisation;planning;communication;staying calm;example,handwritten
+Q076,hr,communication,Medium,How do you keep your technical skills up to date?,courses and certifications;projects;reading;community,handwritten
+Q077,hr,communication,Easy,Are you comfortable relocating or working in shifts?,honest answer;flexibility;constraints,handwritten
+Q078,hr,communication,Medium,What kind of work environment do you perform best in?,collaboration;clear goals;feedback;adaptability,handwritten
+Q079,hr,communication,Medium,How would your colleagues describe you?,two or three traits;evidence;authentic,handwritten
+Q080,hr,communication,Easy,Do you have any questions for us?,about team and projects;growth;expectations;success metrics,handwritten
+Q081,hr,communication,Medium,What do you know about our products and industry?,product knowledge;recent news;connect to your skills,handwritten
+Q082,hr,communication,Medium,How do you prioritise multiple tasks at once?,urgency and importance;planning tools;communicate trade-offs,handwritten
+Q083,hr,communication,Hard,What would you do in your first 90 days in this role?,learn systems and people;quick wins;set goals;seek feedback,handwritten
+Q084,hr,communication,Medium,How do you define success in your career?,growth;impact;learning;team,handwritten
+Q085,hr,communication,Medium,What is your preferred management style and how do you take feedback?,clear expectations;open to feedback;example of acting on feedback,handwritten
+Q086,hr,communication,Easy,What are your hobbies and how do they help you professionally?,genuine interest;transferable skills;balance,handwritten
+Q087,hr,communication,Hard,"If you had two offers, how would you decide?",growth;team;learning;alignment with values,handwritten
+Q088,hr,communication,Medium,How do you handle ambiguity when requirements are unclear?,ask clarifying questions;make assumptions explicit;iterate;stakeholders,handwritten
+Q089,hr,communication,Medium,Why did you choose your field of study or career path?,genuine motivation;experiences;future direction,handwritten
+Q090,hr,communication,Hard,Describe the type of leader you aspire to become.,empathy;clarity;ownership;developing others,handwritten
+Q091,behavioral,teamwork,Medium,Tell me about a time you faced a conflict with a teammate and how you resolved it.,situation;task;action listened and aligned;result,handwritten
+Q092,behavioral,teamwork,Medium,Describe a situation where you had to meet a tight deadline.,situation;task;action prioritised;result delivered,handwritten
+Q093,behavioral,teamwork,Medium,Tell me about a time you failed and what you learned.,situation;own responsibility;action;lesson;result,handwritten
+Q094,behavioral,teamwork,Hard,Describe a time you led a team or took initiative without being asked.,situation;task;action initiative;result impact,handwritten
+Q095,behavioral,teamwork,Medium,Give an example of a time you had to learn a new technology quickly.,situation;task;action learning plan;result applied,handwritten
+Q096,behavioral,teamwork,Medium,Tell me about a time you disagreed with your manager.,situation;respectful disagreement;action data;result,handwritten
+Q097,behavioral,teamwork,Hard,Describe a time you handled a difficult stakeholder or customer.,situation;empathy;action;result relationship,handwritten
+Q098,behavioral,teamwork,Medium,Tell me about a time you worked in a team to achieve a goal.,situation;role;action collaboration;result,handwritten
+Q099,behavioral,teamwork,Hard,Describe a time you made a decision with incomplete information.,situation;risk;action assumptions;result,handwritten
+Q100,behavioral,teamwork,Medium,Give an example of going above and beyond for a project.,situation;task;extra effort;result,handwritten
+Q101,behavioral,teamwork,Hard,Tell me about a time you had to persuade others to adopt your idea.,situation;evidence;action;result,handwritten
+Q102,behavioral,teamwork,Medium,Describe a time you received critical feedback.,situation;reaction;action improved;result,handwritten
+Q103,behavioral,teamwork,Hard,Tell me about the most complex problem you solved.,situation;analysis;action;result measurable,handwritten
+Q104,behavioral,teamwork,Medium,Describe a time you managed multiple priorities.,situation;task;action prioritisation;result,handwritten
+Q105,behavioral,teamwork,Hard,Tell me about a time a project did not go as planned.,situation;cause;action recovery;result lesson,handwritten
+Q106,behavioral,teamwork,Medium,Give an example of how you helped a struggling teammate.,situation;empathy;action support;result,handwritten
+Q107,behavioral,teamwork,Hard,Describe a time you improved a process or saved time or cost.,situation;problem;action;result quantified,handwritten
+Q108,behavioral,teamwork,Medium,Tell me about a time you had to adapt to a major change.,situation;task;action adaptation;result,handwritten
+Q109,behavioral,teamwork,Hard,Describe a time you took ownership of a mistake that was not entirely yours.,situation;accountability;action;result,handwritten
+Q110,behavioral,teamwork,Medium,Tell me about a time you communicated complex ideas to a non-technical audience.,situation;audience;action simplified;result understood,handwritten
+Q111,behavioral,teamwork,Hard,Describe a time you had to work with limited resources.,situation;constraint;action creativity;result,handwritten
+Q112,behavioral,teamwork,Medium,Tell me about a time you showed attention to detail.,situation;task;action checks;result,handwritten
+Q113,behavioral,teamwork,Hard,Describe a time you influenced a decision without formal authority.,situation;stakeholders;action;result,handwritten
+Q114,behavioral,teamwork,Medium,Tell me about a time you set a goal and achieved it.,situation;goal;action plan;result,handwritten
+Q115,behavioral,teamwork,Hard,Tell me about a time you balanced quality with speed.,situation;trade-off;action;result,handwritten
+Q116,project,problem solving,Medium,Walk me through the most challenging project on your resume.,problem;your role;approach;tools;result;lessons,handwritten
+Q117,project,problem solving,Medium,What was your specific contribution to your main project?,own tasks;code or analysis;collaboration;impact,handwritten
+Q118,project,problem solving,Hard,What technical decisions did you make in your project and why?,options considered;trade-offs;justification;outcome,handwritten
+Q119,project,problem solving,Medium,What was the dataset or data source for your project and how did you prepare it?,source;cleaning;features;quality issues,handwritten
+Q120,project,problem solving,Hard,How did you evaluate the success of your project?,metrics;baseline comparison;validation;business or user impact,handwritten
+Q121,project,problem solving,Hard,What would you improve if you had more time on your project?,limitations;next steps;scalability;technical debt,handwritten
+Q122,project,problem solving,Medium,What were the biggest technical challenges you faced in your project and how did you solve them?,challenge;debugging approach;solution;learning,handwritten
+Q123,project,problem solving,Medium,Why did you choose that technology stack for your project?,requirements;alternatives;familiarity;fit,handwritten
+Q124,project,problem solving,Hard,How did you test and deploy your project?,testing strategy;deployment platform;monitoring;issues found,handwritten
+Q125,project,problem solving,Medium,"How did your project handle errors, edge cases or bad data?",validation;fallbacks;logging;examples,handwritten
+Q126,project,problem solving,Hard,How would you scale your project to ten times more users or data?,bottlenecks;caching;architecture changes;cost,handwritten
+Q127,project,problem solving,Medium,Explain the architecture of your project.,components;data flow;technology;why designed this way,handwritten
+Q128,project,problem solving,Easy,What was the goal of your project and who was it for?,problem;users;value;scope,handwritten
+Q129,project,problem solving,Hard,What mistakes did you make in your project and what did you learn?,mistake;impact;fix;learning,handwritten
+Q130,project,problem solving,Medium,How did you collaborate with others on your project?,roles;version control;communication;reviews,handwritten
+Q131,project,problem solving,Hard,How did you ensure the quality and reliability of the results in your project?,validation;cross validation;testing;monitoring,handwritten
+Q132,project,problem solving,Medium,Which part of your project are you most proud of and why?,achievement;difficulty;impact;skill shown,handwritten
+Q133,project,problem solving,Hard,"If a hiring manager challenged a result in your project, how would you defend it?",evidence;metrics;assumptions;limitations,handwritten
+Q134,project,problem solving,Medium,How does your project experience relate to this job?,matching skills;similar problems;transferable lessons,handwritten
+Q135,project,problem solving,Easy,Which tools and libraries did you use in your project and for what?,tools list;purpose of each;why chosen,handwritten
+Q136,scenario,machine learning,Easy,Your model has 98% accuracy but only 2% of the data is the positive class. What would you do before trusting it?,class imbalance;precision and recall;confusion matrix;resampling or class weights;pr-auc,handwritten
+Q137,scenario,machine learning,Medium,Your model performs well in training but poorly on new data in production. How would you investigate?,overfitting;data drift;train test leakage;cross validation;monitor features and retrain,handwritten
+Q138,scenario,machine learning,Hard,A stakeholder wants a model that predicts customer churn but the data has 40% missing values in key columns. What is your plan?,missing data mechanism;imputation options;indicator features;check bias;validate impact on metric,handwritten
+Q139,scenario,machine learning,Expert,Model accuracy dropped 10% a month after deployment with no code changes. How do you find the cause and prevent it?,data drift and concept drift;monitoring;compare feature distributions;retraining pipeline;alerts and rollback,handwritten
+Q140,scenario,sql,Easy,A report query that ran in seconds now takes minutes after the table grew. What do you check first?,execution plan;missing index;select only needed columns;filter early;table statistics,handwritten
+Q141,scenario,sql,Medium,Two dashboards show different revenue numbers from the same database. How do you find which one is right?,metric definitions;join duplication;time zones and filters;reconcile with source;document the definition,handwritten
+Q142,scenario,sql,Hard,You must deduplicate 100 million customer records with slightly different spellings. How would you approach it?,normalise fields;blocking keys;fuzzy matching;scoring threshold;manual review of edge cases,handwritten
+Q143,scenario,data science,Easy,A manager asks you to analyse why sales dropped last quarter. Where do you start?,clarify the question;define the metric;segment the data;compare periods;hypotheses and validation,handwritten
+Q144,scenario,data science,Medium,An A/B test shows a 3% improvement but the p-value is 0.08. What do you tell the product team?,statistical significance;sample size and power;effect size and interval;do not over claim;extend or rerun,handwritten
+Q145,scenario,data science,Hard,You are given a dataset where the target label was created by a previous model. What risks do you see?,label bias;feedback loop;ground truth;sampling;validate on independent labels,handwritten
+Q146,scenario,nlp,Medium,Your sentiment classifier fails on sarcasm and domain slang from real users. How do you improve it?,error analysis;collect and label failure cases;domain data;fine tune or embeddings;evaluate on new slice,handwritten
+Q147,scenario,nlp,Hard,You have to build a text classifier for a new language with very little labelled data. What are your options?,multilingual pretrained models;transfer learning;data augmentation;active learning;evaluate carefully,handwritten
+Q148,scenario,rag,Medium,Users report that your RAG chatbot gives confident answers that are not in the documents. How do you fix it?,retrieval quality;ground answer in retrieved text;citations;refuse when evidence is weak;evaluate hallucination rate,handwritten
+Q149,scenario,rag,Hard,Retrieval returns relevant chunks but the answer still misses key details. How would you debug the pipeline?,chunk size and overlap;reranking;query rewriting;context window;separate retrieval and generation evaluation,handwritten
+Q150,scenario,deep learning,Medium,Your neural network loss stops decreasing after a few epochs. What do you try?,learning rate;data and labels check;initialisation;normalisation;overfit a small batch,handwritten
+Q151,scenario,deep learning,Hard,You must deploy a large model on a device with limited memory and latency budget. What do you do?,quantisation;pruning;distillation;smaller architecture;measure latency and accuracy trade-off,handwritten
+Q152,scenario,python,Medium,A Python data script runs out of memory on a 20 GB file. How would you fix it?,chunked reading;dtypes;generators;avoid copies;use a database or distributed tool if needed,handwritten
+Q153,scenario,statistics,Medium,A colleague says two variables are strongly correlated so one causes the other. How do you respond?,correlation is not causation;confounders;experiment design;temporal order;causal methods,handwritten
+Q154,scenario,model deployment,Hard,Your model API must handle ten times more traffic next month. What do you change?,load test;batching;caching;horizontal scaling;monitor latency and cost,handwritten
+Q155,scenario,data cleaning,Easy,"You receive a dataset with duplicates, inconsistent dates and outliers. How do you proceed?",profile the data;standardise formats;deduplicate;treat outliers with reasoning;document each step,handwritten
+Q156,scenario,system design,Hard,Design a service that recommends interview questions to thousands of users at once. What are the main components?,requirements;data store;retrieval and ranking;caching;scaling and monitoring,handwritten
+Q157,scenario,communication,Medium,You must explain a model's low accuracy to a non-technical executive. How do you do it?,plain language;business impact;simple visual;options and next steps;honest about limits,handwritten
+Q158,scenario,problem solving,Medium,Your deadline is in two days and you find a major bug in your analysis. What do you do?,assess impact;tell stakeholders early;fix root cause;prioritise validation;document and prevent recurrence,handwritten
+Q159,scenario,problem solving,Hard,You disagree with a teammate on the modelling approach and the team is split. How do you resolve it?,define the success metric;run a quick experiment;listen to trade-offs;decide with evidence;commit and move on,handwritten

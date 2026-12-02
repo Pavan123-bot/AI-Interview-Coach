@@ -1,0 +1,6 @@
+model,baseline_f1,cv_f1,best_params,selected_features,seconds,test_accuracy,test_precision,test_recall,test_f1
+Linear SVM,1.0,1.0,"{'C': 0.5, 'select__k': 'all'}",all,2.4,1.0,1.0,1.0,1.0
+Random Forest,1.0,1.0,"{'max_depth': None, 'n_estimators': 150, 'select__k': 'all'}",all,17.1,1.0,1.0,1.0,1.0
+Logistic Regression,0.9895652173913043,0.9973913043478261,"{'C': 10, 'select__k': 1500}",1500,2.4,0.9895833333333334,0.9903846153846154,0.9895833333333333,0.9895652173913043
+Neural Net (MLP),0.9685861964122834,0.9973913043478261,"{'alpha': 0.0001, 'hidden_layer_sizes': [128, 64], 'select__k': 'all'}",all,11.0,0.9166666666666666,0.9383012820512819,0.9166666666666666,0.9182789855072464
+XGBoost,1.0,0.9715728776054864,"{'learning_rate': 0.2, 'max_depth': 3, 'n_estimators': 100, 'select__k': 'all'}",all,35.8,1.0,1.0,1.0,1.0

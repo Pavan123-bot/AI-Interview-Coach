@@ -1,0 +1,162 @@
+{
+  "best_model": "Linear SVM",
+  "n_train": 384,
+  "n_test": 96,
+  "results": [
+    {
+      "model": "Linear SVM",
+      "baseline_f1": 1.0,
+      "cv_f1": 1.0,
+      "best_params": {
+        "C": 0.5,
+        "select__k": "all"
+      },
+      "selected_features": "all",
+      "seconds": 2.4,
+      "test_accuracy": 1.0,
+      "test_precision": 1.0,
+      "test_recall": 1.0,
+      "test_f1": 1.0
+    },
+    {
+      "model": "Random Forest",
+      "baseline_f1": 1.0,
+      "cv_f1": 1.0,
+      "best_params": {
+        "max_depth": null,
+        "n_estimators": 150,
+        "select__k": "all"
+      },
+      "selected_features": "all",
+      "seconds": 17.1,
+      "test_accuracy": 1.0,
+      "test_precision": 1.0,
+      "test_recall": 1.0,
+      "test_f1": 1.0
+    },
+    {
+      "model": "Logistic Regression",
+      "baseline_f1": 0.9895652173913043,
+      "cv_f1": 0.9973913043478261,
+      "best_params": {
+        "C": 10,
+        "select__k": 1500
+      },
+      "selected_features": "1500",
+      "seconds": 2.4,
+      "test_accuracy": 0.9895833333333334,
+      "test_precision": 0.9903846153846154,
+      "test_recall": 0.9895833333333333,
+      "test_f1": 0.9895652173913043
+    },
+    {
+      "model": "Neural Net (MLP)",
+      "baseline_f1": 0.9685861964122834,
+      "cv_f1": 0.9973913043478261,
+      "best_params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          128,
+          64
+        ],
+        "select__k": "all"
+      },
+      "selected_features": "all",
+      "seconds": 11.0,
+      "test_accuracy": 0.9166666666666666,
+      "test_precision": 0.9383012820512819,
+      "test_recall": 0.9166666666666666,
+      "test_f1": 0.9182789855072464
+    },
+    {
+      "model": "XGBoost",
+      "baseline_f1": 1.0,
+      "cv_f1": 0.9715728776054864,
+      "best_params": {
+        "learning_rate": 0.2,
+        "max_depth": 3,
+        "n_estimators": 100,
+        "select__k": "all"
+      },
+      "selected_features": "all",
+      "seconds": 35.8,
+      "test_accuracy": 1.0,
+      "test_precision": 1.0,
+      "test_recall": 1.0,
+      "test_f1": 1.0
+    }
+  ],
+  "report": {
+    "Backend Developer": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Business Analyst": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Data Analyst": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Data Scientist": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "DevOps Engineer": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Frontend Developer": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Full Stack Developer": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "Machine Learning Engineer": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 96.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 96.0
+    }
+  },
+  "classes": [
+    "Backend Developer",
+    "Business Analyst",
+    "Data Analyst",
+    "Data Scientist",
+    "DevOps Engineer",
+    "Frontend Developer",
+    "Full Stack Developer",
+    "Machine Learning Engineer"
+  ]
+}

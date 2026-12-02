@@ -1,0 +1,967 @@
+2026-11-28 23:27:31,487 INFO coach: startup: embedder=lsa nli=False llm=False
+jobfit {'full_p10': 0.8219, 'full_mrr': 0.9844, 'full_ndcg': 0.9826, 'tfidf_p10': 0.8562, 'tfidf_mrr': 1.0, 'tfidf_ndcg': 0.9867, 'skill_p10': 0.7719, 'skill_mrr': 0.9531, 'skill_ndcg': 0.9687, 'n_jds': 32, 'n_resumes': 112} 18
+claims {'three_way': {'n': 2376, 'accuracy': 0.9958, 'labels': ['supported', 'partial', 'unsupported'], 'per_class': {'supported': {'precision': 0.995, 'recall': 1.0, 'f1': 0.997, 'support': 1176}, 'partial': {'precision': 0.984, 'recall': 1.0, 'f1': 0.992, 'support': 240}, 'unsupported': {'precision': 1.0, 'recall': 0.99, 'f1': 0.995, 'support': 960}}, 'confusion_matrix': [[1176, 0, 0], [0, 240, 0], [6, 4, 950]], 'partial_recall_by_kind': {'PARTIAL real bullet + fake leadership': 1.0, 'PARTIAL real bullet + fake skill': 1.0}}, 'n_cases': 2136, 'n_false': 960, 'n_true': 1176, 'tp': 950, 'fp': 0, 'fn': 10, 'tn': 1176, 'precision': 1.0, 'recall': 0.9896, 'f1': 0.9948, 'false_positive_rate': 0.0, 'recall_by_type': {'HARD real skill, invented action': 0.967, 'HARD subtle no-number claim': 1.0, 'fake credential': 0.967, 'fake employer': 0.983, 'fake numbers': 1.0, 'fake project': 1.0, 'fake skill': 1.0, 'inflated years': 1.0}, 'false_flag_by_type': {'HARD paraphrased bullet': 0.0, 'bullet restated': 0.0, 'bullet with context': 0.0, 'skills listed': 0.0, 'years correct': 0.0}} 50
+answers {'n_answers': 640, 'spearman_rho': 0.8692, 'pairwise_order_accuracy': 0.9146, 'mean_score_by_level': {'excellent': 62.3, 'good': 54.8, 'off-topic': 17.3, 'weak': 26.8}, 'by_type': {'behavioral': 0.775, 'hr': 0.799, 'project': 0.883, 'scenario': 0.762, 'technical': 0.956}} 27
+2026-11-28 23:29:06,922 INFO coach.adaptive: adaptive: topic=machine learning score=39 level Medium->Easy mastery 0.50->0.48
+2026-11-28 23:29:06,937 INFO coach.adaptive: adaptive: topic=machine learning score=44 level Easy->Easy mastery 0.48->0.47
+2026-11-28 23:29:06,950 INFO coach.adaptive: adaptive: topic=machine learning score=52 level Easy->Easy mastery 0.47->0.47
+2026-11-28 23:29:06,955 INFO coach.adaptive: adaptive: topic=python score=65 level Easy->Easy mastery 0.50->0.52
+2026-11-28 23:29:06,961 INFO coach.adaptive: adaptive: topic=behavioral score=15 level Easy->Easy mastery 0.50->0.43
+2026-11-28 23:29:06,976 INFO coach.adaptive: adaptive: topic=behavioral score=26 level Easy->Easy mastery 0.43->0.40
+2026-11-28 23:29:06,991 INFO coach.adaptive: adaptive: topic=behavioral score=29 level Easy->Easy mastery 0.40->0.38
+2026-11-28 23:29:07,005 INFO coach.adaptive: adaptive: topic=behavioral score=17 level Easy->Easy mastery 0.38->0.34
+2026-11-28 23:29:07,018 INFO coach.adaptive: adaptive: topic=behavioral score=12 level Easy->Easy mastery 0.34->0.29
+2026-11-28 23:29:07,031 INFO coach.adaptive: adaptive: topic=behavioral score=30 level Easy->Easy mastery 0.29->0.29
+2026-11-28 23:29:07,044 INFO coach.adaptive: adaptive: topic=behavioral score=39 level Easy->Easy mastery 0.29->0.31
+2026-11-28 23:29:07,056 INFO coach.adaptive: adaptive: topic=behavioral score=20 level Easy->Easy mastery 0.31->0.29
+2026-11-28 23:29:07,071 INFO coach.adaptive: adaptive: topic=behavioral score=23 level Easy->Easy mastery 0.29->0.28
+2026-11-28 23:29:07,087 INFO coach.adaptive: adaptive: topic=behavioral score=47 level Easy->Easy mastery 0.28->0.31
+2026-11-28 23:29:07,094 INFO coach.adaptive: adaptive: topic=deep learning score=43 level Medium->Easy mastery 0.50->0.49
+2026-11-28 23:29:07,108 INFO coach.adaptive: adaptive: topic=deep learning score=45 level Easy->Easy mastery 0.49->0.48
+2026-11-28 23:29:07,121 INFO coach.adaptive: adaptive: topic=deep learning score=9 level Easy->Easy mastery 0.48->0.42
+2026-11-28 23:29:07,135 INFO coach.adaptive: adaptive: topic=deep learning score=0 level Easy->Easy mastery 0.42->0.36
+2026-11-28 23:29:07,148 INFO coach.adaptive: adaptive: topic=behavioral score=14 level Easy->Easy mastery 0.50->0.43
+2026-11-28 23:29:07,163 INFO coach.adaptive: adaptive: topic=behavioral score=28 level Easy->Easy mastery 0.43->0.40
+2026-11-28 23:29:07,175 INFO coach.adaptive: adaptive: topic=behavioral score=15 level Easy->Easy mastery 0.40->0.35
+2026-11-28 23:29:07,187 INFO coach.adaptive: adaptive: topic=behavioral score=10 level Easy->Easy mastery 0.35->0.30
+2026-11-28 23:29:07,200 INFO coach.adaptive: adaptive: topic=behavioral score=30 level Easy->Easy mastery 0.30->0.30
+2026-11-28 23:29:07,211 INFO coach.adaptive: adaptive: topic=behavioral score=29 level Easy->Easy mastery 0.30->0.30
+2026-11-28 23:29:07,224 INFO coach.adaptive: adaptive: topic=behavioral score=34 level Easy->Easy mastery 0.30->0.30
+2026-11-28 23:29:07,240 INFO coach.adaptive: adaptive: topic=behavioral score=16 level Easy->Easy mastery 0.30->0.28
+2026-11-28 23:29:07,254 INFO coach.adaptive: adaptive: topic=behavioral score=27 level Easy->Easy mastery 0.28->0.28
+2026-11-28 23:29:07,266 INFO coach.adaptive: adaptive: topic=behavioral score=27 level Easy->Easy mastery 0.28->0.27
+2026-11-28 23:29:07,274 INFO coach.adaptive: adaptive: topic=nlp score=55 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:07,282 INFO coach.adaptive: adaptive: topic=data science score=19 level Medium->Easy mastery 0.50->0.44
+2026-11-28 23:29:07,296 INFO coach.adaptive: adaptive: topic=data science score=65 level Easy->Easy mastery 0.44->0.47
+2026-11-28 23:29:07,301 INFO coach.adaptive: adaptive: topic=machine learning score=62 level Easy->Easy mastery 0.50->0.52
+2026-11-28 23:29:07,307 INFO coach.adaptive: adaptive: topic=behavioral score=37 level Easy->Easy mastery 0.50->0.47
+2026-11-28 23:29:07,322 INFO coach.adaptive: adaptive: topic=behavioral score=10 level Easy->Easy mastery 0.47->0.40
+2026-11-28 23:29:07,335 INFO coach.adaptive: adaptive: topic=behavioral score=22 level Easy->Easy mastery 0.40->0.37
+2026-11-28 23:29:07,351 INFO coach.adaptive: adaptive: topic=behavioral score=18 level Easy->Easy mastery 0.37->0.33
+2026-11-28 23:29:07,363 INFO coach.adaptive: adaptive: topic=behavioral score=14 level Easy->Easy mastery 0.33->0.29
+2026-11-28 23:29:07,376 INFO coach.adaptive: adaptive: topic=behavioral score=17 level Easy->Easy mastery 0.29->0.27
+2026-11-28 23:29:07,388 INFO coach.adaptive: adaptive: topic=behavioral score=21 level Easy->Easy mastery 0.27->0.26
+2026-11-28 23:29:07,402 INFO coach.adaptive: adaptive: topic=behavioral score=24 level Easy->Easy mastery 0.26->0.25
+2026-11-28 23:29:07,415 INFO coach.adaptive: adaptive: topic=behavioral score=16 level Easy->Easy mastery 0.25->0.24
+2026-11-28 23:29:07,429 INFO coach.adaptive: adaptive: topic=behavioral score=32 level Easy->Easy mastery 0.24->0.25
+2026-11-28 23:29:07,436 INFO coach.adaptive: adaptive: topic=pandas score=28 level Medium->Easy mastery 0.50->0.46
+2026-11-28 23:29:07,449 INFO coach.adaptive: adaptive: topic=pandas score=75 level Easy->Medium mastery 0.46->0.49
+2026-11-28 23:29:07,454 INFO coach.adaptive: adaptive: topic=project score=16 level Medium->Easy mastery 0.50->0.43
+2026-11-28 23:29:07,468 INFO coach.adaptive: adaptive: topic=project score=72 level Easy->Easy mastery 0.43->0.47
+2026-11-28 23:29:07,474 INFO coach.adaptive: adaptive: topic=behavioral score=24 level Easy->Easy mastery 0.50->0.45
+2026-11-28 23:29:07,488 INFO coach.adaptive: adaptive: topic=behavioral score=24 level Easy->Easy mastery 0.45->0.41
+2026-11-28 23:29:07,502 INFO coach.adaptive: adaptive: topic=behavioral score=50 level Easy->Easy mastery 0.41->0.42
+2026-11-28 23:29:07,509 INFO coach.adaptive: adaptive: topic=data structures score=62 level Easy->Easy mastery 0.50->0.52
+2026-11-28 23:29:07,514 INFO coach.adaptive: adaptive: topic=data cleaning score=60 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:07,519 INFO coach.adaptive: adaptive: topic=project score=69 level Easy->Easy mastery 0.47->0.50
+2026-11-28 23:29:07,527 INFO coach.adaptive: adaptive: topic=oop score=74 level Easy->Medium mastery 0.50->0.53
+2026-11-28 23:29:07,532 INFO coach.adaptive: adaptive: topic=behavioral score=27 level Medium->Easy mastery 0.42->0.39
+2026-11-28 23:29:07,545 INFO coach.adaptive: adaptive: topic=behavioral score=34 level Easy->Easy mastery 0.39->0.38
+2026-11-28 23:29:07,557 INFO coach.adaptive: adaptive: topic=behavioral score=16 level Easy->Easy mastery 0.38->0.34
+2026-11-28 23:29:07,565 INFO coach.adaptive: adaptive: topic=statistics score=28 level Medium->Easy mastery 0.50->0.46
+2026-11-28 23:29:07,578 INFO coach.adaptive: adaptive: topic=statistics score=33 level Easy->Easy mastery 0.46->0.43
+2026-11-28 23:29:07,592 INFO coach.adaptive: adaptive: topic=statistics score=3 level Easy->Easy mastery 0.43->0.37
+2026-11-28 23:29:07,609 INFO coach.adaptive: adaptive: topic=data structures score=65 level Easy->Easy mastery 0.50->0.52
+2026-11-28 23:29:07,617 INFO coach.adaptive: adaptive: topic=behavioral score=38 level Easy->Easy mastery 0.50->0.48
+2026-11-28 23:29:07,631 INFO coach.adaptive: adaptive: topic=behavioral score=32 level Easy->Easy mastery 0.48->0.45
+2026-11-28 23:29:07,644 INFO coach.adaptive: adaptive: topic=behavioral score=46 level Easy->Easy mastery 0.45->0.45
+2026-11-28 23:29:07,650 INFO coach.adaptive: adaptive: topic=oop score=50 level Easy->Easy mastery 0.50->0.50
+2026-11-28 23:29:07,655 INFO coach.adaptive: adaptive: topic=machine learning score=61 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:07,660 INFO coach.adaptive: adaptive: topic=project score=52 level Easy->Easy mastery 0.50->0.50
+2026-11-28 23:29:07,665 INFO coach.adaptive: adaptive: topic=docker score=51 level Easy->Easy mastery 0.50->0.50
+2026-11-28 23:29:07,671 INFO coach.adaptive: adaptive: topic=behavioral score=25 level Easy->Easy mastery 0.45->0.41
+2026-11-28 23:29:07,683 INFO coach.adaptive: adaptive: topic=behavioral score=30 level Easy->Easy mastery 0.41->0.39
+2026-11-28 23:29:07,696 INFO coach.adaptive: adaptive: topic=behavioral score=32 level Easy->Easy mastery 0.39->0.38
+2026-11-28 23:29:07,702 INFO coach.adaptive: adaptive: topic=oop score=13 level Medium->Easy mastery 0.50->0.43
+2026-11-28 23:29:07,715 INFO coach.adaptive: adaptive: topic=oop score=47 level Easy->Easy mastery 0.43->0.43
+2026-11-28 23:29:07,720 INFO coach.adaptive: adaptive: topic=project score=68 level Easy->Easy mastery 0.50->0.52
+2026-11-28 23:29:07,727 INFO coach.adaptive: adaptive: topic=rest api score=33 level Easy->Easy mastery 0.50->0.46
+2026-11-28 23:29:07,739 INFO coach.adaptive: adaptive: topic=rest api score=7 level Easy->Easy mastery 0.46->0.40
+2026-11-28 23:29:07,753 INFO coach.adaptive: adaptive: topic=sql score=33 level Easy->Easy mastery 0.50->0.46
+2026-11-28 23:29:07,766 INFO coach.adaptive: adaptive: topic=sql score=74 level Easy->Easy mastery 0.46->0.50
+2026-11-28 23:29:07,772 INFO coach.adaptive: adaptive: topic=git score=63 level Easy->Easy mastery 0.50->0.52
+2026-11-28 23:29:07,777 INFO coach.adaptive: adaptive: topic=data cleaning score=77 level Easy->Medium mastery 0.50->0.53
+2026-11-28 23:29:07,783 INFO coach.adaptive: adaptive: topic=project score=21 level Medium->Easy mastery 0.52->0.46
+2026-11-28 23:29:07,795 INFO coach.adaptive: adaptive: topic=project score=65 level Easy->Easy mastery 0.46->0.49
+2026-11-28 23:29:07,800 INFO coach.adaptive: adaptive: topic=behavioral score=24 level Easy->Easy mastery 0.50->0.45
+2026-11-28 23:29:07,812 INFO coach.adaptive: adaptive: topic=behavioral score=18 level Easy->Easy mastery 0.45->0.40
+2026-11-28 23:29:07,825 INFO coach.adaptive: adaptive: topic=behavioral score=29 level Easy->Easy mastery 0.40->0.38
+2026-11-28 23:29:07,831 INFO coach.adaptive: adaptive: topic=docker score=33 level Medium->Easy mastery 0.50->0.47
+2026-11-28 23:29:07,844 INFO coach.adaptive: adaptive: topic=docker score=39 level Easy->Easy mastery 0.47->0.45
+2026-11-28 23:29:07,856 INFO coach.adaptive: adaptive: topic=project score=51 level Easy->Easy mastery 0.50->0.50
+2026-11-28 23:29:07,862 INFO coach.adaptive: adaptive: topic=rest api score=61 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:07,868 INFO coach.adaptive: adaptive: topic=behavioral score=45 level Easy->Easy mastery 0.50->0.49
+2026-11-28 23:29:07,881 INFO coach.adaptive: adaptive: topic=behavioral score=27 level Easy->Easy mastery 0.49->0.45
+2026-11-28 23:29:07,894 INFO coach.adaptive: adaptive: topic=behavioral score=7 level Easy->Easy mastery 0.45->0.37
+2026-11-28 23:29:07,907 INFO coach.adaptive: adaptive: topic=behavioral score=31 level Easy->Easy mastery 0.37->0.36
+2026-11-28 23:29:07,920 INFO coach.adaptive: adaptive: topic=behavioral score=13 level Easy->Easy mastery 0.36->0.31
+2026-11-28 23:29:07,937 INFO coach.adaptive: adaptive: topic=behavioral score=42 level Easy->Easy mastery 0.31->0.33
+2026-11-28 23:29:07,954 INFO coach.adaptive: adaptive: topic=behavioral score=24 level Easy->Easy mastery 0.33->0.32
+2026-11-28 23:29:07,967 INFO coach.adaptive: adaptive: topic=behavioral score=49 level Easy->Easy mastery 0.32->0.35
+2026-11-28 23:29:07,972 INFO coach.adaptive: adaptive: topic=data science score=59 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:07,977 INFO coach.adaptive: adaptive: topic=hr score=48 level Easy->Easy mastery 0.50->0.50
+2026-11-28 23:29:07,985 INFO coach.adaptive: adaptive: topic=aws score=24 level Medium->Easy mastery 0.50->0.45
+2026-11-28 23:29:07,999 INFO coach.adaptive: adaptive: topic=data cleaning score=66 level Easy->Easy mastery 0.50->0.52
+2026-11-28 23:29:08,004 INFO coach.adaptive: adaptive: topic=project score=58 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:08,010 INFO coach.adaptive: adaptive: topic=docker score=57 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:08,015 INFO coach.adaptive: adaptive: topic=behavioral score=16 level Easy->Easy mastery 0.50->0.43
+2026-11-28 23:29:08,030 INFO coach.adaptive: adaptive: topic=behavioral score=25 level Easy->Easy mastery 0.43->0.40
+2026-11-28 23:29:08,043 INFO coach.adaptive: adaptive: topic=behavioral score=41 level Easy->Easy mastery 0.40->0.40
+2026-11-28 23:29:08,056 INFO coach.adaptive: adaptive: topic=behavioral score=32 level Easy->Easy mastery 0.40->0.38
+2026-11-28 23:29:08,069 INFO coach.adaptive: adaptive: topic=behavioral score=40 level Easy->Easy mastery 0.38->0.39
+2026-11-28 23:29:08,081 INFO coach.adaptive: adaptive: topic=behavioral score=30 level Easy->Easy mastery 0.39->0.37
+2026-11-28 23:29:08,093 INFO coach.adaptive: adaptive: topic=behavioral score=32 level Easy->Easy mastery 0.37->0.36
+2026-11-28 23:29:08,106 INFO coach.adaptive: adaptive: topic=behavioral score=30 level Easy->Easy mastery 0.36->0.35
+2026-11-28 23:29:08,118 INFO coach.adaptive: adaptive: topic=behavioral score=7 level Easy->Easy mastery 0.35->0.29
+2026-11-28 23:29:08,130 INFO coach.adaptive: adaptive: topic=behavioral score=38 level Easy->Easy mastery 0.29->0.31
+2026-11-28 23:29:08,136 INFO coach.adaptive: adaptive: topic=javascript score=32 level Medium->Easy mastery 0.50->0.46
+2026-11-28 23:29:08,149 INFO coach.adaptive: adaptive: topic=javascript score=58 level Easy->Easy mastery 0.46->0.48
+2026-11-28 23:29:08,154 INFO coach.adaptive: adaptive: topic=project score=73 level Easy->Easy mastery 0.50->0.53
+2026-11-28 23:29:08,159 INFO coach.adaptive: adaptive: topic=git score=74 level Easy->Medium mastery 0.50->0.53
+2026-11-28 23:29:08,165 INFO coach.adaptive: adaptive: topic=behavioral score=35 level Medium->Easy mastery 0.50->0.47
+2026-11-28 23:29:08,178 INFO coach.adaptive: adaptive: topic=behavioral score=32 level Easy->Easy mastery 0.47->0.44
+2026-11-28 23:29:08,193 INFO coach.adaptive: adaptive: topic=behavioral score=36 level Easy->Easy mastery 0.44->0.42
+2026-11-28 23:29:08,206 INFO coach.adaptive: adaptive: topic=behavioral score=27 level Easy->Easy mastery 0.42->0.39
+2026-11-28 23:29:08,220 INFO coach.adaptive: adaptive: topic=behavioral score=19 level Easy->Easy mastery 0.39->0.35
+2026-11-28 23:29:08,232 INFO coach.adaptive: adaptive: topic=behavioral score=17 level Easy->Easy mastery 0.35->0.32
+2026-11-28 23:29:08,244 INFO coach.adaptive: adaptive: topic=behavioral score=14 level Easy->Easy mastery 0.32->0.28
+2026-11-28 23:29:08,257 INFO coach.adaptive: adaptive: topic=behavioral score=31 level Easy->Easy mastery 0.28->0.29
+2026-11-28 23:29:08,269 INFO coach.adaptive: adaptive: topic=behavioral score=35 level Easy->Easy mastery 0.29->0.30
+2026-11-28 23:29:08,281 INFO coach.adaptive: adaptive: topic=behavioral score=48 level Easy->Easy mastery 0.30->0.33
+2026-11-28 23:29:08,287 INFO coach.adaptive: adaptive: topic=javascript score=16 level Medium->Easy mastery 0.50->0.43
+2026-11-28 23:29:08,299 INFO coach.adaptive: adaptive: topic=javascript score=30 level Easy->Easy mastery 0.43->0.41
+2026-11-28 23:29:08,313 INFO coach.adaptive: adaptive: topic=project score=76 level Easy->Medium mastery 0.50->0.53
+2026-11-28 23:29:08,320 INFO coach.adaptive: adaptive: topic=java score=46 level Medium->Medium mastery 0.50->0.49
+2026-11-28 23:29:08,325 INFO coach.adaptive: adaptive: topic=behavioral score=41 level Medium->Easy mastery 0.50->0.48
+2026-11-28 23:29:08,339 INFO coach.adaptive: adaptive: topic=behavioral score=28 level Easy->Easy mastery 0.48->0.44
+2026-11-28 23:29:08,353 INFO coach.adaptive: adaptive: topic=behavioral score=31 level Easy->Easy mastery 0.44->0.42
+2026-11-28 23:29:08,367 INFO coach.adaptive: adaptive: topic=behavioral score=24 level Easy->Easy mastery 0.42->0.38
+2026-11-28 23:29:08,381 INFO coach.adaptive: adaptive: topic=behavioral score=12 level Easy->Easy mastery 0.38->0.33
+2026-11-28 23:29:08,401 INFO coach.adaptive: adaptive: topic=behavioral score=22 level Easy->Easy mastery 0.33->0.31
+2026-11-28 23:29:08,414 INFO coach.adaptive: adaptive: topic=behavioral score=39 level Easy->Easy mastery 0.31->0.32
+2026-11-28 23:29:08,427 INFO coach.adaptive: adaptive: topic=behavioral score=30 level Easy->Easy mastery 0.32->0.32
+2026-11-28 23:29:08,439 INFO coach.adaptive: adaptive: topic=behavioral score=23 level Easy->Easy mastery 0.32->0.30
+2026-11-28 23:29:08,452 INFO coach.adaptive: adaptive: topic=behavioral score=15 level Easy->Easy mastery 0.30->0.27
+2026-11-28 23:29:08,458 INFO coach.adaptive: adaptive: topic=react score=16 level Medium->Easy mastery 0.50->0.43
+2026-11-28 23:29:08,471 INFO coach.adaptive: adaptive: topic=react score=3 level Easy->Easy mastery 0.43->0.37
+2026-11-28 23:29:08,484 INFO coach.adaptive: adaptive: topic=project score=53 level Easy->Easy mastery 0.50->0.50
+2026-11-28 23:29:08,491 INFO coach.adaptive: adaptive: topic=data visualization score=57 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:08,497 INFO coach.adaptive: adaptive: topic=behavioral score=36 level Easy->Easy mastery 0.50->0.47
+2026-11-28 23:29:08,513 INFO coach.adaptive: adaptive: topic=behavioral score=7 level Easy->Easy mastery 0.47->0.39
+2026-11-28 23:29:08,534 INFO coach.adaptive: adaptive: topic=behavioral score=23 level Easy->Easy mastery 0.39->0.36
+2026-11-28 23:29:08,549 INFO coach.adaptive: adaptive: topic=behavioral score=21 level Easy->Easy mastery 0.36->0.33
+2026-11-28 23:29:08,562 INFO coach.adaptive: adaptive: topic=behavioral score=17 level Easy->Easy mastery 0.33->0.30
+2026-11-28 23:29:08,575 INFO coach.adaptive: adaptive: topic=behavioral score=26 level Easy->Easy mastery 0.30->0.29
+2026-11-28 23:29:08,588 INFO coach.adaptive: adaptive: topic=behavioral score=27 level Easy->Easy mastery 0.29->0.29
+2026-11-28 23:29:08,601 INFO coach.adaptive: adaptive: topic=behavioral score=57 level Easy->Easy mastery 0.29->0.34
+2026-11-28 23:29:08,607 INFO coach.adaptive: adaptive: topic=data science score=64 level Easy->Easy mastery 0.50->0.52
+2026-11-28 23:29:08,613 INFO coach.adaptive: adaptive: topic=hr score=60 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:08,619 INFO coach.adaptive: adaptive: topic=java score=13 level Medium->Easy mastery 0.50->0.43
+2026-11-28 23:29:08,633 INFO coach.adaptive: adaptive: topic=data cleaning score=65 level Easy->Easy mastery 0.50->0.52
+2026-11-28 23:29:08,639 INFO coach.adaptive: adaptive: topic=project score=72 level Easy->Easy mastery 0.50->0.53
+2026-11-28 23:29:08,646 INFO coach.adaptive: adaptive: topic=flask score=54 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:08,652 INFO coach.adaptive: adaptive: topic=behavioral score=11 level Easy->Easy mastery 0.50->0.42
+2026-11-28 23:29:08,669 INFO coach.adaptive: adaptive: topic=behavioral score=27 level Easy->Easy mastery 0.42->0.39
+2026-11-28 23:29:08,686 INFO coach.adaptive: adaptive: topic=behavioral score=33 level Easy->Easy mastery 0.39->0.38
+2026-11-28 23:29:08,703 INFO coach.adaptive: adaptive: topic=behavioral score=40 level Easy->Easy mastery 0.38->0.38
+2026-11-28 23:29:08,720 INFO coach.adaptive: adaptive: topic=behavioral score=13 level Easy->Easy mastery 0.38->0.33
+2026-11-28 23:29:08,735 INFO coach.adaptive: adaptive: topic=behavioral score=12 level Easy->Easy mastery 0.33->0.29
+2026-11-28 23:29:08,751 INFO coach.adaptive: adaptive: topic=behavioral score=36 level Easy->Easy mastery 0.29->0.30
+2026-11-28 23:29:08,767 INFO coach.adaptive: adaptive: topic=behavioral score=33 level Easy->Easy mastery 0.30->0.31
+2026-11-28 23:29:08,781 INFO coach.adaptive: adaptive: topic=behavioral score=46 level Easy->Easy mastery 0.31->0.33
+2026-11-28 23:29:08,788 INFO coach.adaptive: adaptive: topic=hr score=72 level Easy->Easy mastery 0.50->0.53
+2026-11-28 23:29:08,797 INFO coach.adaptive: adaptive: topic=spring boot score=10 level Medium->Easy mastery 0.50->0.42
+2026-11-28 23:29:08,813 INFO coach.adaptive: adaptive: topic=machine learning score=63 level Easy->Easy mastery 0.50->0.52
+2026-11-28 23:29:08,819 INFO coach.adaptive: adaptive: topic=project score=57 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:08,826 INFO coach.adaptive: adaptive: topic=data cleaning score=55 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:08,832 INFO coach.adaptive: adaptive: topic=behavioral score=39 level Easy->Easy mastery 0.50->0.48
+2026-11-28 23:29:08,847 INFO coach.adaptive: adaptive: topic=behavioral score=28 level Easy->Easy mastery 0.48->0.44
+2026-11-28 23:29:08,861 INFO coach.adaptive: adaptive: topic=behavioral score=24 level Easy->Easy mastery 0.44->0.40
+2026-11-28 23:29:08,875 INFO coach.adaptive: adaptive: topic=behavioral score=49 level Easy->Easy mastery 0.40->0.42
+2026-11-28 23:29:08,882 INFO coach.adaptive: adaptive: topic=sql score=54 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:08,888 INFO coach.adaptive: adaptive: topic=project score=45 level Easy->Easy mastery 0.51->0.50
+2026-11-28 23:29:08,895 INFO coach.adaptive: adaptive: topic=python score=44 level Easy->Easy mastery 0.50->0.49
+2026-11-28 23:29:08,908 INFO coach.adaptive: adaptive: topic=python score=21 level Easy->Easy mastery 0.49->0.43
+2026-11-28 23:29:08,921 INFO coach.adaptive: adaptive: topic=python score=16 level Easy->Easy mastery 0.43->0.39
+2026-11-28 23:29:08,937 INFO coach.adaptive: adaptive: topic=hr score=71 level Easy->Easy mastery 0.50->0.53
+2026-11-28 23:29:08,944 INFO coach.adaptive: adaptive: topic=mongodb score=26 level Medium->Easy mastery 0.50->0.45
+2026-11-28 23:29:08,960 INFO coach.adaptive: adaptive: topic=sql score=79 level Easy->Medium mastery 0.50->0.54
+2026-11-28 23:29:08,967 INFO coach.adaptive: adaptive: topic=project score=18 level Medium->Easy mastery 0.50->0.44
+2026-11-28 23:29:08,980 INFO coach.adaptive: adaptive: topic=project score=39 level Easy->Easy mastery 0.44->0.43
+2026-11-28 23:29:08,994 INFO coach.adaptive: adaptive: topic=project score=64 level Easy->Easy mastery 0.43->0.45
+2026-11-28 23:29:09,002 INFO coach.adaptive: adaptive: topic=data science score=68 level Easy->Easy mastery 0.50->0.52
+2026-11-28 23:29:09,008 INFO coach.adaptive: adaptive: topic=hr score=66 level Easy->Medium mastery 0.50->0.52
+2026-11-28 23:29:09,021 INFO coach.adaptive: adaptive: topic=ci/cd score=34 level Medium->Easy mastery 0.50->0.47
+2026-11-28 23:29:09,039 INFO coach.adaptive: adaptive: topic=data cleaning score=60 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:09,046 INFO coach.adaptive: adaptive: topic=project score=21 level Easy->Easy mastery 0.45->0.40
+2026-11-28 23:29:09,060 INFO coach.adaptive: adaptive: topic=project score=19 level Easy->Easy mastery 0.40->0.36
+2026-11-28 23:29:09,076 INFO coach.adaptive: adaptive: topic=project score=26 level Easy->Easy mastery 0.36->0.34
+2026-11-28 23:29:09,091 INFO coach.adaptive: adaptive: topic=project score=24 level Easy->Easy mastery 0.34->0.32
+2026-11-28 23:29:09,106 INFO coach.adaptive: adaptive: topic=project score=40 level Easy->Easy mastery 0.32->0.33
+2026-11-28 23:29:09,115 INFO coach.adaptive: adaptive: topic=ci/cd score=42 level Medium->Easy mastery 0.50->0.48
+2026-11-28 23:29:09,131 INFO coach.adaptive: adaptive: topic=data science score=72 level Easy->Easy mastery 0.50->0.53
+2026-11-28 23:29:09,137 INFO coach.adaptive: adaptive: topic=project score=44 level Easy->Easy mastery 0.50->0.49
+2026-11-28 23:29:09,153 INFO coach.adaptive: adaptive: topic=project score=37 level Easy->Easy mastery 0.49->0.46
+2026-11-28 23:29:09,168 INFO coach.adaptive: adaptive: topic=project score=26 level Easy->Easy mastery 0.46->0.42
+2026-11-28 23:29:09,182 INFO coach.adaptive: adaptive: topic=project score=36 level Easy->Easy mastery 0.42->0.41
+2026-11-28 23:29:09,196 INFO coach.adaptive: adaptive: topic=project score=26 level Easy->Easy mastery 0.41->0.38
+2026-11-28 23:29:09,210 INFO coach.adaptive: adaptive: topic=project score=10 level Easy->Easy mastery 0.38->0.32
+2026-11-28 23:29:09,227 INFO coach.adaptive: adaptive: topic=project score=21 level Easy->Easy mastery 0.32->0.30
+2026-11-28 23:29:09,240 INFO coach.adaptive: adaptive: topic=project score=45 level Easy->Easy mastery 0.30->0.33
+2026-11-28 23:29:09,257 INFO coach.adaptive: adaptive: topic=project score=11 level Easy->Easy mastery 0.33->0.28
+2026-11-28 23:29:09,275 INFO coach.adaptive: adaptive: topic=project score=40 level Easy->Easy mastery 0.28->0.30
+2026-11-28 23:29:09,295 INFO coach.adaptive: adaptive: topic=project score=34 level Easy->Easy mastery 0.30->0.31
+2026-11-28 23:29:09,314 INFO coach.adaptive: adaptive: topic=project score=33 level Easy->Easy mastery 0.31->0.31
+2026-11-28 23:29:09,324 INFO coach.adaptive: adaptive: topic=feature engineering score=29 level Medium->Easy mastery 0.50->0.46
+2026-11-28 23:29:09,345 INFO coach.adaptive: adaptive: topic=data cleaning score=60 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:09,355 INFO coach.adaptive: adaptive: topic=project score=60 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:09,367 INFO coach.adaptive: adaptive: topic=sql score=53 level Easy->Easy mastery 0.50->0.50
+2026-11-28 23:29:09,377 INFO coach.adaptive: adaptive: topic=behavioral score=29 level Easy->Easy mastery 0.50->0.46
+2026-11-28 23:29:09,397 INFO coach.adaptive: adaptive: topic=behavioral score=27 level Easy->Easy mastery 0.46->0.42
+2026-11-28 23:29:09,419 INFO coach.adaptive: adaptive: topic=behavioral score=40 level Easy->Easy mastery 0.42->0.42
+2026-11-28 23:29:09,443 INFO coach.adaptive: adaptive: topic=behavioral score=15 level Easy->Easy mastery 0.42->0.37
+2026-11-28 23:29:09,466 INFO coach.adaptive: adaptive: topic=behavioral score=58 level Easy->Easy mastery 0.37->0.40
+2026-11-28 23:29:09,478 INFO coach.adaptive: adaptive: topic=project score=21 level Easy->Easy mastery 0.51->0.44
+2026-11-28 23:29:09,501 INFO coach.adaptive: adaptive: topic=project score=28 level Easy->Easy mastery 0.44->0.41
+2026-11-28 23:29:09,524 INFO coach.adaptive: adaptive: topic=project score=38 level Easy->Easy mastery 0.41->0.40
+2026-11-28 23:29:09,547 INFO coach.adaptive: adaptive: topic=project score=25 level Easy->Easy mastery 0.40->0.37
+2026-11-28 23:29:09,569 INFO coach.adaptive: adaptive: topic=project score=18 level Easy->Easy mastery 0.37->0.34
+2026-11-28 23:29:09,582 INFO coach.adaptive: adaptive: topic=power bi score=18 level Medium->Easy mastery 0.50->0.44
+2026-11-28 23:29:09,606 INFO coach.adaptive: adaptive: topic=machine learning score=71 level Easy->Easy mastery 0.50->0.53
+2026-11-28 23:29:09,617 INFO coach.adaptive: adaptive: topic=project score=49 level Easy->Easy mastery 0.50->0.50
+2026-11-28 23:29:09,629 INFO coach.adaptive: adaptive: topic=pandas score=67 level Easy->Easy mastery 0.50->0.52
+2026-11-28 23:29:09,641 INFO coach.adaptive: adaptive: topic=behavioral score=12 level Easy->Easy mastery 0.50->0.43
+2026-11-28 23:29:09,665 INFO coach.adaptive: adaptive: topic=behavioral score=37 level Easy->Easy mastery 0.43->0.41
+2026-11-28 23:29:09,687 INFO coach.adaptive: adaptive: topic=behavioral score=26 level Easy->Easy mastery 0.41->0.38
+2026-11-28 23:29:09,709 INFO coach.adaptive: adaptive: topic=behavioral score=44 level Easy->Easy mastery 0.38->0.39
+2026-11-28 23:29:09,729 INFO coach.adaptive: adaptive: topic=behavioral score=37 level Easy->Easy mastery 0.39->0.39
+2026-11-28 23:29:09,744 INFO coach.adaptive: adaptive: topic=behavioral score=28 level Easy->Easy mastery 0.39->0.37
+2026-11-28 23:29:09,757 INFO coach.adaptive: adaptive: topic=behavioral score=24 level Easy->Easy mastery 0.37->0.34
+2026-11-28 23:29:09,771 INFO coach.adaptive: adaptive: topic=behavioral score=33 level Easy->Easy mastery 0.34->0.34
+2026-11-28 23:29:09,786 INFO coach.adaptive: adaptive: topic=behavioral score=27 level Easy->Easy mastery 0.34->0.33
+2026-11-28 23:29:09,799 INFO coach.adaptive: adaptive: topic=behavioral score=17 level Easy->Easy mastery 0.33->0.30
+2026-11-28 23:29:09,806 INFO coach.adaptive: adaptive: topic=etl score=6 level Medium->Easy mastery 0.50->0.41
+2026-11-28 23:29:09,820 INFO coach.adaptive: adaptive: topic=sql score=57 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:09,826 INFO coach.adaptive: adaptive: topic=project score=70 level Easy->Easy mastery 0.50->0.53
+2026-11-28 23:29:09,833 INFO coach.adaptive: adaptive: topic=data structures score=58 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:09,839 INFO coach.adaptive: adaptive: topic=behavioral score=29 level Easy->Easy mastery 0.50->0.46
+2026-11-28 23:29:09,853 INFO coach.adaptive: adaptive: topic=behavioral score=9 level Easy->Easy mastery 0.46->0.39
+2026-11-28 23:29:09,869 INFO coach.adaptive: adaptive: topic=behavioral score=24 level Easy->Easy mastery 0.39->0.36
+2026-11-28 23:29:09,882 INFO coach.adaptive: adaptive: topic=behavioral score=22 level Easy->Easy mastery 0.36->0.33
+2026-11-28 23:29:09,896 INFO coach.adaptive: adaptive: topic=behavioral score=39 level Easy->Easy mastery 0.33->0.34
+2026-11-28 23:29:09,910 INFO coach.adaptive: adaptive: topic=behavioral score=29 level Easy->Easy mastery 0.34->0.33
+2026-11-28 23:29:09,923 INFO coach.adaptive: adaptive: topic=behavioral score=27 level Easy->Easy mastery 0.33->0.32
+2026-11-28 23:29:09,936 INFO coach.adaptive: adaptive: topic=behavioral score=18 level Easy->Easy mastery 0.32->0.29
+2026-11-28 23:29:09,950 INFO coach.adaptive: adaptive: topic=behavioral score=17 level Easy->Easy mastery 0.29->0.27
+2026-11-28 23:29:09,963 INFO coach.adaptive: adaptive: topic=behavioral score=27 level Easy->Easy mastery 0.27->0.27
+2026-11-28 23:29:09,970 INFO coach.adaptive: adaptive: topic=testing score=35 level Medium->Easy mastery 0.50->0.47
+2026-11-28 23:29:09,984 INFO coach.adaptive: adaptive: topic=data science score=76 level Easy->Medium mastery 0.50->0.53
+2026-11-28 23:29:09,991 INFO coach.adaptive: adaptive: topic=project score=23 level Medium->Easy mastery 0.50->0.45
+2026-11-28 23:29:10,004 INFO coach.adaptive: adaptive: topic=project score=67 level Easy->Easy mastery 0.45->0.48
+2026-11-28 23:29:10,011 INFO coach.adaptive: adaptive: topic=behavioral score=13 level Easy->Easy mastery 0.50->0.43
+2026-11-28 23:29:10,026 INFO coach.adaptive: adaptive: topic=behavioral score=28 level Easy->Easy mastery 0.43->0.40
+2026-11-28 23:29:10,040 INFO coach.adaptive: adaptive: topic=behavioral score=14 level Easy->Easy mastery 0.40->0.35
+2026-11-28 23:29:10,054 INFO coach.adaptive: adaptive: topic=behavioral score=29 level Easy->Easy mastery 0.35->0.34
+2026-11-28 23:29:10,068 INFO coach.adaptive: adaptive: topic=behavioral score=26 level Easy->Easy mastery 0.34->0.32
+2026-11-28 23:29:10,082 INFO coach.adaptive: adaptive: topic=behavioral score=36 level Easy->Easy mastery 0.32->0.33
+2026-11-28 23:29:10,096 INFO coach.adaptive: adaptive: topic=behavioral score=23 level Easy->Easy mastery 0.33->0.31
+2026-11-28 23:29:10,110 INFO coach.adaptive: adaptive: topic=behavioral score=17 level Easy->Easy mastery 0.31->0.28
+2026-11-28 23:29:10,124 INFO coach.adaptive: adaptive: topic=behavioral score=18 level Easy->Easy mastery 0.28->0.26
+2026-11-28 23:29:10,137 INFO coach.adaptive: adaptive: topic=behavioral score=8 level Easy->Easy mastery 0.26->0.23
+2026-11-28 23:29:10,146 INFO coach.adaptive: adaptive: topic=django score=18 level Medium->Easy mastery 0.50->0.44
+2026-11-28 23:29:10,161 INFO coach.adaptive: adaptive: topic=data cleaning score=41 level Easy->Easy mastery 0.50->0.48
+2026-11-28 23:29:10,175 INFO coach.adaptive: adaptive: topic=data cleaning score=46 level Easy->Easy mastery 0.48->0.48
+2026-11-28 23:29:10,182 INFO coach.adaptive: adaptive: topic=oop score=59 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:10,189 INFO coach.adaptive: adaptive: topic=behavioral score=0 level Easy->Easy mastery 0.50->0.40
+2026-11-28 23:29:10,207 INFO coach.adaptive: adaptive: topic=behavioral score=53 level Easy->Easy mastery 0.40->0.42
+2026-11-28 23:29:10,215 INFO coach.adaptive: adaptive: topic=hr score=59 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:10,222 INFO coach.adaptive: adaptive: topic=docker score=67 level Easy->Easy mastery 0.50->0.52
+2026-11-28 23:29:10,228 INFO coach.adaptive: adaptive: topic=sql score=60 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:10,234 INFO coach.adaptive: adaptive: topic=project score=70 level Easy->Easy mastery 0.50->0.52
+2026-11-28 23:29:10,241 INFO coach.adaptive: adaptive: topic=flask score=56 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:10,247 INFO coach.adaptive: adaptive: topic=behavioral score=36 level Easy->Easy mastery 0.42->0.41
+2026-11-28 23:29:10,261 INFO coach.adaptive: adaptive: topic=behavioral score=36 level Easy->Easy mastery 0.41->0.40
+2026-11-28 23:29:10,274 INFO coach.adaptive: adaptive: topic=behavioral score=34 level Easy->Easy mastery 0.40->0.39
+2026-11-28 23:29:10,281 INFO coach.adaptive: adaptive: topic=machine learning score=72 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:10,288 INFO coach.adaptive: adaptive: topic=sql score=44 level Medium->Easy mastery 0.50->0.49
+2026-11-28 23:29:10,301 INFO coach.adaptive: adaptive: topic=sql score=78 level Easy->Medium mastery 0.49->0.52
+2026-11-28 23:29:10,308 INFO coach.adaptive: adaptive: topic=deep learning score=65 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:10,315 INFO coach.adaptive: adaptive: topic=behavioral score=48 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:10,322 INFO coach.adaptive: adaptive: topic=data science score=59 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:10,328 INFO coach.adaptive: adaptive: topic=hr score=62 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:10,335 INFO coach.adaptive: adaptive: topic=nlp score=50 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:10,342 INFO coach.adaptive: adaptive: topic=rag score=45 level Medium->Easy mastery 0.50->0.49
+2026-11-28 23:29:10,355 INFO coach.adaptive: adaptive: topic=rag score=30 level Easy->Easy mastery 0.49->0.46
+2026-11-28 23:29:10,368 INFO coach.adaptive: adaptive: topic=rag score=39 level Easy->Easy mastery 0.46->0.45
+2026-11-28 23:29:10,382 INFO coach.adaptive: adaptive: topic=behavioral score=53 level Easy->Easy mastery 0.50->0.50
+2026-11-28 23:29:10,389 INFO coach.adaptive: adaptive: topic=data cleaning score=82 level Easy->Medium mastery 0.50->0.54
+2026-11-28 23:29:10,395 INFO coach.adaptive: adaptive: topic=hr score=80 level Medium->Hard mastery 0.52->0.57
+2026-11-28 23:29:10,403 INFO coach.adaptive: adaptive: topic=deep learning score=76 level Medium->Hard mastery 0.50->0.55
+2026-11-28 23:29:10,410 INFO coach.adaptive: adaptive: topic=sql score=45 level Hard->Medium mastery 0.50->0.49
+2026-11-28 23:29:10,423 INFO coach.adaptive: adaptive: topic=sql score=87 level Medium->Hard mastery 0.49->0.54
+2026-11-28 23:29:10,431 INFO coach.adaptive: adaptive: topic=machine learning score=18 level Hard->Medium mastery 0.50->0.45
+2026-11-28 23:29:10,444 INFO coach.adaptive: adaptive: topic=machine learning score=73 level Medium->Medium mastery 0.45->0.48
+2026-11-28 23:29:10,451 INFO coach.adaptive: adaptive: topic=nlp score=61 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:10,457 INFO coach.adaptive: adaptive: topic=hr score=48 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:10,465 INFO coach.adaptive: adaptive: topic=statistics score=43 level Medium->Easy mastery 0.50->0.49
+2026-11-28 23:29:10,478 INFO coach.adaptive: adaptive: topic=statistics score=63 level Easy->Easy mastery 0.49->0.51
+2026-11-28 23:29:10,485 INFO coach.adaptive: adaptive: topic=project score=88 level Easy->Medium mastery 0.50->0.55
+2026-11-28 23:29:10,492 INFO coach.adaptive: adaptive: topic=oop score=67 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:10,499 INFO coach.adaptive: adaptive: topic=behavioral score=49 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:10,505 INFO coach.adaptive: adaptive: topic=rag score=60 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:10,512 INFO coach.adaptive: adaptive: topic=hr score=60 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:10,519 INFO coach.adaptive: adaptive: topic=nlp score=88 level Medium->Hard mastery 0.50->0.57
+2026-11-28 23:29:10,526 INFO coach.adaptive: adaptive: topic=data science score=19 level Hard->Medium mastery 0.50->0.45
+2026-11-28 23:29:10,543 INFO coach.adaptive: adaptive: topic=data science score=91 level Medium->Hard mastery 0.45->0.51
+2026-11-28 23:29:10,554 INFO coach.adaptive: adaptive: topic=machine learning score=29 level Hard->Medium mastery 0.50->0.47
+2026-11-28 23:29:10,568 INFO coach.adaptive: adaptive: topic=machine learning score=96 level Medium->Hard mastery 0.47->0.53
+2026-11-28 23:29:10,574 INFO coach.adaptive: adaptive: topic=deep learning score=10 level Hard->Medium mastery 0.50->0.44
+2026-11-28 23:29:10,589 INFO coach.adaptive: adaptive: topic=deep learning score=55 level Medium->Medium mastery 0.44->0.46
+2026-11-28 23:29:10,596 INFO coach.adaptive: adaptive: topic=oop score=51 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:10,603 INFO coach.adaptive: adaptive: topic=python score=47 level Medium->Medium mastery 0.50->0.49
+2026-11-28 23:29:10,610 INFO coach.adaptive: adaptive: topic=project score=50 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:10,620 INFO coach.adaptive: adaptive: topic=docker score=54 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:10,629 INFO coach.adaptive: adaptive: topic=behavioral score=57 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:10,638 INFO coach.adaptive: adaptive: topic=statistics score=49 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:10,644 INFO coach.adaptive: adaptive: topic=hr score=65 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:10,652 INFO coach.adaptive: adaptive: topic=pandas score=61 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:10,658 INFO coach.adaptive: adaptive: topic=nlp score=75 level Medium->Hard mastery 0.50->0.55
+2026-11-28 23:29:10,665 INFO coach.adaptive: adaptive: topic=project score=16 level Hard->Medium mastery 0.50->0.45
+2026-11-28 23:29:10,678 INFO coach.adaptive: adaptive: topic=project score=98 level Medium->Hard mastery 0.45->0.51
+2026-11-28 23:29:10,685 INFO coach.adaptive: adaptive: topic=behavioral score=24 level Hard->Medium mastery 0.50->0.46
+2026-11-28 23:29:10,699 INFO coach.adaptive: adaptive: topic=behavioral score=57 level Medium->Medium mastery 0.46->0.48
+2026-11-28 23:29:10,705 INFO coach.adaptive: adaptive: topic=hr score=83 level Medium->Hard mastery 0.50->0.56
+2026-11-28 23:29:10,712 INFO coach.adaptive: adaptive: topic=statistics score=29 level Hard->Medium mastery 0.50->0.47
+2026-11-28 23:29:10,725 INFO coach.adaptive: adaptive: topic=statistics score=60 level Medium->Medium mastery 0.47->0.49
+2026-11-28 23:29:10,732 INFO coach.adaptive: adaptive: topic=project score=69 level Medium->Medium mastery 0.51->0.54
+2026-11-28 23:29:10,739 INFO coach.adaptive: adaptive: topic=docker score=74 level Medium->Hard mastery 0.50->0.54
+2026-11-28 23:29:10,750 INFO coach.adaptive: adaptive: topic=behavioral score=27 level Hard->Medium mastery 0.48->0.44
+2026-11-28 23:29:10,768 INFO coach.adaptive: adaptive: topic=behavioral score=67 level Medium->Medium mastery 0.44->0.49
+2026-11-28 23:29:10,775 INFO coach.adaptive: adaptive: topic=hr score=49 level Medium->Medium mastery 0.56->0.55
+2026-11-28 23:29:10,783 INFO coach.adaptive: adaptive: topic=statistics score=61 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:10,789 INFO coach.adaptive: adaptive: topic=rag score=66 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:10,796 INFO coach.adaptive: adaptive: topic=project score=55 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:10,803 INFO coach.adaptive: adaptive: topic=oop score=65 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:10,810 INFO coach.adaptive: adaptive: topic=behavioral score=71 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:10,817 INFO coach.adaptive: adaptive: topic=deep learning score=65 level Medium->Hard mastery 0.50->0.53
+2026-11-28 23:29:10,824 INFO coach.adaptive: adaptive: topic=hr score=46 level Hard->Hard mastery 0.50->0.49
+2026-11-28 23:29:10,831 INFO coach.adaptive: adaptive: topic=data structures score=17 level Hard->Medium mastery 0.50->0.45
+2026-11-28 23:29:10,844 INFO coach.adaptive: adaptive: topic=data structures score=87 level Medium->Hard mastery 0.45->0.50
+2026-11-28 23:29:10,850 INFO coach.adaptive: adaptive: topic=project score=19 level Hard->Medium mastery 0.51->0.46
+2026-11-28 23:29:10,863 INFO coach.adaptive: adaptive: topic=project score=77 level Medium->Hard mastery 0.46->0.50
+2026-11-28 23:29:10,870 INFO coach.adaptive: adaptive: topic=behavioral score=25 level Hard->Medium mastery 0.54->0.49
+2026-11-28 23:29:10,884 INFO coach.adaptive: adaptive: topic=behavioral score=63 level Medium->Medium mastery 0.49->0.52
+2026-11-28 23:29:10,891 INFO coach.adaptive: adaptive: topic=hr score=65 level Medium->Medium mastery 0.49->0.52
+2026-11-28 23:29:10,898 INFO coach.adaptive: adaptive: topic=oop score=46 level Medium->Medium mastery 0.50->0.49
+2026-11-28 23:29:10,905 INFO coach.adaptive: adaptive: topic=deep learning score=47 level Medium->Medium mastery 0.50->0.49
+2026-11-28 23:29:10,911 INFO coach.adaptive: adaptive: topic=project score=68 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:10,921 INFO coach.adaptive: adaptive: topic=aws score=33 level Medium->Easy mastery 0.50->0.47
+2026-11-28 23:29:10,935 INFO coach.adaptive: adaptive: topic=behavioral score=59 level Easy->Easy mastery 0.50->0.52
+2026-11-28 23:29:10,941 INFO coach.adaptive: adaptive: topic=sql score=59 level Easy->Easy mastery 0.50->0.51
+2026-11-28 23:29:10,948 INFO coach.adaptive: adaptive: topic=hr score=99 level Easy->Medium mastery 0.50->0.56
+2026-11-28 23:29:10,955 INFO coach.adaptive: adaptive: topic=javascript score=63 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:10,962 INFO coach.adaptive: adaptive: topic=statistics score=77 level Medium->Hard mastery 0.50->0.55
+2026-11-28 23:29:10,968 INFO coach.adaptive: adaptive: topic=project score=21 level Hard->Medium mastery 0.53->0.48
+2026-11-28 23:29:10,981 INFO coach.adaptive: adaptive: topic=project score=91 level Medium->Hard mastery 0.48->0.53
+2026-11-28 23:29:10,988 INFO coach.adaptive: adaptive: topic=behavioral score=24 level Hard->Medium mastery 0.52->0.47
+2026-11-28 23:29:11,008 INFO coach.adaptive: adaptive: topic=behavioral score=51 level Medium->Medium mastery 0.47->0.48
+2026-11-28 23:29:11,019 INFO coach.adaptive: adaptive: topic=hr score=62 level Medium->Medium mastery 0.56->0.57
+2026-11-28 23:29:11,032 INFO coach.adaptive: adaptive: topic=docker score=66 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:11,043 INFO coach.adaptive: adaptive: topic=python score=39 level Medium->Easy mastery 0.50->0.48
+2026-11-28 23:29:11,065 INFO coach.adaptive: adaptive: topic=python score=77 level Easy->Medium mastery 0.48->0.51
+2026-11-28 23:29:11,078 INFO coach.adaptive: adaptive: topic=aws score=61 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:11,088 INFO coach.adaptive: adaptive: topic=behavioral score=78 level Medium->Hard mastery 0.50->0.55
+2026-11-28 23:29:11,095 INFO coach.adaptive: adaptive: topic=model deployment score=27 level Hard->Medium mastery 0.50->0.46
+2026-11-28 23:29:11,116 INFO coach.adaptive: adaptive: topic=model deployment score=7 level Medium->Easy mastery 0.46->0.40
+2026-11-28 23:29:11,138 INFO coach.adaptive: adaptive: topic=git score=90 level Easy->Medium mastery 0.50->0.55
+2026-11-28 23:29:11,148 INFO coach.adaptive: adaptive: topic=statistics score=46 level Medium->Medium mastery 0.50->0.49
+2026-11-28 23:29:11,158 INFO coach.adaptive: adaptive: topic=project score=75 level Medium->Hard mastery 0.50->0.55
+2026-11-28 23:29:11,171 INFO coach.adaptive: adaptive: topic=react score=24 level Hard->Medium mastery 0.50->0.46
+2026-11-28 23:29:11,192 INFO coach.adaptive: adaptive: topic=react score=82 level Medium->Hard mastery 0.46->0.52
+2026-11-28 23:29:11,203 INFO coach.adaptive: adaptive: topic=system design score=26 level Hard->Medium mastery 0.50->0.46
+2026-11-28 23:29:11,224 INFO coach.adaptive: adaptive: topic=system design score=0 level Medium->Easy mastery 0.46->0.40
+2026-11-28 23:29:11,236 INFO coach.adaptive: adaptive: topic=aws score=57 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:11,248 INFO coach.adaptive: adaptive: topic=statistics score=66 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:11,255 INFO coach.adaptive: adaptive: topic=project score=58 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:11,264 INFO coach.adaptive: adaptive: topic=javascript score=57 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:11,272 INFO coach.adaptive: adaptive: topic=behavioral score=49 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:11,282 INFO coach.adaptive: adaptive: topic=communication score=58 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:11,293 INFO coach.adaptive: adaptive: topic=hr score=74 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:11,305 INFO coach.adaptive: adaptive: topic=java score=65 level Medium->Hard mastery 0.50->0.53
+2026-11-28 23:29:11,316 INFO coach.adaptive: adaptive: topic=system design score=40 level Hard->Medium mastery 0.50->0.48
+2026-11-28 23:29:11,337 INFO coach.adaptive: adaptive: topic=system design score=11 level Medium->Easy mastery 0.48->0.44
+2026-11-28 23:29:11,357 INFO coach.adaptive: adaptive: topic=docker score=91 level Easy->Medium mastery 0.50->0.55
+2026-11-28 23:29:11,364 INFO coach.adaptive: adaptive: topic=behavioral score=63 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:11,371 INFO coach.adaptive: adaptive: topic=problem solving score=40 level Medium->Easy mastery 0.50->0.48
+2026-11-28 23:29:11,391 INFO coach.adaptive: adaptive: topic=project score=96 level Easy->Medium mastery 0.51->0.57
+2026-11-28 23:29:11,402 INFO coach.adaptive: adaptive: topic=javascript score=65 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:11,412 INFO coach.adaptive: adaptive: topic=communication score=91 level Medium->Hard mastery 0.50->0.57
+2026-11-28 23:29:11,424 INFO coach.adaptive: adaptive: topic=project score=40 level Hard->Medium mastery 0.50->0.48
+2026-11-28 23:29:11,448 INFO coach.adaptive: adaptive: topic=project score=99 level Medium->Hard mastery 0.48->0.55
+2026-11-28 23:29:11,459 INFO coach.adaptive: adaptive: topic=behavioral score=35 level Hard->Medium mastery 0.50->0.48
+2026-11-28 23:29:11,481 INFO coach.adaptive: adaptive: topic=behavioral score=65 level Medium->Medium mastery 0.48->0.51
+2026-11-28 23:29:11,493 INFO coach.adaptive: adaptive: topic=hr score=69 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:11,504 INFO coach.adaptive: adaptive: topic=react score=60 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:11,512 INFO coach.adaptive: adaptive: topic=problem solving score=52 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:11,519 INFO coach.adaptive: adaptive: topic=project score=50 level Medium->Medium mastery 0.55->0.54
+2026-11-28 23:29:11,530 INFO coach.adaptive: adaptive: topic=java score=47 level Medium->Medium mastery 0.50->0.49
+2026-11-28 23:29:11,537 INFO coach.adaptive: adaptive: topic=behavioral score=64 level Medium->Medium mastery 0.51->0.53
+2026-11-28 23:29:11,546 INFO coach.adaptive: adaptive: topic=machine learning score=68 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:11,553 INFO coach.adaptive: adaptive: topic=hr score=81 level Medium->Hard mastery 0.53->0.58
+2026-11-28 23:29:11,564 INFO coach.adaptive: adaptive: topic=javascript score=49 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:11,573 INFO coach.adaptive: adaptive: topic=problem solving score=63 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:11,585 INFO coach.adaptive: adaptive: topic=project score=76 level Medium->Hard mastery 0.50->0.55
+2026-11-28 23:29:11,598 INFO coach.adaptive: adaptive: topic=microservices score=46 level Hard->Hard mastery 0.50->0.49
+2026-11-28 23:29:11,609 INFO coach.adaptive: adaptive: topic=behavioral score=41 level Hard->Medium mastery 0.50->0.49
+2026-11-28 23:29:11,624 INFO coach.adaptive: adaptive: topic=behavioral score=61 level Medium->Medium mastery 0.49->0.51
+2026-11-28 23:29:11,632 INFO coach.adaptive: adaptive: topic=hr score=64 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:11,644 INFO coach.adaptive: adaptive: topic=java score=57 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:11,657 INFO coach.adaptive: adaptive: topic=machine learning score=45 level Medium->Easy mastery 0.50->0.49
+2026-11-28 23:29:11,674 INFO coach.adaptive: adaptive: topic=machine learning score=80 level Easy->Medium mastery 0.49->0.53
+2026-11-28 23:29:11,685 INFO coach.adaptive: adaptive: topic=mongodb score=72 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:11,693 INFO coach.adaptive: adaptive: topic=behavioral score=63 level Medium->Medium mastery 0.51->0.53
+2026-11-28 23:29:11,705 INFO coach.adaptive: adaptive: topic=data science score=57 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:11,718 INFO coach.adaptive: adaptive: topic=hr score=48 level Medium->Medium mastery 0.53->0.52
+2026-11-28 23:29:11,728 INFO coach.adaptive: adaptive: topic=react score=49 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:11,735 INFO coach.adaptive: adaptive: topic=machine learning score=55 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:11,742 INFO coach.adaptive: adaptive: topic=project score=53 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:11,756 INFO coach.adaptive: adaptive: topic=spring boot score=57 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:11,769 INFO coach.adaptive: adaptive: topic=behavioral score=69 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:11,777 INFO coach.adaptive: adaptive: topic=data science score=40 level Medium->Easy mastery 0.50->0.48
+2026-11-28 23:29:11,794 INFO coach.adaptive: adaptive: topic=data science score=82 level Easy->Medium mastery 0.48->0.52
+2026-11-28 23:29:11,804 INFO coach.adaptive: adaptive: topic=mongodb score=55 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:11,816 INFO coach.adaptive: adaptive: topic=rag score=50 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:11,827 INFO coach.adaptive: adaptive: topic=project score=59 level Medium->Medium mastery 0.51->0.52
+2026-11-28 23:29:11,839 INFO coach.adaptive: adaptive: topic=ci/cd score=60 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:11,851 INFO coach.adaptive: adaptive: topic=behavioral score=90 level Medium->Hard mastery 0.53->0.60
+2026-11-28 23:29:11,863 INFO coach.adaptive: adaptive: topic=system design score=31 level Hard->Medium mastery 0.50->0.47
+2026-11-28 23:29:11,877 INFO coach.adaptive: adaptive: topic=system design score=8 level Medium->Easy mastery 0.47->0.42
+2026-11-28 23:29:11,884 INFO coach.adaptive: adaptive: topic=java score=46 level Medium->Medium mastery 0.50->0.49
+2026-11-28 23:29:11,893 INFO coach.adaptive: adaptive: topic=sql score=65 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:11,903 INFO coach.adaptive: adaptive: topic=project score=72 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:11,914 INFO coach.adaptive: adaptive: topic=spring boot score=54 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:11,923 INFO coach.adaptive: adaptive: topic=behavioral score=44 level Medium->Easy mastery 0.50->0.49
+2026-11-28 23:29:11,942 INFO coach.adaptive: adaptive: topic=behavioral score=60 level Easy->Easy mastery 0.49->0.51
+2026-11-28 23:29:11,954 INFO coach.adaptive: adaptive: topic=hr score=92 level Easy->Medium mastery 0.50->0.55
+2026-11-28 23:29:11,967 INFO coach.adaptive: adaptive: topic=mongodb score=74 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:11,978 INFO coach.adaptive: adaptive: topic=nlp score=46 level Medium->Medium mastery 0.50->0.49
+2026-11-28 23:29:11,989 INFO coach.adaptive: adaptive: topic=project score=45 level Medium->Easy mastery 0.54->0.52
+2026-11-28 23:29:12,007 INFO coach.adaptive: adaptive: topic=project score=95 level Easy->Medium mastery 0.52->0.58
+2026-11-28 23:29:12,014 INFO coach.adaptive: adaptive: topic=behavioral score=66 level Medium->Medium mastery 0.51->0.54
+2026-11-28 23:29:12,021 INFO coach.adaptive: adaptive: topic=deep learning score=79 level Medium->Hard mastery 0.50->0.55
+2026-11-28 23:29:12,031 INFO coach.adaptive: adaptive: topic=hr score=39 level Hard->Medium mastery 0.55->0.53
+2026-11-28 23:29:12,038 INFO coach.adaptive: adaptive: topic=spring boot score=43 level Medium->Easy mastery 0.50->0.49
+2026-11-28 23:29:12,055 INFO coach.adaptive: adaptive: topic=machine learning score=89 level Easy->Medium mastery 0.50->0.55
+2026-11-28 23:29:12,062 INFO coach.adaptive: adaptive: topic=project score=57 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:12,070 INFO coach.adaptive: adaptive: topic=ci/cd score=55 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:12,077 INFO coach.adaptive: adaptive: topic=behavioral score=72 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:12,083 INFO coach.adaptive: adaptive: topic=rag score=61 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,090 INFO coach.adaptive: adaptive: topic=hr score=57 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:12,097 INFO coach.adaptive: adaptive: topic=feature engineering score=82 level Medium->Hard mastery 0.50->0.56
+2026-11-28 23:29:12,104 INFO coach.adaptive: adaptive: topic=system design score=21 level Hard->Medium mastery 0.50->0.45
+2026-11-28 23:29:12,117 INFO coach.adaptive: adaptive: topic=system design score=0 level Medium->Easy mastery 0.45->0.40
+2026-11-28 23:29:12,131 INFO coach.adaptive: adaptive: topic=data cleaning score=70 level Easy->Easy mastery 0.50->0.52
+2026-11-28 23:29:12,137 INFO coach.adaptive: adaptive: topic=behavioral score=54 level Easy->Easy mastery 0.54->0.54
+2026-11-28 23:29:12,144 INFO coach.adaptive: adaptive: topic=sql score=94 level Easy->Medium mastery 0.50->0.56
+2026-11-28 23:29:12,150 INFO coach.adaptive: adaptive: topic=hr score=71 level Medium->Medium mastery 0.51->0.55
+2026-11-28 23:29:12,157 INFO coach.adaptive: adaptive: topic=mongodb score=59 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,164 INFO coach.adaptive: adaptive: topic=nlp score=79 level Medium->Hard mastery 0.50->0.55
+2026-11-28 23:29:12,170 INFO coach.adaptive: adaptive: topic=project score=18 level Hard->Medium mastery 0.50->0.45
+2026-11-28 23:29:12,183 INFO coach.adaptive: adaptive: topic=project score=65 level Medium->Medium mastery 0.45->0.47
+2026-11-28 23:29:12,190 INFO coach.adaptive: adaptive: topic=behavioral score=64 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,196 INFO coach.adaptive: adaptive: topic=deep learning score=68 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:12,203 INFO coach.adaptive: adaptive: topic=hr score=66 level Medium->Hard mastery 0.50->0.53
+2026-11-28 23:29:12,210 INFO coach.adaptive: adaptive: topic=a/b testing score=34 level Hard->Medium mastery 0.50->0.47
+2026-11-28 23:29:12,224 INFO coach.adaptive: adaptive: topic=statistics score=60 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,230 INFO coach.adaptive: adaptive: topic=project score=54 level Medium->Medium mastery 0.47->0.49
+2026-11-28 23:29:12,237 INFO coach.adaptive: adaptive: topic=etl score=52 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:12,244 INFO coach.adaptive: adaptive: topic=behavioral score=59 level Medium->Medium mastery 0.52->0.54
+2026-11-28 23:29:12,250 INFO coach.adaptive: adaptive: topic=problem solving score=57 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:12,257 INFO coach.adaptive: adaptive: topic=hr score=73 level Medium->Medium mastery 0.53->0.56
+2026-11-28 23:29:12,264 INFO coach.adaptive: adaptive: topic=ci/cd score=75 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:12,270 INFO coach.adaptive: adaptive: topic=rag score=72 level Medium->Hard mastery 0.50->0.54
+2026-11-28 23:29:12,276 INFO coach.adaptive: adaptive: topic=project score=11 level Hard->Medium mastery 0.50->0.44
+2026-11-28 23:29:12,289 INFO coach.adaptive: adaptive: topic=project score=63 level Medium->Medium mastery 0.44->0.46
+2026-11-28 23:29:12,296 INFO coach.adaptive: adaptive: topic=behavioral score=59 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,302 INFO coach.adaptive: adaptive: topic=python score=69 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:12,308 INFO coach.adaptive: adaptive: topic=hr score=59 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,316 INFO coach.adaptive: adaptive: topic=feature engineering score=43 level Medium->Easy mastery 0.50->0.49
+2026-11-28 23:29:12,330 INFO coach.adaptive: adaptive: topic=data science score=80 level Easy->Medium mastery 0.50->0.54
+2026-11-28 23:29:12,337 INFO coach.adaptive: adaptive: topic=project score=78 level Medium->Hard mastery 0.46->0.52
+2026-11-28 23:29:12,344 INFO coach.adaptive: adaptive: topic=kafka score=11 level Hard->Medium mastery 0.50->0.44
+2026-11-28 23:29:12,358 INFO coach.adaptive: adaptive: topic=behavioral score=73 level Medium->Medium mastery 0.52->0.55
+2026-11-28 23:29:12,364 INFO coach.adaptive: adaptive: topic=machine learning score=67 level Medium->Hard mastery 0.50->0.53
+2026-11-28 23:29:12,371 INFO coach.adaptive: adaptive: topic=hr score=33 level Hard->Medium mastery 0.52->0.49
+2026-11-28 23:29:12,378 INFO coach.adaptive: adaptive: topic=feature engineering score=62 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,384 INFO coach.adaptive: adaptive: topic=deep learning score=60 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,390 INFO coach.adaptive: adaptive: topic=project score=60 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,398 INFO coach.adaptive: adaptive: topic=etl score=53 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:12,404 INFO coach.adaptive: adaptive: topic=behavioral score=63 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,410 INFO coach.adaptive: adaptive: topic=statistics score=60 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,417 INFO coach.adaptive: adaptive: topic=hr score=74 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:12,424 INFO coach.adaptive: adaptive: topic=django score=48 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:12,430 INFO coach.adaptive: adaptive: topic=problem solving score=91 level Medium->Hard mastery 0.50->0.57
+2026-11-28 23:29:12,437 INFO coach.adaptive: adaptive: topic=project score=0 level Hard->Medium mastery 0.52->0.43
+2026-11-28 23:29:12,450 INFO coach.adaptive: adaptive: topic=project score=87 level Medium->Hard mastery 0.43->0.49
+2026-11-28 23:29:12,456 INFO coach.adaptive: adaptive: topic=behavioral score=38 level Hard->Medium mastery 0.52->0.50
+2026-11-28 23:29:12,470 INFO coach.adaptive: adaptive: topic=behavioral score=58 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:12,476 INFO coach.adaptive: adaptive: topic=hr score=51 level Medium->Medium mastery 0.54->0.54
+2026-11-28 23:29:12,483 INFO coach.adaptive: adaptive: topic=power bi score=51 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:12,490 INFO coach.adaptive: adaptive: topic=python score=71 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:12,496 INFO coach.adaptive: adaptive: topic=project score=49 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:12,503 INFO coach.adaptive: adaptive: topic=etl score=67 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:12,509 INFO coach.adaptive: adaptive: topic=behavioral score=46 level Medium->Medium mastery 0.50->0.49
+2026-11-28 23:29:12,517 INFO coach.adaptive: adaptive: topic=communication score=70 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:12,523 INFO coach.adaptive: adaptive: topic=hr score=59 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,530 INFO coach.adaptive: adaptive: topic=testing score=77 level Medium->Hard mastery 0.50->0.55
+2026-11-28 23:29:12,536 INFO coach.adaptive: adaptive: topic=system design score=37 level Hard->Medium mastery 0.50->0.48
+2026-11-28 23:29:12,549 INFO coach.adaptive: adaptive: topic=system design score=9 level Medium->Easy mastery 0.48->0.43
+2026-11-28 23:29:12,564 INFO coach.adaptive: adaptive: topic=pandas score=83 level Easy->Medium mastery 0.50->0.54
+2026-11-28 23:29:12,570 INFO coach.adaptive: adaptive: topic=behavioral score=66 level Medium->Medium mastery 0.49->0.52
+2026-11-28 23:29:12,577 INFO coach.adaptive: adaptive: topic=machine learning score=60 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,583 INFO coach.adaptive: adaptive: topic=hr score=50 level Medium->Medium mastery 0.52->0.51
+2026-11-28 23:29:12,590 INFO coach.adaptive: adaptive: topic=etl score=39 level Medium->Easy mastery 0.50->0.48
+2026-11-28 23:29:12,604 INFO coach.adaptive: adaptive: topic=sql score=83 level Easy->Medium mastery 0.50->0.54
+2026-11-28 23:29:12,610 INFO coach.adaptive: adaptive: topic=project score=70 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:12,617 INFO coach.adaptive: adaptive: topic=testing score=58 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:12,624 INFO coach.adaptive: adaptive: topic=behavioral score=62 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,631 INFO coach.adaptive: adaptive: topic=problem solving score=42 level Medium->Easy mastery 0.50->0.48
+2026-11-28 23:29:12,644 INFO coach.adaptive: adaptive: topic=project score=83 level Easy->Medium mastery 0.54->0.57
+2026-11-28 23:29:12,651 INFO coach.adaptive: adaptive: topic=django score=55 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:12,658 INFO coach.adaptive: adaptive: topic=data science score=72 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:12,664 INFO coach.adaptive: adaptive: topic=project score=62 level Medium->Medium mastery 0.57->0.58
+2026-11-28 23:29:12,671 INFO coach.adaptive: adaptive: topic=css score=60 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,678 INFO coach.adaptive: adaptive: topic=behavioral score=51 level Medium->Medium mastery 0.52->0.52
+2026-11-28 23:29:12,684 INFO coach.adaptive: adaptive: topic=deep learning score=50 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:12,691 INFO coach.adaptive: adaptive: topic=hr score=60 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,699 INFO coach.adaptive: adaptive: topic=testing score=68 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:12,705 INFO coach.adaptive: adaptive: topic=communication score=76 level Medium->Hard mastery 0.50->0.55
+2026-11-28 23:29:12,711 INFO coach.adaptive: adaptive: topic=project score=23 level Hard->Medium mastery 0.50->0.46
+2026-11-28 23:29:12,725 INFO coach.adaptive: adaptive: topic=project score=93 level Medium->Hard mastery 0.46->0.52
+2026-11-28 23:29:12,732 INFO coach.adaptive: adaptive: topic=behavioral score=13 level Hard->Medium mastery 0.50->0.44
+2026-11-28 23:29:12,746 INFO coach.adaptive: adaptive: topic=behavioral score=61 level Medium->Medium mastery 0.44->0.47
+2026-11-28 23:29:12,752 INFO coach.adaptive: adaptive: topic=hr score=47 level Medium->Medium mastery 0.50->0.49
+2026-11-28 23:29:12,759 INFO coach.adaptive: adaptive: topic=django score=62 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,765 INFO coach.adaptive: adaptive: topic=machine learning score=60 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,772 INFO coach.adaptive: adaptive: topic=project score=69 level Medium->Medium mastery 0.52->0.55
+2026-11-28 23:29:12,779 INFO coach.adaptive: adaptive: topic=typescript score=57 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:12,785 INFO coach.adaptive: adaptive: topic=behavioral score=50 level Medium->Medium mastery 0.47->0.48
+2026-11-28 23:29:12,792 INFO coach.adaptive: adaptive: topic=nlp score=51 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:12,798 INFO coach.adaptive: adaptive: topic=hr score=42 level Medium->Easy mastery 0.49->0.48
+2026-11-28 23:29:12,805 INFO coach.adaptive: adaptive: topic=django score=51 level Medium->Medium mastery 0.50->0.50
+2026-11-28 23:29:12,813 INFO coach.adaptive: adaptive: topic=problem solving score=41 level Medium->Easy mastery 0.50->0.48
+2026-11-28 23:29:12,827 INFO coach.adaptive: adaptive: topic=project score=72 level Easy->Easy mastery 0.50->0.53
+2026-11-28 23:29:12,834 INFO coach.adaptive: adaptive: topic=data structures score=84 level Easy->Medium mastery 0.50->0.54
+2026-11-28 23:29:12,841 INFO coach.adaptive: adaptive: topic=behavioral score=28 level Medium->Easy mastery 0.50->0.46
+2026-11-28 23:29:12,855 INFO coach.adaptive: adaptive: topic=behavioral score=86 level Easy->Medium mastery 0.46->0.53
+2026-11-28 23:29:12,862 INFO coach.adaptive: adaptive: topic=hr score=59 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,870 INFO coach.adaptive: adaptive: topic=css score=67 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:12,877 INFO coach.adaptive: adaptive: topic=sql score=60 level Medium->Medium mastery 0.50->0.52
+2026-11-28 23:29:12,883 INFO coach.adaptive: adaptive: topic=project score=70 level Medium->Medium mastery 0.53->0.56
+2026-11-28 23:29:12,891 INFO coach.adaptive: adaptive: topic=typescript score=56 level Medium->Medium mastery 0.50->0.51
+2026-11-28 23:29:12,897 INFO coach.adaptive: adaptive: topic=behavioral score=69 level Medium->Medium mastery 0.53->0.56
+2026-11-28 23:29:12,904 INFO coach.adaptive: adaptive: topic=rag score=69 level Medium->Hard mastery 0.50->0.53
+2026-11-28 23:29:12,910 INFO coach.adaptive: adaptive: topic=hr score=34 level Hard->Medium mastery 0.52->0.49
+2026-11-28 23:29:12,918 INFO coach.adaptive: adaptive: topic=machine learning score=100 level Medium->Hard mastery 0.50->0.59
+2026-11-28 23:29:12,925 INFO coach.adaptive: adaptive: topic=sql score=50 level Hard->Hard mastery 0.50->0.50
+2026-11-28 23:29:12,932 INFO coach.adaptive: adaptive: topic=project score=59 level Hard->Hard mastery 0.50->0.52
+2026-11-28 23:29:12,940 INFO coach.adaptive: adaptive: topic=python score=71 level Hard->Hard mastery 0.50->0.55
+2026-11-28 23:29:12,946 INFO coach.adaptive: adaptive: topic=behavioral score=55 level Hard->Hard mastery 0.50->0.51
+2026-11-28 23:29:12,953 INFO coach.adaptive: adaptive: topic=data science score=66 level Hard->Hard mastery 0.50->0.54
+2026-11-28 23:29:12,960 INFO coach.adaptive: adaptive: topic=hr score=69 level Hard->Expert mastery 0.50->0.54
+2026-11-28 23:29:12,966 INFO coach.adaptive: adaptive: topic=deep learning score=23 level Expert->Hard mastery 0.50->0.47
+2026-11-28 23:29:12,980 INFO coach.adaptive: adaptive: topic=deep learning score=73 level Hard->Hard mastery 0.47->0.51
+2026-11-28 23:29:12,987 INFO coach.adaptive: adaptive: topic=project score=69 level Hard->Expert mastery 0.52->0.56
+2026-11-28 23:29:12,993 INFO coach.adaptive: adaptive: topic=system design score=45 level Expert->Expert mastery 0.50->0.49
+2026-11-28 23:29:13,001 INFO coach.adaptive: adaptive: topic=behavioral score=59 level Expert->Expert mastery 0.51->0.53
+2026-11-28 23:29:13,008 INFO coach.adaptive: adaptive: topic=machine learning score=29 level Expert->Hard mastery 0.59->0.55
+2026-11-28 23:29:13,023 INFO coach.adaptive: adaptive: topic=machine learning score=100 level Hard->Expert mastery 0.55->0.63
+2026-11-28 23:29:13,031 INFO coach.adaptive: adaptive: topic=deep learning score=100 level Medium->Hard mastery 0.50->0.59
+2026-11-28 23:29:13,040 INFO coach.adaptive: adaptive: topic=sql score=84 level Hard->Expert mastery 0.50->0.58
+2026-11-28 23:29:13,047 INFO coach.adaptive: adaptive: topic=project score=68 level Expert->Expert mastery 0.50->0.54
+2026-11-28 23:29:13,054 INFO coach.adaptive: adaptive: topic=system design score=24 level Expert->Hard mastery 0.50->0.47
+2026-11-28 23:29:13,069 INFO coach.adaptive: adaptive: topic=system design score=54 level Hard->Hard mastery 0.47->0.48
+2026-11-28 23:29:13,076 INFO coach.adaptive: adaptive: topic=data science score=67 level Hard->Hard mastery 0.50->0.54
+2026-11-28 23:29:13,082 INFO coach.adaptive: adaptive: topic=hr score=55 level Hard->Hard mastery 0.50->0.51
+2026-11-28 23:29:13,089 INFO coach.adaptive: adaptive: topic=machine learning score=50 level Hard->Hard mastery 0.50->0.50
+2026-11-28 23:29:13,096 INFO coach.adaptive: adaptive: topic=rag score=69 level Hard->Hard mastery 0.50->0.54
+2026-11-28 23:29:13,102 INFO coach.adaptive: adaptive: topic=project score=68 level Hard->Expert mastery 0.54->0.57
+2026-11-28 23:29:13,109 INFO coach.adaptive: adaptive: topic=deep learning score=40 level Expert->Hard mastery 0.59->0.57
+2026-11-28 23:29:13,123 INFO coach.adaptive: adaptive: topic=deep learning score=78 level Hard->Expert mastery 0.57->0.60
+2026-11-28 23:29:13,130 INFO coach.adaptive: adaptive: topic=machine learning score=33 level Expert->Hard mastery 0.50->0.48
+2026-11-28 23:29:13,144 INFO coach.adaptive: adaptive: topic=machine learning score=88 level Hard->Expert mastery 0.48->0.55
+2026-11-28 23:29:13,151 INFO coach.adaptive: adaptive: topic=nlp score=100 level Medium->Hard mastery 0.50->0.59
+2026-11-28 23:29:13,158 INFO coach.adaptive: adaptive: topic=data science score=59 level Hard->Hard mastery 0.50->0.52
+2026-11-28 23:29:13,165 INFO coach.adaptive: adaptive: topic=project score=72 level Hard->Hard mastery 0.50->0.55
+2026-11-28 23:29:13,173 INFO coach.adaptive: adaptive: topic=machine learning score=69 level Hard->Expert mastery 0.50->0.54
+2026-11-28 23:29:13,179 INFO coach.adaptive: adaptive: topic=behavioral score=77 level Expert->Expert mastery 0.50->0.56
+2026-11-28 23:29:13,186 INFO coach.adaptive: adaptive: topic=machine learning score=16 level Expert->Hard mastery 0.54->0.50
+2026-11-28 23:29:13,199 INFO coach.adaptive: adaptive: topic=machine learning score=84 level Hard->Expert mastery 0.50->0.56
+2026-11-28 23:29:13,206 INFO coach.adaptive: adaptive: topic=deep learning score=24 level Expert->Hard mastery 0.50->0.47
+2026-11-28 23:29:13,220 INFO coach.adaptive: adaptive: topic=deep learning score=76 level Hard->Expert mastery 0.47->0.52
+2026-11-28 23:29:13,226 INFO coach.adaptive: adaptive: topic=project score=57 level Expert->Expert mastery 0.55->0.55
+2026-11-28 23:29:13,233 INFO coach.adaptive: adaptive: topic=system design score=27 level Expert->Hard mastery 0.50->0.47
+2026-11-28 23:29:13,246 INFO coach.adaptive: adaptive: topic=system design score=63 level Hard->Hard mastery 0.47->0.51
+2026-11-28 23:29:13,253 INFO coach.adaptive: adaptive: topic=model deployment score=56 level Hard->Hard mastery 0.50->0.51
+2026-11-28 23:29:13,260 INFO coach.adaptive: adaptive: topic=hr score=72 level Hard->Hard mastery 0.50->0.55
+2026-11-28 23:29:13,267 INFO coach.adaptive: adaptive: topic=pandas score=90 level Medium->Hard mastery 0.50->0.57
+2026-11-28 23:29:13,274 INFO coach.adaptive: adaptive: topic=nlp score=82 level Hard->Expert mastery 0.50->0.57
+2026-11-28 23:29:13,281 INFO coach.adaptive: adaptive: topic=project score=56 level Expert->Expert mastery 0.50->0.51
+2026-11-28 23:29:13,288 INFO coach.adaptive: adaptive: topic=system design score=45 level Expert->Expert mastery 0.50->0.49
+2026-11-28 23:29:13,294 INFO coach.adaptive: adaptive: topic=behavioral score=64 level Expert->Expert mastery 0.50->0.53
+2026-11-28 23:29:13,300 INFO coach.adaptive: adaptive: topic=machine learning score=30 level Expert->Hard mastery 0.50->0.47
+2026-11-28 23:29:13,315 INFO coach.adaptive: adaptive: topic=machine learning score=100 level Hard->Expert mastery 0.47->0.57
+2026-11-28 23:29:13,321 INFO coach.adaptive: adaptive: topic=deep learning score=35 level Expert->Hard mastery 0.50->0.48
+2026-11-28 23:29:13,335 INFO coach.adaptive: adaptive: topic=deep learning score=89 level Hard->Expert mastery 0.48->0.55
+2026-11-28 23:29:13,341 INFO coach.adaptive: adaptive: topic=project score=76 level Expert->Expert mastery 0.51->0.57
+2026-11-28 23:29:13,349 INFO coach.adaptive: adaptive: topic=data structures score=80 level Expert->Expert mastery 0.50->0.57
+2026-11-28 23:29:13,356 INFO coach.adaptive: adaptive: topic=behavioral score=66 level Expert->Expert mastery 0.53->0.56
+2026-11-28 23:29:13,363 INFO coach.adaptive: adaptive: topic=model deployment score=74 level Expert->Expert mastery 0.50->0.56
+2026-11-28 23:29:13,369 INFO coach.adaptive: adaptive: topic=hr score=55 level Expert->Expert mastery 0.50->0.51
+2026-11-28 23:29:13,377 INFO coach.adaptive: adaptive: topic=statistics score=90 level Medium->Hard mastery 0.50->0.57
+2026-11-28 23:29:13,384 INFO coach.adaptive: adaptive: topic=rag score=72 level Hard->Hard mastery 0.50->0.55
+2026-11-28 23:29:13,390 INFO coach.adaptive: adaptive: topic=project score=61 level Hard->Hard mastery 0.50->0.53
+2026-11-28 23:29:13,398 INFO coach.adaptive: adaptive: topic=data structures score=71 level Hard->Hard mastery 0.50->0.55
+2026-11-28 23:29:13,404 INFO coach.adaptive: adaptive: topic=behavioral score=78 level Hard->Expert mastery 0.50->0.57
+2026-11-28 23:29:13,410 INFO coach.adaptive: adaptive: topic=machine learning score=38 level Expert->Hard mastery 0.50->0.49
+2026-11-28 23:29:13,424 INFO coach.adaptive: adaptive: topic=machine learning score=100 level Hard->Expert mastery 0.49->0.58
+2026-11-28 23:29:13,431 INFO coach.adaptive: adaptive: topic=deep learning score=23 level Expert->Hard mastery 0.50->0.47
+2026-11-28 23:29:13,445 INFO coach.adaptive: adaptive: topic=deep learning score=90 level Hard->Expert mastery 0.47->0.54
+2026-11-28 23:29:13,452 INFO coach.adaptive: adaptive: topic=project score=58 level Expert->Expert mastery 0.53->0.54
+2026-11-28 23:29:13,458 INFO coach.adaptive: adaptive: topic=system design score=24 level Expert->Hard mastery 0.50->0.47
+2026-11-28 23:29:13,472 INFO coach.adaptive: adaptive: topic=system design score=65 level Hard->Hard mastery 0.47->0.51
+2026-11-28 23:29:13,479 INFO coach.adaptive: adaptive: topic=problem solving score=69 level Hard->Hard mastery 0.50->0.55
+2026-11-28 23:29:13,485 INFO coach.adaptive: adaptive: topic=hr score=72 level Hard->Expert mastery 0.50->0.55
+2026-11-28 23:29:13,493 INFO coach.adaptive: adaptive: topic=oop score=75 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:13,500 INFO coach.adaptive: adaptive: topic=deep learning score=75 level Medium->Hard mastery 0.50->0.55
+2026-11-28 23:29:13,507 INFO coach.adaptive: adaptive: topic=project score=75 level Hard->Hard mastery 0.50->0.56
+2026-11-28 23:29:13,514 INFO coach.adaptive: adaptive: topic=data structures score=39 level Hard->Medium mastery 0.50->0.48
+2026-11-28 23:29:13,528 INFO coach.adaptive: adaptive: topic=data structures score=95 level Medium->Hard mastery 0.48->0.54
+2026-11-28 23:29:13,535 INFO coach.adaptive: adaptive: topic=model deployment score=40 level Hard->Medium mastery 0.50->0.48
+2026-11-28 23:29:13,549 INFO coach.adaptive: adaptive: topic=model deployment score=80 level Medium->Hard mastery 0.48->0.56
+2026-11-28 23:29:13,556 INFO coach.adaptive: adaptive: topic=rest api score=69 level Hard->Hard mastery 0.50->0.55
+2026-11-28 23:29:13,562 INFO coach.adaptive: adaptive: topic=system design score=83 level Hard->Expert mastery 0.50->0.58
+2026-11-28 23:29:13,569 INFO coach.adaptive: adaptive: topic=project score=61 level Expert->Expert mastery 0.56->0.57
+2026-11-28 23:29:13,576 INFO coach.adaptive: adaptive: topic=deep learning score=38 level Expert->Hard mastery 0.55->0.52
+2026-11-28 23:29:13,590 INFO coach.adaptive: adaptive: topic=deep learning score=86 level Hard->Expert mastery 0.52->0.58
+2026-11-28 23:29:13,596 INFO coach.adaptive: adaptive: topic=machine learning score=24 level Expert->Hard mastery 0.50->0.47
+2026-11-28 23:29:13,610 INFO coach.adaptive: adaptive: topic=machine learning score=91 level Hard->Expert mastery 0.47->0.55
+2026-11-28 23:29:13,617 INFO coach.adaptive: adaptive: topic=docker score=95 level Medium->Hard mastery 0.50->0.58
+2026-11-28 23:29:13,625 INFO coach.adaptive: adaptive: topic=model deployment score=45 level Hard->Hard mastery 0.50->0.49
+2026-11-28 23:29:13,632 INFO coach.adaptive: adaptive: topic=project score=58 level Hard->Hard mastery 0.50->0.52
+2026-11-28 23:29:13,643 INFO coach.adaptive: adaptive: topic=rest api score=68 level Hard->Hard mastery 0.50->0.54
+2026-11-28 23:29:13,651 INFO coach.adaptive: adaptive: topic=behavioral score=85 level Hard->Expert mastery 0.50->0.58
+2026-11-28 23:29:13,657 INFO coach.adaptive: adaptive: topic=machine learning score=33 level Expert->Hard mastery 0.50->0.48
+2026-11-28 23:29:13,672 INFO coach.adaptive: adaptive: topic=machine learning score=69 level Hard->Hard mastery 0.48->0.52
+2026-11-28 23:29:13,679 INFO coach.adaptive: adaptive: topic=react score=71 level Hard->Expert mastery 0.50->0.55
+2026-11-28 23:29:13,687 INFO coach.adaptive: adaptive: topic=problem solving score=52 level Expert->Expert mastery 0.50->0.51
+2026-11-28 23:29:13,694 INFO coach.adaptive: adaptive: topic=project score=82 level Expert->Expert mastery 0.52->0.59
+2026-11-28 23:29:13,703 INFO coach.adaptive: adaptive: topic=deep learning score=30 level Expert->Hard mastery 0.50->0.47
+2026-11-28 23:29:13,720 INFO coach.adaptive: adaptive: topic=deep learning score=100 level Hard->Expert mastery 0.47->0.57
+2026-11-28 23:29:13,728 INFO coach.adaptive: adaptive: topic=data science score=65 level Expert->Expert mastery 0.50->0.54
+2026-11-28 23:29:13,735 INFO coach.adaptive: adaptive: topic=hr score=55 level Expert->Expert mastery 0.50->0.51
+2026-11-28 23:29:13,743 INFO coach.adaptive: adaptive: topic=aws score=86 level Medium->Hard mastery 0.50->0.56
+2026-11-28 23:29:13,751 INFO coach.adaptive: adaptive: topic=system design score=73 level Hard->Hard mastery 0.50->0.55
+2026-11-28 23:29:13,758 INFO coach.adaptive: adaptive: topic=project score=64 level Hard->Hard mastery 0.50->0.53
+2026-11-28 23:29:13,765 INFO coach.adaptive: adaptive: topic=kubernetes score=63 level Hard->Hard mastery 0.50->0.53
+2026-11-28 23:29:13,773 INFO coach.adaptive: adaptive: topic=behavioral score=56 level Hard->Hard mastery 0.50->0.51
+2026-11-28 23:29:13,780 INFO coach.adaptive: adaptive: topic=problem solving score=64 level Hard->Hard mastery 0.50->0.53
+2026-11-28 23:29:13,788 INFO coach.adaptive: adaptive: topic=hr score=80 level Hard->Expert mastery 0.50->0.57
+2026-11-28 23:29:13,797 INFO coach.adaptive: adaptive: topic=deep learning score=38 level Expert->Hard mastery 0.50->0.49
+2026-11-28 23:29:13,813 INFO coach.adaptive: adaptive: topic=deep learning score=100 level Hard->Expert mastery 0.49->0.58
+2026-11-28 23:29:13,820 INFO coach.adaptive: adaptive: topic=project score=70 level Expert->Expert mastery 0.53->0.57
+2026-11-28 23:29:13,827 INFO coach.adaptive: adaptive: topic=system design score=38 level Expert->Hard mastery 0.55->0.53
+2026-11-28 23:29:13,841 INFO coach.adaptive: adaptive: topic=behavioral score=69 level Hard->Hard mastery 0.51->0.55
+2026-11-28 23:29:13,849 INFO coach.adaptive: adaptive: topic=sql score=47 level Hard->Hard mastery 0.50->0.49
+2026-11-28 23:29:13,856 INFO coach.adaptive: adaptive: topic=hr score=77 level Hard->Expert mastery 0.57->0.62
+2026-11-28 23:29:13,864 INFO coach.adaptive: adaptive: topic=javascript score=94 level Medium->Hard mastery 0.50->0.58
+2026-11-28 23:29:13,871 INFO coach.adaptive: adaptive: topic=problem solving score=97 level Hard->Expert mastery 0.50->0.61
+2026-11-28 23:29:13,878 INFO coach.adaptive: adaptive: topic=project score=80 level Expert->Expert mastery 0.50->0.57
+2026-11-28 23:29:13,885 INFO coach.adaptive: adaptive: topic=deep learning score=47 level Expert->Expert mastery 0.50->0.50
+2026-11-28 23:29:13,893 INFO coach.adaptive: adaptive: topic=behavioral score=75 level Expert->Expert mastery 0.50->0.56
+2026-11-28 23:29:13,899 INFO coach.adaptive: adaptive: topic=machine learning score=38 level Expert->Hard mastery 0.50->0.48
+2026-11-28 23:29:13,915 INFO coach.adaptive: adaptive: topic=machine learning score=97 level Hard->Expert mastery 0.48->0.57
+2026-11-28 23:29:13,922 INFO coach.adaptive: adaptive: topic=system design score=33 level Expert->Hard mastery 0.50->0.48
+2026-11-28 23:29:13,936 INFO coach.adaptive: adaptive: topic=system design score=58 level Hard->Hard mastery 0.48->0.50
+2026-11-28 23:29:13,942 INFO coach.adaptive: adaptive: topic=project score=56 level Hard->Hard mastery 0.57->0.57
+2026-11-28 23:29:13,950 INFO coach.adaptive: adaptive: topic=microservices score=53 level Hard->Hard mastery 0.50->0.51
+2026-11-28 23:29:13,957 INFO coach.adaptive: adaptive: topic=behavioral score=71 level Hard->Hard mastery 0.56->0.59
+2026-11-28 23:29:13,965 INFO coach.adaptive: adaptive: topic=rag score=75 level Hard->Expert mastery 0.50->0.56
+2026-11-28 23:29:13,972 INFO coach.adaptive: adaptive: topic=hr score=88 level Expert->Expert mastery 0.50->0.59
+2026-11-28 23:29:13,979 INFO coach.adaptive: adaptive: topic=javascript score=78 level Medium->Hard mastery 0.50->0.55
+2026-11-28 23:29:13,986 INFO coach.adaptive: adaptive: topic=machine learning score=69 level Hard->Hard mastery 0.50->0.55
+2026-11-28 23:29:13,993 INFO coach.adaptive: adaptive: topic=project score=82 level Hard->Expert mastery 0.50->0.58
+2026-11-28 23:29:13,999 INFO coach.adaptive: adaptive: topic=system design score=52 level Expert->Expert mastery 0.50->0.50
+2026-11-28 23:29:14,006 INFO coach.adaptive: adaptive: topic=behavioral score=81 level Expert->Expert mastery 0.50->0.57
+2026-11-28 23:29:14,019 INFO coach.adaptive: adaptive: topic=machine learning score=34 level Expert->Hard mastery 0.55->0.52
+2026-11-28 23:29:14,035 INFO coach.adaptive: adaptive: topic=machine learning score=93 level Hard->Expert mastery 0.52->0.59
+2026-11-28 23:29:14,043 INFO coach.adaptive: adaptive: topic=deep learning score=30 level Expert->Hard mastery 0.50->0.48
+2026-11-28 23:29:14,060 INFO coach.adaptive: adaptive: topic=deep learning score=73 level Hard->Hard mastery 0.48->0.52
+2026-11-28 23:29:14,068 INFO coach.adaptive: adaptive: topic=project score=61 level Hard->Hard mastery 0.58->0.58
+2026-11-28 23:29:14,076 INFO coach.adaptive: adaptive: topic=time series score=78 level Hard->Expert mastery 0.50->0.57
+2026-11-28 23:29:14,083 INFO coach.adaptive: adaptive: topic=behavioral score=70 level Expert->Expert mastery 0.57->0.60
+2026-11-28 23:29:14,091 INFO coach.adaptive: adaptive: topic=rag score=63 level Expert->Expert mastery 0.50->0.53
+2026-11-28 23:29:14,097 INFO coach.adaptive: adaptive: topic=hr score=54 level Expert->Expert mastery 0.50->0.51
+2026-11-28 23:29:14,105 INFO coach.adaptive: adaptive: topic=react score=78 level Medium->Hard mastery 0.50->0.55
+2026-11-28 23:29:14,113 INFO coach.adaptive: adaptive: topic=sql score=61 level Hard->Hard mastery 0.50->0.53
+2026-11-28 23:29:14,122 INFO coach.adaptive: adaptive: topic=project score=60 level Hard->Hard mastery 0.50->0.52
+2026-11-28 23:29:14,130 INFO coach.adaptive: adaptive: topic=spark score=63 level Hard->Hard mastery 0.50->0.53
+2026-11-28 23:29:14,136 INFO coach.adaptive: adaptive: topic=behavioral score=75 level Hard->Expert mastery 0.50->0.56
+2026-11-28 23:29:14,143 INFO coach.adaptive: adaptive: topic=machine learning score=13 level Expert->Hard mastery 0.50->0.45
+2026-11-28 23:29:14,159 INFO coach.adaptive: adaptive: topic=machine learning score=85 level Hard->Expert mastery 0.45->0.52
+2026-11-28 23:29:14,167 INFO coach.adaptive: adaptive: topic=deep learning score=27 level Expert->Hard mastery 0.50->0.47
+2026-11-28 23:29:14,181 INFO coach.adaptive: adaptive: topic=deep learning score=78 level Hard->Expert mastery 0.47->0.53
+2026-11-28 23:29:14,188 INFO coach.adaptive: adaptive: topic=project score=65 level Expert->Expert mastery 0.52->0.55
+2026-11-28 23:29:14,195 INFO coach.adaptive: adaptive: topic=system design score=33 level Expert->Hard mastery 0.50->0.48
+2026-11-28 23:29:14,210 INFO coach.adaptive: adaptive: topic=system design score=96 level Hard->Expert mastery 0.48->0.59
+2026-11-28 23:29:14,218 INFO coach.adaptive: adaptive: topic=data science score=70 level Expert->Expert mastery 0.50->0.55
+2026-11-28 23:29:14,226 INFO coach.adaptive: adaptive: topic=hr score=67 level Expert->Expert mastery 0.50->0.54
+2026-11-28 23:29:14,237 INFO coach.adaptive: adaptive: topic=java score=74 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:14,244 INFO coach.adaptive: adaptive: topic=sql score=94 level Medium->Hard mastery 0.50->0.58
+2026-11-28 23:29:14,250 INFO coach.adaptive: adaptive: topic=project score=79 level Hard->Expert mastery 0.50->0.57
+2026-11-28 23:29:14,257 INFO coach.adaptive: adaptive: topic=system design score=27 level Expert->Hard mastery 0.50->0.47
+2026-11-28 23:29:14,271 INFO coach.adaptive: adaptive: topic=system design score=51 level Hard->Hard mastery 0.47->0.48
+2026-11-28 23:29:14,278 INFO coach.adaptive: adaptive: topic=deep learning score=66 level Hard->Hard mastery 0.50->0.54
+2026-11-28 23:29:14,290 INFO coach.adaptive: adaptive: topic=hr score=73 level Hard->Expert mastery 0.50->0.55
+2026-11-28 23:29:14,299 INFO coach.adaptive: adaptive: topic=deep learning score=46 level Expert->Expert mastery 0.54->0.53
+2026-11-28 23:29:14,308 INFO coach.adaptive: adaptive: topic=machine learning score=19 level Expert->Hard mastery 0.50->0.46
+2026-11-28 23:29:14,323 INFO coach.adaptive: adaptive: topic=machine learning score=74 level Hard->Hard mastery 0.46->0.51
+2026-11-28 23:29:14,331 INFO coach.adaptive: adaptive: topic=rag score=75 level Hard->Expert mastery 0.50->0.56
+2026-11-28 23:29:14,338 INFO coach.adaptive: adaptive: topic=behavioral score=73 level Expert->Expert mastery 0.50->0.55
+2026-11-28 23:29:14,345 INFO coach.adaptive: adaptive: topic=problem solving score=85 level Expert->Expert mastery 0.50->0.58
+2026-11-28 23:29:14,352 INFO coach.adaptive: adaptive: topic=hr score=79 level Expert->Expert mastery 0.55->0.61
+2026-11-28 23:29:14,359 INFO coach.adaptive: adaptive: topic=spring boot score=72 level Medium->Medium mastery 0.50->0.54
+2026-11-28 23:29:14,366 INFO coach.adaptive: adaptive: topic=data science score=92 level Medium->Hard mastery 0.50->0.58
+2026-11-28 23:29:14,373 INFO coach.adaptive: adaptive: topic=project score=63 level Hard->Hard mastery 0.50->0.53
+2026-11-28 23:29:14,380 INFO coach.adaptive: adaptive: topic=spark score=61 level Hard->Hard mastery 0.50->0.53
+2026-11-28 23:29:14,387 INFO coach.adaptive: adaptive: topic=behavioral score=78 level Hard->Expert mastery 0.50->0.57
+2026-11-28 23:29:14,394 INFO coach.adaptive: adaptive: topic=machine learning score=34 level Expert->Hard mastery 0.50->0.48
+2026-11-28 23:29:14,408 INFO coach.adaptive: adaptive: topic=machine learning score=86 level Hard->Expert mastery 0.48->0.55
+2026-11-28 23:29:14,414 INFO coach.adaptive: adaptive: topic=deep learning score=55 level Expert->Expert mastery 0.50->0.51
+2026-11-28 23:29:14,422 INFO coach.adaptive: adaptive: topic=sql score=61 level Expert->Expert mastery 0.50->0.53
+2026-11-28 23:29:14,428 INFO coach.adaptive: adaptive: topic=project score=52 level Expert->Expert mastery 0.53->0.53
+2026-11-28 23:29:14,435 INFO coach.adaptive: adaptive: topic=system design score=17 level Expert->Hard mastery 0.50->0.46
+2026-11-28 23:29:14,448 INFO coach.adaptive: adaptive: topic=system design score=61 level Hard->Hard mastery 0.46->0.49
+2026-11-28 23:29:14,456 INFO coach.adaptive: adaptive: topic=nlp score=75 level Hard->Hard mastery 0.50->0.56
+2026-11-28 23:29:14,462 INFO coach.adaptive: adaptive: topic=hr score=77 level Hard->Expert mastery 0.50->0.56
+2026-11-28 23:29:14,470 INFO coach.adaptive: adaptive: topic=mongodb score=88 level Medium->Hard mastery 0.50->0.57
+2026-11-28 23:29:14,481 INFO coach.adaptive: adaptive: topic=rag score=85 level Hard->Expert mastery 0.50->0.58
+2026-11-28 23:29:14,493 INFO coach.adaptive: adaptive: topic=project score=57 level Expert->Expert mastery 0.50->0.52
+2026-11-28 23:29:14,504 INFO coach.adaptive: adaptive: topic=system design score=12 level Expert->Hard mastery 0.50->0.45
+2026-11-28 23:29:14,518 INFO coach.adaptive: adaptive: topic=system design score=70 level Hard->Hard mastery 0.45->0.51
+2026-11-28 23:29:14,525 INFO coach.adaptive: adaptive: topic=problem solving score=75 level Hard->Expert mastery 0.50->0.56
+2026-11-28 23:29:14,532 INFO coach.adaptive: adaptive: topic=hr score=72 level Expert->Expert mastery 0.50->0.55
+2026-11-28 23:29:14,540 INFO coach.adaptive: adaptive: topic=deep learning score=40 level Expert->Hard mastery 0.50->0.49
+2026-11-28 23:29:14,559 INFO coach.adaptive: adaptive: topic=deep learning score=88 level Hard->Expert mastery 0.49->0.56
+2026-11-28 23:29:14,568 INFO coach.adaptive: adaptive: topic=project score=61 level Expert->Expert mastery 0.52->0.54
+2026-11-28 23:29:14,578 INFO coach.adaptive: adaptive: topic=a/b testing score=59 level Expert->Expert mastery 0.50->0.52
+2026-11-28 23:29:14,588 INFO coach.adaptive: adaptive: topic=behavioral score=65 level Expert->Expert mastery 0.50->0.54
+2026-11-28 23:29:14,597 INFO coach.adaptive: adaptive: topic=machine learning score=30 level Expert->Hard mastery 0.50->0.47
+2026-11-28 23:29:14,615 INFO coach.adaptive: adaptive: topic=machine learning score=100 level Hard->Expert mastery 0.47->0.57
+2026-11-28 23:29:14,625 INFO coach.adaptive: adaptive: topic=ci/cd score=100 level Medium->Hard mastery 0.50->0.59
+2026-11-28 23:29:14,636 INFO coach.adaptive: adaptive: topic=deep learning score=78 level Hard->Expert mastery 0.50->0.57
+2026-11-28 23:29:14,645 INFO coach.adaptive: adaptive: topic=project score=50 level Expert->Expert mastery 0.50->0.50
+2026-11-28 23:29:14,654 INFO coach.adaptive: adaptive: topic=system design score=10 level Expert->Hard mastery 0.50->0.45
+2026-11-28 23:29:14,672 INFO coach.adaptive: adaptive: topic=system design score=66 level Hard->Hard mastery 0.45->0.50
+2026-11-28 23:29:14,682 INFO coach.adaptive: adaptive: topic=machine learning score=76 level Hard->Expert mastery 0.50->0.56
+2026-11-28 23:29:14,690 INFO coach.adaptive: adaptive: topic=hr score=65 level Expert->Expert mastery 0.50->0.54
+2026-11-28 23:29:14,700 INFO coach.adaptive: adaptive: topic=deep learning score=16 level Expert->Hard mastery 0.57->0.51
+2026-11-28 23:29:14,718 INFO coach.adaptive: adaptive: topic=deep learning score=83 level Hard->Expert mastery 0.51->0.57
+2026-11-28 23:29:14,728 INFO coach.adaptive: adaptive: topic=project score=84 level Expert->Expert mastery 0.50->0.58
+2026-11-28 23:29:14,738 INFO coach.adaptive: adaptive: topic=computer vision score=50 level Expert->Expert mastery 0.50->0.50
+2026-11-28 23:29:14,748 INFO coach.adaptive: adaptive: topic=behavioral score=79 level Expert->Expert mastery 0.50->0.57
+2026-11-28 23:29:14,756 INFO coach.adaptive: adaptive: topic=machine learning score=39 level Expert->Hard mastery 0.56->0.54
+2026-11-28 23:29:14,775 INFO coach.adaptive: adaptive: topic=machine learning score=95 level Hard->Expert mastery 0.54->0.61
+2026-11-28 23:29:14,785 INFO coach.adaptive: adaptive: topic=feature engineering score=91 level Medium->Hard mastery 0.50->0.57
+2026-11-28 23:29:14,795 INFO coach.adaptive: adaptive: topic=model deployment score=66 level Hard->Hard mastery 0.50->0.54
+2026-11-28 23:29:14,804 INFO coach.adaptive: adaptive: topic=project score=66 level Hard->Expert mastery 0.50->0.54
+2026-11-28 23:29:14,814 INFO coach.adaptive: adaptive: topic=system design score=26 level Expert->Hard mastery 0.50->0.47
+2026-11-28 23:29:14,832 INFO coach.adaptive: adaptive: topic=system design score=69 level Hard->Hard mastery 0.47->0.52
+2026-11-28 23:29:14,841 INFO coach.adaptive: adaptive: topic=sql score=67 level Hard->Expert mastery 0.50->0.54
+2026-11-28 23:29:14,850 INFO coach.adaptive: adaptive: topic=hr score=80 level Expert->Expert mastery 0.50->0.57
+2026-11-28 23:29:14,859 INFO coach.adaptive: adaptive: topic=deep learning score=21 level Expert->Hard mastery 0.50->0.46
+2026-11-28 23:29:14,878 INFO coach.adaptive: adaptive: topic=deep learning score=100 level Hard->Expert mastery 0.46->0.56
+2026-11-28 23:29:14,887 INFO coach.adaptive: adaptive: topic=project score=28 level Expert->Hard mastery 0.54->0.50
+2026-11-28 23:29:14,906 INFO coach.adaptive: adaptive: topic=project score=90 level Hard->Expert mastery 0.50->0.57
+2026-11-28 23:29:14,915 INFO coach.adaptive: adaptive: topic=behavioral score=78 level Expert->Expert mastery 0.50->0.56
+2026-11-28 23:29:14,924 INFO coach.adaptive: adaptive: topic=machine learning score=31 level Expert->Hard mastery 0.50->0.48
+2026-11-28 23:29:14,943 INFO coach.adaptive: adaptive: topic=machine learning score=80 level Hard->Expert mastery 0.48->0.53
+2026-11-28 23:29:14,953 INFO coach.adaptive: adaptive: topic=power bi score=80 level Medium->Hard mastery 0.50->0.55
+2026-11-28 23:29:14,963 INFO coach.adaptive: adaptive: topic=system design score=77 level Hard->Expert mastery 0.50->0.56
+2026-11-28 23:29:14,972 INFO coach.adaptive: adaptive: topic=project score=55 level Expert->Expert mastery 0.50->0.51
+2026-11-28 23:29:14,982 INFO coach.adaptive: adaptive: topic=deep learning score=40 level Expert->Hard mastery 0.50->0.49
+2026-11-28 23:29:14,998 INFO coach.adaptive: adaptive: topic=deep learning score=74 level Hard->Hard mastery 0.49->0.53
+2026-11-28 23:29:15,008 INFO coach.adaptive: adaptive: topic=data science score=76 level Hard->Expert mastery 0.50->0.56
+2026-11-28 23:29:15,016 INFO coach.adaptive: adaptive: topic=hr score=66 level Expert->Expert mastery 0.50->0.54
+2026-11-28 23:29:15,025 INFO coach.adaptive: adaptive: topic=system design score=50 level Expert->Expert mastery 0.56->0.56
+2026-11-28 23:29:15,034 INFO coach.adaptive: adaptive: topic=machine learning score=43 level Expert->Hard mastery 0.50->0.49
+2026-11-28 23:29:15,052 INFO coach.adaptive: adaptive: topic=machine learning score=90 level Hard->Expert mastery 0.49->0.56
+2026-11-28 23:29:15,062 INFO coach.adaptive: adaptive: topic=recommendation systems score=63 level Expert->Expert mastery 0.50->0.53
+2026-11-28 23:29:15,072 INFO coach.adaptive: adaptive: topic=behavioral score=73 level Expert->Expert mastery 0.50->0.55
+2026-11-28 23:29:15,081 INFO coach.adaptive: adaptive: topic=nlp score=66 level Expert->Expert mastery 0.50->0.54
+2026-11-28 23:29:15,091 INFO coach.adaptive: adaptive: topic=hr score=56 level Expert->Expert mastery 0.54->0.54
+2026-11-28 23:29:15,101 INFO coach.adaptive: adaptive: topic=etl score=68 level Medium->Medium mastery 0.50->0.53
+2026-11-28 23:29:15,110 INFO coach.adaptive: adaptive: topic=statistics score=86 level Medium->Hard mastery 0.50->0.56
+2026-11-28 23:29:15,119 INFO coach.adaptive: adaptive: topic=project score=76 level Hard->Expert mastery 0.50->0.56
+2026-11-28 23:29:15,126 INFO coach.adaptive: adaptive: topic=system design score=31 level Expert->Hard mastery 0.50->0.48
+2026-11-28 23:29:15,145 INFO coach.adaptive: adaptive: topic=system design score=69 level Hard->Hard mastery 0.48->0.53
+2026-11-28 23:29:15,154 INFO coach.adaptive: adaptive: topic=sql score=48 level Hard->Hard mastery 0.50->0.50
+2026-11-28 23:29:15,162 INFO coach.adaptive: adaptive: topic=hr score=64 level Hard->Hard mastery 0.50->0.53
+2026-11-28 23:29:15,172 INFO coach.adaptive: adaptive: topic=python score=62 level Hard->Hard mastery 0.50->0.53
+2026-11-28 23:29:15,180 INFO coach.adaptive: adaptive: topic=rag score=78 level Hard->Expert mastery 0.50->0.57
+2026-11-28 23:29:15,189 INFO coach.adaptive: adaptive: topic=project score=69 level Expert->Expert mastery 0.56->0.59
+2026-11-28 23:29:15,197 INFO coach.adaptive: adaptive: topic=deep learning score=33 level Expert->Hard mastery 0.50->0.48
+2026-11-28 23:29:15,213 INFO coach.adaptive: adaptive: topic=deep learning score=80 level Hard->Expert mastery 0.48->0.54
+2026-11-28 23:29:15,220 INFO coach.adaptive: adaptive: topic=machine learning score=23 level Expert->Hard mastery 0.50->0.47
+2026-11-28 23:29:15,235 INFO coach.adaptive: adaptive: topic=machine learning score=89 level Hard->Expert mastery 0.47->0.54
+2026-11-28 23:29:15,245 INFO coach.adaptive: adaptive: topic=testing score=96 level Medium->Hard mastery 0.50->0.58
+2026-11-28 23:29:15,254 INFO coach.adaptive: adaptive: topic=machine learning score=83 level Hard->Expert mastery 0.50->0.58
+2026-11-28 23:29:15,263 INFO coach.adaptive: adaptive: topic=project score=63 level Expert->Expert mastery 0.50->0.53
+2026-11-28 23:29:15,273 INFO coach.adaptive: adaptive: topic=deep learning score=40 level Expert->Hard mastery 0.50->0.49
+2026-11-28 23:29:15,291 INFO coach.adaptive: adaptive: topic=deep learning score=75 level Hard->Expert mastery 0.49->0.53
+2026-11-28 23:29:15,300 INFO coach.adaptive: adaptive: topic=machine learning score=34 level Expert->Hard mastery 0.58->0.55
+2026-11-28 23:29:15,320 INFO coach.adaptive: adaptive: topic=machine learning score=76 level Hard->Expert mastery 0.55->0.59
+2026-11-28 23:29:15,328 INFO coach.adaptive: adaptive: topic=system design score=35 level Expert->Hard mastery 0.50->0.48
+2026-11-28 23:29:15,346 INFO coach.adaptive: adaptive: topic=system design score=66 level Hard->Hard mastery 0.48->0.52
+2026-11-28 23:29:15,353 INFO coach.adaptive: adaptive: topic=project score=76 level Hard->Expert mastery 0.53->0.58
+2026-11-28 23:29:15,363 INFO coach.adaptive: adaptive: topic=python score=63 level Expert->Expert mastery 0.50->0.53
+2026-11-28 23:29:15,373 INFO coach.adaptive: adaptive: topic=behavioral score=57 level Expert->Expert mastery 0.50->0.52
+2026-11-28 23:29:15,382 INFO coach.adaptive: adaptive: topic=sql score=57 level Expert->Expert mastery 0.50->0.52
+2026-11-28 23:29:15,389 INFO coach.adaptive: adaptive: topic=hr score=48 level Expert->Expert mastery 0.50->0.50
+2026-11-28 23:29:15,397 INFO coach.adaptive: adaptive: topic=django score=80 level Medium->Hard mastery 0.50->0.55
+2026-11-28 23:29:15,405 INFO coach.adaptive: adaptive: topic=sql score=48 level Hard->Hard mastery 0.50->0.50
+2026-11-28 23:29:15,413 INFO coach.adaptive: adaptive: topic=project score=53 level Hard->Hard mastery 0.50->0.51
+2026-11-28 23:29:15,422 INFO coach.adaptive: adaptive: topic=machine learning score=65 level Hard->Hard mastery 0.50->0.54
+2026-11-28 23:29:15,429 INFO coach.adaptive: adaptive: topic=behavioral score=35 level Hard->Medium mastery 0.50->0.48
+2026-11-28 23:29:15,443 INFO coach.adaptive: adaptive: topic=behavioral score=100 level Medium->Hard mastery 0.48->0.57
+2026-11-28 23:29:15,450 INFO coach.adaptive: adaptive: topic=hr score=65 level Hard->Hard mastery 0.50->0.54
+2026-11-28 23:29:15,458 INFO coach.adaptive: adaptive: topic=statistics score=73 level Hard->Expert mastery 0.50->0.55
+2026-11-28 23:29:15,464 INFO coach.adaptive: adaptive: topic=machine learning score=33 level Expert->Hard mastery 0.54->0.51
+2026-11-28 23:29:15,479 INFO coach.adaptive: adaptive: topic=machine learning score=98 level Hard->Expert mastery 0.51->0.59
+2026-11-28 23:29:15,486 INFO coach.adaptive: adaptive: topic=system design score=29 level Expert->Hard mastery 0.50->0.47
+2026-11-28 23:29:15,500 INFO coach.adaptive: adaptive: topic=system design score=75 level Hard->Expert mastery 0.47->0.54
+2026-11-28 23:29:15,508 INFO coach.adaptive: adaptive: topic=nlp score=75 level Expert->Expert mastery 0.50->0.56
+2026-11-28 23:29:15,515 INFO coach.adaptive: adaptive: topic=hr score=73 level Expert->Expert mastery 0.54->0.58
+adaptive {'low': {'final_level': 0.0, 'mean_level_last5': 0.01, 'mean_score': 35.861, 'mean_mastery': 0.45}, 'medium': {'final_level': 0.95, 'mean_level_last5': 1.0, 'mean_score': 57.62, 'mean_mastery': 0.518}, 'high': {'final_level': 2.95, 'mean_level_last5': 2.68, 'mean_score': 64.315, 'mean_mastery': 0.549}}
+2026-11-28 23:29:15,539 INFO coach.pipeline: resume parsed: 1382 chars, 11 skills, 18 evidence units
+2026-11-28 23:29:15,542 INFO coach.pipeline: JD parsed: 828 chars, 5 required skills
+2026-11-28 23:29:15,572 INFO coach.pipeline: job fit computed: 61.5
+2026-11-28 23:29:21,206 INFO coach.pipeline: resume parsed: 1246 chars, 9 skills, 19 evidence units
+2026-11-28 23:29:21,210 INFO coach.pipeline: JD parsed: 814 chars, 6 required skills
+2026-11-28 23:29:21,229 INFO coach.pipeline: job fit computed: 63.5
+2026-11-28 23:29:24,544 INFO coach.pipeline: resume parsed: 1260 chars, 10 skills, 17 evidence units
+2026-11-28 23:29:24,548 INFO coach.pipeline: JD parsed: 828 chars, 5 required skills
+2026-11-28 23:29:24,561 INFO coach.pipeline: job fit computed: 61.9
+2026-11-28 23:29:30,037 INFO coach.pipeline: resume parsed: 948 chars, 8 skills, 14 evidence units
+2026-11-28 23:29:30,041 INFO coach.pipeline: JD parsed: 814 chars, 6 required skills
+2026-11-28 23:29:30,067 INFO coach.pipeline: job fit computed: 52.8
+2026-11-28 23:29:36,876 INFO coach.pipeline: resume parsed: 857 chars, 6 skills, 13 evidence units
+2026-11-28 23:29:36,880 INFO coach.pipeline: JD parsed: 801 chars, 5 required skills
+2026-11-28 23:29:36,905 INFO coach.pipeline: job fit computed: 59.5
+2026-11-28 23:29:42,060 INFO coach.pipeline: resume parsed: 884 chars, 9 skills, 13 evidence units
+2026-11-28 23:29:42,064 INFO coach.pipeline: JD parsed: 808 chars, 7 required skills
+2026-11-28 23:29:42,089 INFO coach.pipeline: job fit computed: 64.9
+2026-11-28 23:29:45,950 INFO coach.pipeline: resume parsed: 779 chars, 11 skills, 12 evidence units
+2026-11-28 23:29:45,953 INFO coach.pipeline: JD parsed: 801 chars, 5 required skills
+2026-11-28 23:29:45,967 INFO coach.pipeline: job fit computed: 47.6
+2026-11-28 23:29:50,026 INFO coach.pipeline: resume parsed: 1127 chars, 7 skills, 18 evidence units
+2026-11-28 23:29:50,029 INFO coach.pipeline: JD parsed: 808 chars, 7 required skills
+2026-11-28 23:29:50,056 INFO coach.pipeline: job fit computed: 58.5
+2026-11-28 23:29:54,997 INFO coach.pipeline: resume parsed: 1035 chars, 11 skills, 13 evidence units
+2026-11-28 23:29:55,001 INFO coach.pipeline: JD parsed: 814 chars, 7 required skills
+2026-11-28 23:29:55,017 INFO coach.pipeline: job fit computed: 66.5
+2026-11-28 23:30:00,632 INFO coach.pipeline: resume parsed: 904 chars, 12 skills, 13 evidence units
+2026-11-28 23:30:00,635 INFO coach.pipeline: JD parsed: 813 chars, 5 required skills
+2026-11-28 23:30:00,653 INFO coach.pipeline: job fit computed: 66.4
+2026-11-28 23:30:05,693 INFO coach.pipeline: resume parsed: 999 chars, 9 skills, 13 evidence units
+2026-11-28 23:30:05,697 INFO coach.pipeline: JD parsed: 814 chars, 7 required skills
+2026-11-28 23:30:05,713 INFO coach.pipeline: job fit computed: 54.3
+2026-11-28 23:30:10,518 INFO coach.pipeline: resume parsed: 1087 chars, 11 skills, 15 evidence units
+2026-11-28 23:30:10,522 INFO coach.pipeline: JD parsed: 877 chars, 6 required skills
+2026-11-28 23:30:10,539 INFO coach.pipeline: job fit computed: 56.4
+2026-11-28 23:30:14,435 INFO coach.pipeline: resume parsed: 1287 chars, 14 skills, 17 evidence units
+2026-11-28 23:30:14,439 INFO coach.pipeline: JD parsed: 873 chars, 7 required skills
+2026-11-28 23:30:14,455 INFO coach.pipeline: job fit computed: 72.6
+2026-11-28 23:30:19,739 INFO coach.pipeline: resume parsed: 1357 chars, 10 skills, 19 evidence units
+2026-11-28 23:30:19,743 INFO coach.pipeline: JD parsed: 877 chars, 6 required skills
+2026-11-28 23:30:19,760 INFO coach.pipeline: job fit computed: 57.7
+2026-11-28 23:30:25,359 INFO coach.pipeline: resume parsed: 1225 chars, 12 skills, 17 evidence units
+2026-11-28 23:30:25,363 INFO coach.pipeline: JD parsed: 873 chars, 7 required skills
+2026-11-28 23:30:25,388 INFO coach.pipeline: job fit computed: 67.8
+2026-11-28 23:30:31,517 INFO coach.pipeline: resume parsed: 1368 chars, 13 skills, 18 evidence units
+2026-11-28 23:30:31,524 INFO coach.pipeline: JD parsed: 828 chars, 5 required skills
+2026-11-28 23:30:31,557 INFO coach.pipeline: job fit computed: 70.8
+2026-11-28 23:30:36,246 INFO coach.pipeline: resume parsed: 1010 chars, 14 skills, 14 evidence units
+2026-11-28 23:30:36,250 INFO coach.pipeline: JD parsed: 814 chars, 6 required skills
+2026-11-28 23:30:36,262 INFO coach.pipeline: job fit computed: 68.2
+2026-11-28 23:30:40,043 INFO coach.pipeline: resume parsed: 1108 chars, 7 skills, 14 evidence units
+2026-11-28 23:30:40,047 INFO coach.pipeline: JD parsed: 828 chars, 5 required skills
+2026-11-28 23:30:40,073 INFO coach.pipeline: job fit computed: 43.6
+2026-11-28 23:30:45,361 INFO coach.pipeline: resume parsed: 1186 chars, 10 skills, 18 evidence units
+2026-11-28 23:30:45,368 INFO coach.pipeline: JD parsed: 808 chars, 7 required skills
+2026-11-28 23:30:45,402 INFO coach.pipeline: job fit computed: 70.5
+2026-11-28 23:30:50,724 INFO coach.pipeline: resume parsed: 894 chars, 10 skills, 13 evidence units
+2026-11-28 23:30:50,727 INFO coach.pipeline: JD parsed: 801 chars, 5 required skills
+2026-11-28 23:30:50,744 INFO coach.pipeline: job fit computed: 54.8
+2026-11-28 23:30:56,045 INFO coach.pipeline: resume parsed: 935 chars, 7 skills, 14 evidence units
+2026-11-28 23:30:56,049 INFO coach.pipeline: JD parsed: 808 chars, 7 required skills
+2026-11-28 23:30:56,072 INFO coach.pipeline: job fit computed: 34.7
+2026-11-28 23:31:01,696 INFO coach.pipeline: resume parsed: 781 chars, 9 skills, 12 evidence units
+2026-11-28 23:31:01,699 INFO coach.pipeline: JD parsed: 801 chars, 5 required skills
+2026-11-28 23:31:01,716 INFO coach.pipeline: job fit computed: 41.9
+2026-11-28 23:31:06,692 INFO coach.pipeline: resume parsed: 924 chars, 11 skills, 14 evidence units
+2026-11-28 23:31:06,696 INFO coach.pipeline: JD parsed: 813 chars, 5 required skills
+2026-11-28 23:31:06,709 INFO coach.pipeline: job fit computed: 68.9
+2026-11-28 23:31:11,007 INFO coach.pipeline: resume parsed: 1208 chars, 6 skills, 17 evidence units
+2026-11-28 23:31:11,011 INFO coach.pipeline: JD parsed: 814 chars, 7 required skills
+2026-11-28 23:31:11,025 INFO coach.pipeline: job fit computed: 56.2
+2026-11-28 23:31:14,322 INFO coach.pipeline: resume parsed: 987 chars, 12 skills, 15 evidence units
+2026-11-28 23:31:14,326 INFO coach.pipeline: JD parsed: 813 chars, 5 required skills
+2026-11-28 23:31:14,341 INFO coach.pipeline: job fit computed: 69.4
+2026-11-28 23:31:18,017 INFO coach.pipeline: resume parsed: 1202 chars, 7 skills, 18 evidence units
+2026-11-28 23:31:18,021 INFO coach.pipeline: JD parsed: 873 chars, 7 required skills
+2026-11-28 23:31:18,032 INFO coach.pipeline: job fit computed: 47.8
+2026-11-28 23:31:21,456 INFO coach.pipeline: resume parsed: 934 chars, 12 skills, 14 evidence units
+2026-11-28 23:31:21,460 INFO coach.pipeline: JD parsed: 877 chars, 6 required skills
+2026-11-28 23:31:21,470 INFO coach.pipeline: job fit computed: 63.9
+2026-11-28 23:31:24,924 INFO coach.pipeline: resume parsed: 1065 chars, 10 skills, 14 evidence units
+2026-11-28 23:31:24,928 INFO coach.pipeline: JD parsed: 873 chars, 7 required skills
+2026-11-28 23:31:24,942 INFO coach.pipeline: job fit computed: 62.4
+2026-11-28 23:31:28,203 INFO coach.pipeline: resume parsed: 1013 chars, 9 skills, 13 evidence units
+2026-11-28 23:31:28,206 INFO coach.pipeline: JD parsed: 877 chars, 6 required skills
+2026-11-28 23:31:28,224 INFO coach.pipeline: job fit computed: 58.0
+2026-11-28 23:31:32,797 INFO coach.pipeline: resume parsed: 1195 chars, 12 skills, 18 evidence units
+2026-11-28 23:31:32,800 INFO coach.pipeline: JD parsed: 814 chars, 6 required skills
+2026-11-28 23:31:32,815 INFO coach.pipeline: job fit computed: 72.5
+2026-11-28 23:31:36,252 INFO coach.pipeline: resume parsed: 1063 chars, 13 skills, 14 evidence units
+2026-11-28 23:31:36,255 INFO coach.pipeline: JD parsed: 828 chars, 5 required skills
+2026-11-28 23:31:36,267 INFO coach.pipeline: job fit computed: 67.0
+2026-11-28 23:31:40,379 INFO coach.pipeline: resume parsed: 1196 chars, 10 skills, 18 evidence units
+2026-11-28 23:31:40,382 INFO coach.pipeline: JD parsed: 814 chars, 6 required skills
+2026-11-28 23:31:40,398 INFO coach.pipeline: job fit computed: 48.3
+2026-11-28 23:31:45,577 INFO coach.pipeline: resume parsed: 833 chars, 9 skills, 13 evidence units
+2026-11-28 23:31:45,580 INFO coach.pipeline: JD parsed: 801 chars, 5 required skills
+2026-11-28 23:31:45,598 INFO coach.pipeline: job fit computed: 61.1
+2026-11-28 23:31:50,446 INFO coach.pipeline: resume parsed: 799 chars, 9 skills, 13 evidence units
+2026-11-28 23:31:50,450 INFO coach.pipeline: JD parsed: 808 chars, 7 required skills
+2026-11-28 23:31:50,476 INFO coach.pipeline: job fit computed: 36.5
+2026-11-28 23:31:55,524 INFO coach.pipeline: resume parsed: 1323 chars, 11 skills, 18 evidence units
+2026-11-28 23:31:55,527 INFO coach.pipeline: JD parsed: 801 chars, 5 required skills
+2026-11-28 23:31:55,555 INFO coach.pipeline: job fit computed: 66.3
+2026-11-28 23:32:01,863 INFO coach.pipeline: resume parsed: 1235 chars, 13 skills, 17 evidence units
+2026-11-28 23:32:01,867 INFO coach.pipeline: JD parsed: 808 chars, 7 required skills
+2026-11-28 23:32:01,883 INFO coach.pipeline: job fit computed: 63.9
+2026-11-28 23:32:08,720 INFO coach.pipeline: resume parsed: 1312 chars, 6 skills, 18 evidence units
+2026-11-28 23:32:08,723 INFO coach.pipeline: JD parsed: 814 chars, 7 required skills
+2026-11-28 23:32:08,738 INFO coach.pipeline: job fit computed: 61.3
+2026-11-28 23:32:14,371 INFO coach.pipeline: resume parsed: 996 chars, 13 skills, 14 evidence units
+2026-11-28 23:32:14,374 INFO coach.pipeline: JD parsed: 813 chars, 5 required skills
+2026-11-28 23:32:14,390 INFO coach.pipeline: job fit computed: 73.6
+2026-11-28 23:32:18,690 INFO coach.pipeline: resume parsed: 1030 chars, 6 skills, 14 evidence units
+2026-11-28 23:32:18,693 INFO coach.pipeline: JD parsed: 814 chars, 7 required skills
+2026-11-28 23:32:18,715 INFO coach.pipeline: job fit computed: 54.9
+2026-11-28 23:32:21,787 INFO coach.pipeline: resume parsed: 1085 chars, 12 skills, 15 evidence units
+2026-11-28 23:32:21,790 INFO coach.pipeline: JD parsed: 877 chars, 6 required skills
+2026-11-28 23:32:21,805 INFO coach.pipeline: job fit computed: 71.0
+grounding {'n_answers': 6360, 'n_with_unsupported_claims': 22, 'grounded_rate': 0.9965} 190
+wrote evaluation.md
